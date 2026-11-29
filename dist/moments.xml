@@ -4,7 +4,7 @@
     <title>Friend RSS Hub</title>
     <link>https://friend.upxuu.com/</link>
     <description>Friends' recent blog updates</description>
-    <lastBuildDate>Sat, 28 Nov 2026 23:14:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:57:49 GMT</lastBuildDate>
     <item>
       <guid isPermaLink="false">f0e6d987eaefe20a012a</guid>
       <title>中国万事达？人民币万事达？万事网联？一文讲懂 Mastercard 与万事网联的关系</title>
@@ -68,16 +68,6 @@
       <author>新锐博客</author>
       <pubDate>Sat, 28 Nov 2026 11:37:00 GMT</pubDate>
       <source url="https://blog.xrbk.cn">新锐博客</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">3a67af3c257652b841ec</guid>
-      <title>梦境——从压到小孩儿脚到车被盗</title>
-      <link>https://www.leorain.cn/article/i-dreamed-of-pressing-the-foot-of-my-neighbors-child</link>
-      <description>快来点击阅读全文吧 ➜</description>
-      <content:encoded><![CDATA[]]></content:encoded>
-      <author>leorain</author>
-      <pubDate>Sat, 28 Nov 2026 07:06:58 GMT</pubDate>
-      <source url="https://www.leorain.cn">leorain</source>
     </item>
     <item>
       <guid isPermaLink="false">f9f73855eba8c2b3cdf8</guid>
@@ -594,26 +584,6 @@
       <author>星宇安全实验室</author>
       <pubDate>Mon, 23 Nov 2026 10:44:02 GMT</pubDate>
       <source url="https://bk.zhaozhiqiang.pw/">星宇安全实验室</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">c45f194ee5bcc100f2a1</guid>
-      <title>希望-所感</title>
-      <link>https://www.zyzu.top/?post=29</link>
-      <description>韩国科幻新片. 阅读全文</description>
-      <content:encoded><![CDATA[韩国科幻新片. <a href="https://www.zyzu.top/?post=29">阅读全文</a>]]></content:encoded>
-      <author>智言自语</author>
-      <pubDate>Mon, 23 Nov 2026 06:57:15 GMT</pubDate>
-      <source url="https://zyzu.top">智言自语</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">6b35c6bb2a52a502933b</guid>
-      <title>GPT Pro 账号被封了</title>
-      <link>https://www.leorain.cn/article/the-gpt-pro-account-has-been-blocked</link>
-      <description>快来点击阅读全文吧 ➜</description>
-      <content:encoded><![CDATA[]]></content:encoded>
-      <author>leorain</author>
-      <pubDate>Mon, 23 Nov 2026 06:48:14 GMT</pubDate>
-      <source url="https://www.leorain.cn">leorain</source>
     </item>
     <item>
       <guid isPermaLink="false">29a029a1b46d626b3b54</guid>
@@ -1434,16 +1404,6 @@
       <author>目的地-Destination</author>
       <pubDate>Sat, 21 Nov 2026 07:15:47 GMT</pubDate>
       <source url="https://chrison.cn">目的地-Destination</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">eb9830e4206eeda37b52</guid>
-      <title>再见了豫FD186xx</title>
-      <link>https://www.leorain.cn/article/non-local-residents-can-apply-for-a-new-energy-small-car-license-plate-in-hangzhou</link>
-      <description>快来点击阅读全文吧 ➜</description>
-      <content:encoded><![CDATA[]]></content:encoded>
-      <author>leorain</author>
-      <pubDate>Sat, 21 Nov 2026 03:29:03 GMT</pubDate>
-      <source url="https://www.leorain.cn">leorain</source>
     </item>
     <item>
       <guid isPermaLink="false">a92e0da76504b62a3049</guid>
@@ -2275,53 +2235,6 @@
       <author>流欺の个人博客</author>
       <pubDate>Sat, 14 Nov 2026 06:08:46 GMT</pubDate>
       <source url="https://blog.lqay.cn/">流欺の个人博客</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">533a6a29e2456a684b38</guid>
-      <title>Halo 默认编辑器还是 Markdown，先回答这三个问题</title>
-      <link>https://wuqishi.com/archives/halo-default-editor-vs-markdown</link>
-      <description>选 Halo 编辑器不用先比功能表。先问三件事，文章要不要在别处打开、有没有公式图表、你写字主要在哪儿。答完再看三条路，后台默认富文本、后台 Markdown 插件、本地写 Halo 只当发布口，代价和已知坑都写进去了。</description>
-      <content:encoded><![CDATA[<img src="https://wuqishi.com/plugins/feed/assets/telemetry.gif?title=Halo%20%E9%BB%98%E8%AE%A4%E7%BC%96%E8%BE%91%E5%99%A8%E8%BF%98%E6%98%AF%20Markdown%EF%BC%8C%E5%85%88%E5%9B%9E%E7%AD%94%E8%BF%99%E4%B8%89%E4%B8%AA%E9%97%AE%E9%A2%98&amp;url=/archives/halo-default-editor-vs-markdown" width="1" height="1" alt="" style="opacity:0;">选 Halo 编辑器不用先比功能表。先问三件事，文章要不要在别处打开、有没有公式图表、你写字主要在哪儿。答完再看三条路，后台默认富文本、后台 Markdown 插件、本地写 Halo 只当发布口，代价和已知坑都写进去了。]]></content:encoded>
-      <author>蛋蛋之家</author>
-      <pubDate>Sat, 14 Nov 2026 03:44:24 GMT</pubDate>
-      <source url="https://wuqishi.com">蛋蛋之家</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">cb57210ae97232e189e7</guid>
-      <title>EMLOG插件</title>
-      <link>https://www.zyzu.top/?post=28</link>
-      <description>EMLOG文章带投票功能的插件 阅读全文</description>
-      <content:encoded><![CDATA[EMLOG文章带投票功能的插件 <a href="https://www.zyzu.top/?post=28">阅读全文</a>]]></content:encoded>
-      <author>智言自语</author>
-      <pubDate>Sat, 14 Nov 2026 01:01:52 GMT</pubDate>
-      <source url="https://zyzu.top">智言自语</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">4bcc787f9b86af695d20</guid>
-      <title>我的网站文章URL怎么全部由两个日期，网站的文章URL变化的修复</title>
-      <link>https://xfchannel.top/tech/2026-11-14-%E6%88%91%E7%9A%84%E7%BD%91%E7%AB%99%E6%96%87%E7%AB%A0URL%E6%80%8E%E4%B9%88%E5%85%A8%E9%83%A8%E7%94%B1%E4%B8%A4%E4%B8%AA%E6%97%A5%E6%9C%9F%EF%BC%8C%E7%BD%91%E7%AB%99%E7%9A%84%E6%96%87%E7%AB%A0URL%E5%8F%98%E5%8C%96%E7%9A%84%E4%BF%AE%E5%A4%8D/</link>
-      <description>在一个神秘的早晨，我打开了自己的博客仓库。当时我拿手机在 GitHub Mobile 上看评论，注意到有个人给我的博客留了言，貌似还是个新用户。而且当时看的时候就已经过去 10 天了（现在估计都过去十一二天了），我想着得赶紧去回复一下。 结果通过 Giscus 自动创建的 Discussion 话题...</description>
-      <content:encoded><![CDATA[<p>在一个神秘的早晨，我打开了自己的博客仓库。当时我拿手机在 GitHub Mobile 上看评论，注意到有个人给我的博客留了言，貌似还是个新用户。而且当时看的时候就已经过去 10 天了（现在估计都过去十一二天了），我想着得赶紧去回复一下。</p>
-<p>结果通过 Giscus 自动创建的 Discussion 话题描述里的原文链接点进去，居然 404 了。为什么会 404？我去网站归档里找到同一篇文章的链接对比了一下，发现链接里怎么有两个日期？这显然不对。网站的配置文件大体上根本没变过，之前一直都好好的。</p>
-<p>当时因为手头没电脑，手机上也没装开发环境，我就把仓库链接直接丢给网页版 DeepSeek 帮我分析。它分析了一大堆，说配置文件有问题：原来 permalink 配置里写的是分类、年月日和名称，但 Hexo 升级后解析逻辑改了，不是 format title 了，让我把后面的 title 改成 name。</p>
-<p>我按照它的指示把 title 改成 name 并触发构建，结果完全没有变化，该 404 还是 404。我当时纳闷了一下，但没多想就先去忙别的事了。</p>
-<p>等拿到电脑后，我重新把具体情况喂给它分析，问它：“我的博客文章链接里为什么会有两个日期？帮我看看怎么回事。”</p>
-<p>这次它给出了准确原因：Hexo 8 在代码里把 title 解析成了文件名，导致原配置拼出来的链接变成了“日期-日期-标题”。解决办法也很简单，因为我写文章习惯用日期加标题命名，AI 建议我直接把变量调整匹配，这样解析出来的 permalink 就和原来一模一样了。</p>
-<p>我试了一下，还真是这样！代码推送上去之后，链接直接修复好了，评论里的跳转也恢复了正常，目前网站已经可以完全正常使用。后续我可能会尝试接入更多功能，敬请期待吧。</p>
-]]></content:encoded>
-      <author>xf_blog</author>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://xfchannel.top">xf_blog</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">2f06389fee0b63aa680e</guid>
-      <title>ChronoFrame 私人相册部署教程</title>
-      <link>https://seasir.top/posts/ChronoFrame/</link>
-      <description>最近折腾了个叫 ChronoFrame 的开源照片画廊，能自动整理 EXIF 和拍摄地点，还能按地图浏览，体验特别棒。今天我把这套从 Docker 部署、域名解析到 SSL 证书配置的完整流程整理出来了，想自己搭个私人相册的朋友，跟着一步步来就行。</description>
-      <content:encoded><![CDATA[最近折腾了个叫 ChronoFrame 的开源照片画廊，能自动整理 EXIF 和拍摄地点，还能按地图浏览，体验特别棒。今天我把这套从 Docker 部署、域名解析到 SSL 证书配置的完整流程整理出来了，想自己搭个私人相册的朋友，跟着一步步来就行。]]></content:encoded>
-      <author>Hyde Blog</author>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://seasir.top">Hyde Blog</source>
     </item>
   </channel>
 </rss>
