@@ -4,7 +4,27 @@
     <title>Friend RSS Hub</title>
     <link>https://friend.upxuu.com/</link>
     <description>Friends' recent blog updates</description>
-    <lastBuildDate>Sun, 29 Nov 2026 14:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:37:12 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="false">cb9aaeaa3011ac01fc48</guid>
+      <title>Somoe Chat 开源发布</title>
+      <link>https://somoe.xyz/blog/20261129-Somoe-Chat%E5%BC%80%E6%BA%90%E5%8F%91%E5%B8%83/</link>
+      <description>Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。</description>
+      <content:encoded><![CDATA[Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。]]></content:encoded>
+      <author>QiuMonster&apos;s Ocean Book</author>
+      <pubDate>Sun, 29 Nov 2026 15:30:00 GMT</pubDate>
+      <source url="https://blog.somoe.xyz/">QiuMonster&apos;s Ocean Book</source>
+    </item>
+    <item>
+      <guid isPermaLink="false">75bdb21ca041b969bfd3</guid>
+      <title>Somoe Chat 开源发布</title>
+      <link>https://somoe.xyz/blog/20261129-Somoe-Chat%E5%BC%80%E6%BA%90%E5%8F%91%E5%B8%83/</link>
+      <description>Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。</description>
+      <content:encoded><![CDATA[Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。]]></content:encoded>
+      <author>Somoe Home</author>
+      <pubDate>Sun, 29 Nov 2026 15:30:00 GMT</pubDate>
+      <source url="https://somoe.xyz">Somoe Home</source>
+    </item>
     <item>
       <guid isPermaLink="false">b98c5c3bfedb8e330e47</guid>
       <title>电动车换电池，周末小记</title>
@@ -82,6 +102,16 @@
       <author>拾音集</author>
       <pubDate>Sun, 29 Nov 2026 09:37:00 GMT</pubDate>
       <source url="https://blog.tibtob.cn/">拾音集</source>
+    </item>
+    <item>
+      <guid isPermaLink="false">f0e6d987eaefe20a012a</guid>
+      <title>中国万事达？人民币万事达？万事网联？一文讲懂 Mastercard 与万事网联的关系</title>
+      <link>https://blog.imysen.com/037-mastercard/</link>
+      <description>万事达（Mastercard）和万事网联（Mastercard NetsUnion）究竟是什么关系？为什么现在国内发行的万事达卡，和以前的万事达卡有所不同？</description>
+      <content:encoded><![CDATA[万事达（Mastercard）和万事网联（Mastercard NetsUnion）究竟是什么关系？为什么现在国内发行的万事达卡，和以前的万事达卡有所不同？]]></content:encoded>
+      <author>Yunsen的小窝</author>
+      <pubDate>Sat, 28 Nov 2026 19:04:12 GMT</pubDate>
+      <source url="https://blog.imysen.com">Yunsen的小窝</source>
     </item>
     <item>
       <guid isPermaLink="false">50775726f00db623b9bd</guid>
@@ -860,9 +890,9 @@
       <source url="https://blog.fufu520.cn/">fufuの小窝</source>
     </item>
     <item>
-      <guid isPermaLink="false">56ec4a407f5f10646600</guid>
+      <guid isPermaLink="false">343dd573e272f086059e</guid>
       <title>星球档案馆：程序化星球生成与探索</title>
-      <link>https://somoe.xyz/blog/20261122-%E6%98%9F%E7%90%83%E6%A1%A3%E6%A1%88%E9%A6%86%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88</link>
+      <link>https://somoe.xyz/blog/20261122-%E6%98%9F%E7%90%83%E6%A1%A3%E6%A1%88%E9%A6%86%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88/</link>
       <description>独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。</description>
       <content:encoded><![CDATA[独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。]]></content:encoded>
       <author>QiuMonster&apos;s Ocean Book</author>
@@ -870,9 +900,19 @@
       <source url="https://blog.somoe.xyz/">QiuMonster&apos;s Ocean Book</source>
     </item>
     <item>
-      <guid isPermaLink="false">ab53348825b617ec0374</guid>
+      <guid isPermaLink="false">0b43ddbd63a66633d288</guid>
+      <title>星球档案馆：程序化星球生成与探索</title>
+      <link>https://somoe.xyz/blog/20261122-%E6%98%9F%E7%90%83%E6%A1%A3%E6%A1%88%E9%A6%86%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88/</link>
+      <description>独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。</description>
+      <content:encoded><![CDATA[独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。]]></content:encoded>
+      <author>Somoe Home</author>
+      <pubDate>Sun, 22 Nov 2026 08:56:47 GMT</pubDate>
+      <source url="https://somoe.xyz">Somoe Home</source>
+    </item>
+    <item>
+      <guid isPermaLink="false">fce3dae33c03f9fc408d</guid>
       <title>项目分享：最近囤的一批有趣项目与链接</title>
-      <link>https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB</link>
+      <link>https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB/</link>
       <description>逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。</description>
       <content:encoded><![CDATA[逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。]]></content:encoded>
       <author>QiuMonster&apos;s Ocean Book</author>
@@ -880,14 +920,34 @@
       <source url="https://blog.somoe.xyz/">QiuMonster&apos;s Ocean Book</source>
     </item>
     <item>
-      <guid isPermaLink="false">3ce348c09471ea881d77</guid>
+      <guid isPermaLink="false">1769cfe53fd624582975</guid>
+      <title>项目分享：最近囤的一批有趣项目与链接</title>
+      <link>https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB/</link>
+      <description>逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。</description>
+      <content:encoded><![CDATA[逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。]]></content:encoded>
+      <author>Somoe Home</author>
+      <pubDate>Sun, 22 Nov 2026 08:52:08 GMT</pubDate>
+      <source url="https://somoe.xyz">Somoe Home</source>
+    </item>
+    <item>
+      <guid isPermaLink="false">31c2a82af746840d802a</guid>
       <title>Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat</title>
-      <link>https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2</link>
+      <link>https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2/</link>
       <description>基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。</description>
       <content:encoded><![CDATA[基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。]]></content:encoded>
       <author>QiuMonster&apos;s Ocean Book</author>
       <pubDate>Sun, 22 Nov 2026 08:41:23 GMT</pubDate>
       <source url="https://blog.somoe.xyz/">QiuMonster&apos;s Ocean Book</source>
+    </item>
+    <item>
+      <guid isPermaLink="false">c348845e918cd01eadbe</guid>
+      <title>Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat</title>
+      <link>https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2/</link>
+      <description>基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。</description>
+      <content:encoded><![CDATA[基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。]]></content:encoded>
+      <author>Somoe Home</author>
+      <pubDate>Sun, 22 Nov 2026 08:41:23 GMT</pubDate>
+      <source url="https://somoe.xyz">Somoe Home</source>
     </item>
     <item>
       <guid isPermaLink="false">9a02d796fdfd2d2cad86</guid>
@@ -2306,16 +2366,6 @@
       <author>年华</author>
       <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
       <source url="https://blog.amamo.top">年华</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">944c1074fe8b8db4ff53</guid>
-      <title>SolidWorks打开STEP文件空白？别慌！攻略来啦💥</title>
-      <link>https://wangxinyang.top/archives/solidworksda-kai-stepwen-jian-kong-bai-bie-huang-chao-quan-gong-lue-lai-la</link>
-      <description>SolidWorks这个三维建模软件应该是工科机械类专业都会接触到的吧，有时候我们从网上去下载一些三维模型文件，有时候是.STEP后缀，然后我们使用SolidWorks打开，明明左侧有有零件加载出来的，但是右侧会发现界面是空白的，装配体没有加载出来。 刚开始我还以为是软件或者文件出了问题，后来上网找</description>
-      <content:encoded><![CDATA[<img src="https://wangxinyang.top/plugins/feed/assets/telemetry.gif?title=SolidWorks%E6%89%93%E5%BC%80STEP%E6%96%87%E4%BB%B6%E7%A9%BA%E7%99%BD%EF%BC%9F%E5%88%AB%E6%85%8C%EF%BC%81%E6%94%BB%E7%95%A5%E6%9D%A5%E5%95%A6%F0%9F%92%A5&amp;url=/archives/solidworksda-kai-stepwen-jian-kong-bai-bie-huang-chao-quan-gong-lue-lai-la" width="1" height="1" alt="" style="opacity:0;">SolidWorks这个三维建模软件应该是工科机械类专业都会接触到的吧，有时候我们从网上去下载一些三维模型文件，有时候是.STEP后缀，然后我们使用SolidWorks打开，明明左侧有有零件加载出来的，但是右侧会发现界面是空白的，装配体没有加载出来。 刚开始我还以为是软件或者文件出了问题，后来上网找]]></content:encoded>
-      <author>Wangxinyang</author>
-      <pubDate>Sat, 14 Nov 2026 16:19:38 GMT</pubDate>
-      <source url="https://wangxinyang.top">Wangxinyang</source>
     </item>
   </channel>
 </rss>
