@@ -1,17 +1,43 @@
 {
   "items": [
     {
-      "id": "f0e6d987eaefe20a012a",
-      "title": "中国万事达？人民币万事达？万事网联？一文讲懂 Mastercard 与万事网联的关系",
-      "link": "https://blog.imysen.com/037-mastercard/",
-      "description": "万事达（Mastercard）和万事网联（Mastercard NetsUnion）究竟是什么关系？为什么现在国内发行的万事达卡，和以前的万事达卡有所不同？",
-      "content": "万事达（Mastercard）和万事网联（Mastercard NetsUnion）究竟是什么关系？为什么现在国内发行的万事达卡，和以前的万事达卡有所不同？",
-      "author": "Yunsen的小窝",
-      "authorUrl": "https://blog.imysen.com",
-      "avatar": "https://img.alicdn.com/bao/uploaded/i4/O1CN01TWOpM42DSyY5nC0hM_!!0-mtopupload.jpg",
-      "publishedAt": "2026-11-28T19:04:12.000Z",
-      "source": "Yunsen的小窝",
-      "sourceUrl": "https://blog.imysen.com"
+      "id": "b98c5c3bfedb8e330e47",
+      "title": "电动车换电池，周末小记",
+      "link": "https://hxy.cc/huandianchi.html",
+      "description": "看了下之前发博客记录的，24年7月份买的电动车，到现在算是两年多了，加上最近天气转凉，电动车的电池是不太行了，以前能跑三四十公里，现在充电也是很快就充满，在小…",
+      "content": "看了下之前发博客记录的，24年7月份买的电动车，到现在算是两年多了，加上最近天气转凉，电动车的电池是不太行了，以前能跑三四十公里，现在充电也是很快就充满，在小…",
+      "author": "韩情脉脉",
+      "authorUrl": "https://hxy.cc/",
+      "avatar": "https://www.google.com/s2/favicons?domain=hxy.cc&sz=128",
+      "publishedAt": "2026-11-29T14:10:11.000Z",
+      "source": "韩情脉脉",
+      "sourceUrl": "https://hxy.cc/"
+    },
+    {
+      "id": "2b6a78c88751553539c3",
+      "title": "当代理协议不再“伪装”：NaiveProxy 与 Snell v6 的创新路线",
+      "link": "https://blog.4365754.xyz/2026/11/naiveproxy-snell-v6.html",
+      "description": "大多数代理协议的演进逻辑，是在“加密—混淆—伪装”之间反复加码：换更强的 AEAD 、加随机填充、套一层 TLS 、把流量塞进 WebSocket 或 HTTP/2 。但 NaiveProxy 和 Snell v6 走出了两条更有意思的路线：前者不再 “ 模仿浏览器 ” ，而是直接复用浏览器内核；后...",
+      "content": "<div class=\"WordSection1\">\n <p class=\"MsoNormal\">大多数代理协议的演进逻辑，是在“加密—混淆—伪装”之间反复加码：换更强的<span lang=\"EN-US\"> AEAD</span>、加随机填充、套一层<span lang=\"EN-US\"> TLS</span>、把流量塞进<span lang=\"EN-US\"> WebSocket </span>或<span lang=\"EN-US\"> HTTP/2</span>。但<span lang=\"EN-US\"> NaiveProxy </span>和<span lang=\"EN-US\"> Snell v6 </span>走出了两条更有意思的路线：前者不再<span lang=\"EN-US\">“</span>模仿浏览器<span lang=\"EN-US\">”</span>，而是直接复用浏览器内核；后者不再让所有节点共享同一张流量<span lang=\"EN-US\">“</span>脸<span lang=\"EN-US\">”</span>，而是让每个部署从<span lang=\"EN-US\"> PSK </span>派生出自己的协议画像。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">它们代表了抗审查代理设计中两种截然不同的思路。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\">NaiveProxy</span>：既然要像<span lang=\"EN-US\"> Chrome</span>，那就直接用<span lang=\"EN-US\"> Chrome<o:p></o:p></span></p>\n <p class=\"MsoNormal\">传统协议常见的问题是<span lang=\"EN-US\"> TLS </span>指纹。哪怕是<span lang=\"EN-US\"> Go</span>、<span lang=\"EN-US\">Rust </span>或<span lang=\"EN-US\"> C++ </span>手写实现，只要密码套件顺序、扩展字段、<span lang=\"EN-US\">ALPN</span>、签名算法与真实浏览器存在细微差异，就可能成为识别特征。<span lang=\"EN-US\">NaiveProxy </span>的解法非常直接：它复用<span lang=\"EN-US\"> Chromium </span>的网络栈来伪装流量，并把源码与构建体积裁剪到原始<span lang=\"EN-US\"> Chromium </span>的约<span lang=\"EN-US\"> 0.3% 1</span>。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">这意味着<span lang=\"EN-US\"> NaiveProxy </span>发出的<span lang=\"EN-US\"> TLS </span>参数指纹不是<span lang=\"EN-US\">“</span>仿<span lang=\"EN-US\"> Chrome”</span>，而是来自<span lang=\"EN-US\"> Chrome </span>同源实现。官方<span lang=\"EN-US\"> README </span>明确把<span lang=\"EN-US\"> TLS </span>参数指纹识别列为可被<span lang=\"EN-US\"> Chromium </span>网络栈消除的攻击之一<span lang=\"EN-US\"> 1</span>。它还借助<span lang=\"EN-US\"> HTTP/2 </span>的多路复用与<span lang=\"EN-US\"> preamble </span>模拟来缓解网站指纹和流量分类，用<span lang=\"EN-US\"> application fronting </span>来防御主动探测，用填充和分片缓解基于长度的流量分析<span lang=\"EN-US\"> 1</span>。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">所谓<span lang=\"EN-US\"> application fronting</span>，就是把代理藏在常见前端服务器之后。前端可以是<span lang=\"EN-US\"> Caddy </span>的<span lang=\"EN-US\"> forwardproxy </span>插件，也可以是<span lang=\"EN-US\"> HAProxy</span>，通过<span lang=\"EN-US\"> HTTP </span>授权头路由<span lang=\"EN-US\"> HTTP/2 </span>流量；没有正确凭据的探测请求会被当作普通<span lang=\"EN-US\"> Web </span>请求处理，从而难以直接判定代理存在<span lang=\"EN-US\"> 1</span>。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\">NaiveProxy </span>的填充协议也很有针对性。官方规范中，双向流建立后的前<span lang=\"EN-US\"> 8 </span>次读写会被填充，因为常见初始序列<span lang=\"EN-US\">——ClientHello</span>、<span lang=\"EN-US\">Finished</span>、<span lang=\"EN-US\">HTTP/2 SETTINGS</span>、<span lang=\"EN-US\">HEADERS</span>、<span lang=\"EN-US\">200 OK </span>等<span lang=\"EN-US\">——</span>最容易形成长度尖峰；填充长度在<span lang=\"EN-US\"> 0 </span>到<span lang=\"EN-US\"> 255 </span>字节之间随机分布<span lang=\"EN-US\"> 1</span>。此外，它还会给<span lang=\"EN-US\"> CONNECT </span>请求<span lang=\"EN-US\">/</span>响应的<span lang=\"EN-US\"> HEADERS </span>帧加入伪随机<span lang=\"EN-US\"> padding </span>头，并把异常频繁的<span lang=\"EN-US\"> RST_STREAM </span>帧伪装成类似<span lang=\"EN-US\"> HEADERS </span>的帧<span lang=\"EN-US\"> 1</span>。这些细节说明，<span lang=\"EN-US\">NaiveProxy </span>的核心并不是“套<span lang=\"EN-US\"> HTTPS”</span>，而是把浏览器行为、前端路由和包长扰动绑成一条完整链路。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">代价也很明显：用户必须持续使用最新版本，才能保持签名与<span lang=\"EN-US\"> Chrome </span>一致<span lang=\"EN-US\"> 1</span>。这不是一次性伪装，而是要跟着浏览器生态长期演进。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\">Snell v6</span>：不再给所有部署发同一张<span lang=\"EN-US\">“</span>脸<span lang=\"EN-US\">”<o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\">Snell </span>是<span lang=\"EN-US\"> Surge </span>团队开发的精简加密代理协议。它的第一原则不是极致隐蔽，而是极致性能：单二进制、少依赖、低延迟、高吞吐，并支持<span lang=\"EN-US\"> UDP over TCP </span>与结构化远端错误报告<span lang=\"EN-US\"> 2</span>。<span lang=\"EN-US\">Surge </span>官方也直言，<span lang=\"EN-US\">Snell </span>为了性能有意省略部分安全特性并采用更轻量的密码学参数；如果首要目标是最大化安全，建议使用基于<span lang=\"EN-US\"> TLS </span>的代理协议<span lang=\"EN-US\"> 2</span>。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">例如，<span lang=\"EN-US\">Snell </span>不提供前向保密，因为它是<span lang=\"EN-US\"> 0-RTT </span>协议，应用流量仅凭<span lang=\"EN-US\"> PSK </span>就能立即认证和加密；增加临时密钥交换会带来额外握手延迟和复杂度<span lang=\"EN-US\"> 2</span>。它也没有专门的防重放机制，但全程使用<span lang=\"EN-US\"> AEAD</span>，保证被篡改或伪造的流量会被拒绝<span lang=\"EN-US\"> 2</span>。这是一种非常明确的工程取舍。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">真正有意思的是<span lang=\"EN-US\"> Snell v6</span>。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">早期<span lang=\"EN-US\"> Snell v4 </span>面对的问题是：纯加密协议产生的高熵随机流，本身也会变成一种可识别特征。因此<span lang=\"EN-US\"> v4 </span>在<span lang=\"EN-US\"> AES </span>加密流中加入受控随机扰动，让流量不再<span lang=\"EN-US\">“</span>完美随机<span lang=\"EN-US\">” 3</span>。但官方也承认，如果攻击者专门研究这种扰动模式，它仍可能变成指纹<span lang=\"EN-US\"> 3</span>。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">于是<span lang=\"EN-US\"> Snell v6 </span>换了一个思路：不模仿<span lang=\"EN-US\"> TLS</span>，也不依赖单一协议级流量模式，而是转向<span lang=\"EN-US\"> PSK </span>派生的部署级协议多样性。官方博客称，<span lang=\"EN-US\">Snell v6 </span>的协议画像包含<span lang=\"EN-US\"> 42 </span>个特征参数和<span lang=\"EN-US\"> 13 </span>类填充<span lang=\"EN-US\">/</span>流量整形策略，可影响帧行为、填充行为、包长分布和流量归一化等可观测维度<span lang=\"EN-US\"> 3</span>。不同<span lang=\"EN-US\"> PSK </span>会派生不同<span lang=\"EN-US\"> profile</span>，因此不同部署呈现不同流量特征；分类器不能再匹配一个固定指纹，而要面对大量部署级差异<span lang=\"EN-US\"> 3</span>。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">更关键的是，用户不需要手动配置这些复杂参数。<span lang=\"EN-US\">Snell v6 </span>客户端和服务端会从<span lang=\"EN-US\"> PSK </span>自动派生协议画像，这既保持了部署简单，也避免用户复制同一模板导致<span lang=\"EN-US\">“</span>画像同质化<span lang=\"EN-US\">” 3</span>。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\">Snell v6 </span>还提供三种模式：<span lang=\"EN-US\">default </span>启用流量混淆和<span lang=\"EN-US\"> AES </span>加密；<span lang=\"EN-US\">unshaped </span>关闭混淆、仅用<span lang=\"EN-US\"> AES</span>，吞吐约提升<span lang=\"EN-US\"> 10%</span>；<span lang=\"EN-US\">unsafe-raw </span>关闭加密和混淆，仅适合内网或安全隧道等可信环境<span lang=\"EN-US\"> 2</span>。同时，<span lang=\"EN-US\">v6 </span>移除了<span lang=\"EN-US\"> QUIC Proxy Mode</span>，新增<span lang=\"EN-US\"> dns-ip-preference </span>和多地址监听等网络栈控制能力；目前仍处<span lang=\"EN-US\"> Beta </span>阶段<span lang=\"EN-US\"> 23</span>。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">两条路线，一个共同点<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\">维度<span lang=\"EN-US\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NaiveProxy&nbsp;&nbsp;&nbsp; Snell v6<o:p></o:p></span></p>\n <p class=\"MsoNormal\">核心思路<span lang=\"EN-US\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>复用真实<span lang=\"EN-US\"> Chromium </span>网络栈，让流量与<span lang=\"EN-US\"> Chrome </span>同源<span lang=\"EN-US\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>从<span lang=\"EN-US\"> PSK </span>派生部署级协议画像，让每个节点都不同<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\">抗指纹方式<span lang=\"EN-US\">&nbsp;&nbsp; </span>消除<span lang=\"EN-US\">“</span>仿浏览器<span lang=\"EN-US\">”</span>的细微差异<span lang=\"EN-US\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>打破<span lang=\"EN-US\">“</span>所有节点同一指纹<span lang=\"EN-US\">”</span>的假设<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\">抗主动探测<span lang=\"EN-US\">&nbsp;&nbsp; Application fronting</span>，将代理藏在常见前端后<span lang=\"EN-US\">&nbsp;&nbsp;&nbsp;&nbsp; </span>依靠部署多样性增加分类成本<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\">流量整形<span lang=\"EN-US\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>前<span lang=\"EN-US\"> 8 </span>次读写填充、<span lang=\"EN-US\">HEADERS padding</span>、<span lang=\"EN-US\">RST_STREAM </span>伪装<span lang=\"EN-US\">&nbsp;&nbsp; 42 </span>个参数、<span lang=\"EN-US\">13 </span>类填充<span lang=\"EN-US\">/</span>整形策略组合<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\">性能取舍<span lang=\"EN-US\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>继承<span lang=\"EN-US\"> Chrome </span>网络栈的性能与安全实践，但要持续跟进版本<span lang=\"EN-US\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>明确以性能为先，牺牲前向保密等特性<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\">当前注意点<span lang=\"EN-US\">&nbsp;&nbsp; </span>必须保持客户端与<span lang=\"EN-US\"> Chrome </span>签名同步<span lang=\"EN-US\">&nbsp;&nbsp; v6 </span>仍为<span lang=\"EN-US\"> Beta</span>，客户端<span lang=\"EN-US\">/</span>服务端需同步更新<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\">两者的共同点是：它们都不满足于“加一层混淆”。<span lang=\"EN-US\">NaiveProxy </span>把问题转化为：审查者能否在不误伤真实<span lang=\"EN-US\"> Chrome </span>流量的前提下识别我？<span lang=\"EN-US\"> Snell v6 </span>则把问题转化为：审查者能否用同一套指纹覆盖成千上万个特征各异的部署？<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">结语<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\">NaiveProxy </span>的创新是<span lang=\"EN-US\">“</span>借真实世界做伪装<span lang=\"EN-US\">”</span>：它借用<span lang=\"EN-US\"> Chrome </span>的网络栈、浏览器行为和<span lang=\"EN-US\"> Web </span>前端生态，把代理流量混入最普通、最大规模的<span lang=\"EN-US\"> HTTPS </span>浏览行为中。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\">Snell v6 </span>的创新是<span lang=\"EN-US\">“</span>让每个部署成为自己<span lang=\"EN-US\">”</span>：它不再假设所有节点共享同一种协议特征，而是用<span lang=\"EN-US\"> PSK </span>派生出差异化的流量画像，从源头瓦解单点指纹匹配。<span lang=\"EN-US\"><o:p></o:p></span></p>\n <p class=\"MsoNormal\"><span lang=\"EN-US\"><o:p>&nbsp;</o:p></span></p>\n <p class=\"MsoNormal\">一个选择融入海量真实流量，一个选择让自身不再可被统一描述。两者都不是银弹，但都清楚地展示了现代代理协议设计的核心转向：真正的对抗，已经从加密强度扩展到了指纹、行为、部署形态和生态一致性。<span lang=\"EN-US\"><o:p></o:p></span></p>\n</div>\n",
+      "author": "雪诺的小博客",
+      "authorUrl": "https://blog.4365754.xyz/",
+      "avatar": "https://www.google.com/s2/favicons?domain=blog.4365754.xyz&sz=128",
+      "publishedAt": "2026-11-29T11:20:12.000Z",
+      "source": "雪诺的小博客",
+      "sourceUrl": "https://blog.4365754.xyz/"
+    },
+    {
+      "id": "b77d11453ca4cdf7532b",
+      "title": "博客新增常用小组件",
+      "link": "https://blog.tibtob.cn/archives/195/",
+      "description": "> 这两天给博客PC端加上了几个侧边常用组件，总算把两侧大片空白利用起来了。 > 下面简单说说具体改动。 ## 一、新增功能 ### 顶部 · 行情跑马灯 原来顶部那条**「欢迎来到 某...",
+      "content": "> 这两天给博客PC端加上了几个侧边常用组件，总算把两侧大片空白利用起来了。\r\r> 下面简单说说具体改动。\r\r## 一、新增功能\r\r### 顶部 · 行情跑马灯\r\r原来顶部那条**「欢迎来到 某...",
+      "author": "拾音集",
+      "authorUrl": "https://blog.tibtob.cn/",
+      "avatar": "https://s1.tibtob.cn/blog/logo.png",
+      "publishedAt": "2026-11-29T09:37:00.000Z",
+      "source": "拾音集",
+      "sourceUrl": "https://blog.tibtob.cn/"
     },
     {
       "id": "50775726f00db623b9bd",
@@ -27,6 +53,19 @@
       "sourceUrl": "https://hehuang.site"
     },
     {
+      "id": "b76c6ed49d87ae6f81b7",
+      "title": "关于近视的一些深思：家长管控真的是对的吗？",
+      "link": "https://leenet.xyz/post/about-myopia",
+      "description": "今天偶然读了老刘的 孩子近视，最怕一句「再观察」。 身为高度近视患者，从小也被家长抓走做检查纠正，「再观察」也不知道听过了多少次...有感，写一篇读后感把。 阅读更多",
+      "content": "<p>今天偶然读了老刘的 孩子近视，最怕一句「再观察」。\n身为高度近视患者，从小也被家长抓走做检查纠正，「再观察」也不知道听过了多少次...有感，写一篇读后感把。</p><a href=\"https://leenet.xyz/post/about-myopia\">阅读更多</a>",
+      "author": "里世界",
+      "authorUrl": "https://leenet.xyz",
+      "avatar": "https://leenet.xyz/avatar.png",
+      "publishedAt": "2026-11-28T16:00:00.000Z",
+      "source": "里世界",
+      "sourceUrl": "https://leenet.xyz"
+    },
+    {
       "id": "fec42e76bef53b757b12",
       "title": "我有一个AI他叫阿枢，这家伙想当我叔还会PUA",
       "link": "https://blog.feng.pub/11202610124.html",
@@ -38,6 +77,19 @@
       "publishedAt": "2026-11-28T15:10:28.000Z",
       "source": "阿锋的小宇宙",
       "sourceUrl": "https://blog.feng.pub"
+    },
+    {
+      "id": "c56fc70ad5f54ef81266",
+      "title": "【公告】评论区已恢复",
+      "link": "https://xfchannel.top/announcements/#2",
+      "description": "目前评论区已恢复且切换为 og:title 关联 有问题可以在 Issues 反馈",
+      "content": "<p>目前评论区已恢复且切换为 <code>og:title</code> 关联</p>\n<p>有问题可以在<a href=\"https://github.com/xfcnl/xfcnl.github.io/issues/new?template=bug_report.yml\">Issues</a> 反馈</p>\n",
+      "author": "xf_blog",
+      "authorUrl": "https://xfchannel.top",
+      "avatar": "",
+      "publishedAt": "2026-11-28T14:29:00.000Z",
+      "source": "xf_blog",
+      "sourceUrl": "https://xfchannel.top"
     },
     {
       "id": "4e92645ecdcb9343cba5",
@@ -77,6 +129,19 @@
       "publishedAt": "2026-11-28T11:37:00.000Z",
       "source": "新锐博客",
       "sourceUrl": "https://blog.xrbk.cn"
+    },
+    {
+      "id": "3a67af3c257652b841ec",
+      "title": "梦境——从压到小孩儿脚到车被盗",
+      "link": "https://www.leorain.cn/article/i-dreamed-of-pressing-the-foot-of-my-neighbors-child",
+      "description": "快来点击阅读全文吧 ➜",
+      "content": "",
+      "author": "leorain",
+      "authorUrl": "https://www.leorain.cn",
+      "avatar": "https://www.leorain.cn/images/logo.png",
+      "publishedAt": "2026-11-28T07:06:58.000Z",
+      "source": "leorain",
+      "sourceUrl": "https://www.leorain.cn"
     },
     {
       "id": "f9f73855eba8c2b3cdf8",
@@ -495,6 +560,32 @@
       "sourceUrl": "https://bk.zhaozhiqiang.pw/"
     },
     {
+      "id": "c45f194ee5bcc100f2a1",
+      "title": "希望-所感",
+      "link": "https://www.zyzu.top/?post=29",
+      "description": "韩国科幻新片. 阅读全文",
+      "content": "韩国科幻新片. <a href=\"https://www.zyzu.top/?post=29\">阅读全文</a>",
+      "author": "智言自语",
+      "authorUrl": "https://zyzu.top",
+      "avatar": "https://zyzu.top/img/zyzu11.png",
+      "publishedAt": "2026-11-23T06:57:15.000Z",
+      "source": "智言自语",
+      "sourceUrl": "https://zyzu.top"
+    },
+    {
+      "id": "6b35c6bb2a52a502933b",
+      "title": "GPT Pro 账号被封了",
+      "link": "https://www.leorain.cn/article/the-gpt-pro-account-has-been-blocked",
+      "description": "快来点击阅读全文吧 ➜",
+      "content": "",
+      "author": "leorain",
+      "authorUrl": "https://www.leorain.cn",
+      "avatar": "https://www.leorain.cn/images/logo.png",
+      "publishedAt": "2026-11-23T06:48:14.000Z",
+      "source": "leorain",
+      "sourceUrl": "https://www.leorain.cn"
+    },
+    {
       "id": "29a029a1b46d626b3b54",
       "title": "2026 OSGJ 日志一：〈滚幕〉",
       "link": "https://xingwangzhe.fun/posts/osgj-devlog-1-credits/",
@@ -573,19 +664,6 @@
       "sourceUrl": "https://blog.somoe.xyz/"
     },
     {
-      "id": "851850410ebed0f68d52",
-      "title": "星球档案馆：程序化星球生成与探索",
-      "link": "https://somoe.xyz/blog/20261122-%E6%98%9F%E7%90%83%E6%A1%A3%E6%A1%88%E9%A6%86%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88",
-      "description": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
-      "content": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:56:47.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
-    },
-    {
       "id": "ab53348825b617ec0374",
       "title": "项目分享：最近囤的一批有趣项目与链接",
       "link": "https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB",
@@ -599,19 +677,6 @@
       "sourceUrl": "https://blog.somoe.xyz/"
     },
     {
-      "id": "c1419923728590f673a8",
-      "title": "项目分享：最近囤的一批有趣项目与链接",
-      "link": "https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB",
-      "description": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
-      "content": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:52:08.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
-    },
-    {
       "id": "3ce348c09471ea881d77",
       "title": "Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat",
       "link": "https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2",
@@ -623,19 +688,6 @@
       "publishedAt": "2026-11-22T08:41:23.000Z",
       "source": "QiuMonster's Ocean Book",
       "sourceUrl": "https://blog.somoe.xyz/"
-    },
-    {
-      "id": "f73b8dad5b9956b07e79",
-      "title": "Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat",
-      "link": "https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2",
-      "description": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
-      "content": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:41:23.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
     },
     {
       "id": "9a02d796fdfd2d2cad86",
@@ -1054,6 +1106,19 @@
       "sourceUrl": "https://chrison.cn"
     },
     {
+      "id": "eb9830e4206eeda37b52",
+      "title": "再见了豫FD186xx",
+      "link": "https://www.leorain.cn/article/non-local-residents-can-apply-for-a-new-energy-small-car-license-plate-in-hangzhou",
+      "description": "快来点击阅读全文吧 ➜",
+      "content": "",
+      "author": "leorain",
+      "authorUrl": "https://www.leorain.cn",
+      "avatar": "https://www.leorain.cn/images/logo.png",
+      "publishedAt": "2026-11-21T03:29:03.000Z",
+      "source": "leorain",
+      "sourceUrl": "https://www.leorain.cn"
+    },
+    {
       "id": "a92e0da76504b62a3049",
       "title": "Astro Shiroe 配置、迁移及优化",
       "link": "https://sssr7844.qzz.io/posts/config-astro-shirone/",
@@ -1431,6 +1496,19 @@
       "sourceUrl": "https://n22b64.cn"
     },
     {
+      "id": "749f1ced91311ecf7eb8",
+      "title": "园子更新小记：让加载更自然，让评论更顺畅",
+      "link": "https://xiaoxi.ac.cn/post/202611170801",
+      "description": "今天对博客进行了一轮体验优化。",
+      "content": "今天对博客进行了一轮体验优化。",
+      "author": "小曦的园子",
+      "authorUrl": "https://xiaoxi.ac.cn",
+      "avatar": "https://img.xiaoxi.ac.cn/logo.png",
+      "publishedAt": "2026-11-17T15:16:00.000Z",
+      "source": "小曦的园子",
+      "sourceUrl": "https://xiaoxi.ac.cn"
+    },
+    {
       "id": "d5fbb82b2c622a048d94",
       "title": "「说说」记录人生中第一个被墙ip",
       "link": "https://upxuu.com/talk/2026-11-17-记录人生中第一个被墙ip/",
@@ -1494,6 +1572,19 @@
       "publishedAt": "2026-11-17T05:51:00.000Z",
       "source": "风·墨",
       "sourceUrl": "https://Vind.ink"
+    },
+    {
+      "id": "84a19fb368a7766bf851",
+      "title": "关于园子整体版权的说明",
+      "link": "https://xiaoxi.ac.cn/post/202608219829",
+      "description": "这是一篇关于园子整体版权的说明文章。",
+      "content": "这是一篇关于园子整体版权的说明文章。",
+      "author": "小曦的园子",
+      "authorUrl": "https://xiaoxi.ac.cn",
+      "avatar": "https://img.xiaoxi.ac.cn/logo.png",
+      "publishedAt": "2026-11-17T05:45:00.000Z",
+      "source": "小曦的园子",
+      "sourceUrl": "https://xiaoxi.ac.cn"
     },
     {
       "id": "3bcd3ffb379e6309a34d",
@@ -1676,62 +1767,10 @@
       "publishedAt": "2026-11-14T16:19:38.000Z",
       "source": "Wangxinyang",
       "sourceUrl": "https://wangxinyang.top"
-    },
-    {
-      "id": "f032f290d8b679272601",
-      "title": "总结了一些设计类的skills",
-      "link": "https://mingcy.cn/2026/11/14/skills-recommend/",
-      "description": "在做网页或者PPt的时候AI总是不聪明，看到大佬做出来的效果总是很好看，或许就是因为skills没有用对",
-      "content": "在做网页或者PPt的时候AI总是不聪明，看到大佬做出来的效果总是很好看，或许就是因为skills没有用对",
-      "author": "茗辰原",
-      "authorUrl": "https://mingcy.cn",
-      "avatar": "https://mingcy.cn/image/mcy.png",
-      "publishedAt": "2026-11-14T12:00:00.000Z",
-      "source": "茗辰原",
-      "sourceUrl": "https://mingcy.cn"
-    },
-    {
-      "id": "4ec955d00651f0df1bcf",
-      "title": "父亲的新药批了——芪秦通痹片",
-      "link": "https://upxuu.com/posts/20261114/",
-      "description": "父亲主导的第二个中药创新药芪秦通痹片获国家药监局批准上市。平时惜字如金的他破天荒发了条二十多字的朋友圈庆祝，而我这次记住的不只是获批本身。",
-      "content": "父亲主导的第二个中药创新药芪秦通痹片获国家药监局批准上市。平时惜字如金的他破天荒发了条二十多字的朋友圈庆祝，而我这次记住的不只是获批本身。",
-      "author": "UpXuu's blog",
-      "authorUrl": "https://upxuu.com",
-      "avatar": "https://upxuu.com/images/me.jpg",
-      "publishedAt": "2026-11-14T11:43:56.000Z",
-      "source": "UpXuu's blog",
-      "sourceUrl": "https://upxuu.com"
-    },
-    {
-      "id": "a5157569f60c0adc3c5c",
-      "title": "花了一晚上，又改了个网站主题风格",
-      "link": "https://chrison.cn/live/537.html",
-      "description": "花了一晚上，又改了个网站主题风格 消耗了5.7亿token 越来越喜欢简约风格了，看着比较舒服",
-      "content": "花了一晚上，又改了个网站主题风格 消耗了5.7亿token 越来越喜欢简约风格了，看着比较舒服",
-      "author": "目的地-Destination",
-      "authorUrl": "https://chrison.cn",
-      "avatar": "https://chrison.cn/logo.webp",
-      "publishedAt": "2026-11-14T07:27:50.000Z",
-      "source": "目的地-Destination",
-      "sourceUrl": "https://chrison.cn"
-    },
-    {
-      "id": "aedf98572c15eeadf194",
-      "title": "服务器商家封smtp",
-      "link": "https://blog.lqay.cn/index.php/2026/11/14/%e6%9c%8d%e5%8a%a1%e5%99%a8%e5%95%86%e5%ae%b6%e5%b0%81smtp/",
-      "description": "一到家看网站天塌了，邮件发不出去导致申请友链也会失败 所以2026年11月份左右申请过友链的重新申请一下 目前 [&#8230;]",
-      "content": "一到家看网站天塌了，邮件发不出去导致申请友链也会失败 所以2026年11月份左右申请过友链的重新申请一下 目前 [&#8230;]",
-      "author": "流欺の个人博客",
-      "authorUrl": "https://blog.lqay.cn/",
-      "avatar": "https://tc.lqay.cn/LightPicture/2026/03/5f64e0f0f361e19c.png",
-      "publishedAt": "2026-11-14T06:08:46.000Z",
-      "source": "流欺の个人博客",
-      "sourceUrl": "https://blog.lqay.cn/"
     }
   ],
-  "generatedAt": "2026-11-29T04:57:49.651Z",
-  "rangeStart": "2026-11-14T04:57:49.651Z",
-  "rangeEnd": "2026-11-29T04:57:49.651Z",
-  "total": 133
+  "generatedAt": "2026-11-29T14:53:22.038Z",
+  "rangeStart": "2026-11-14T14:53:22.038Z",
+  "rangeEnd": "2026-11-29T14:53:22.038Z",
+  "total": 136
 }
