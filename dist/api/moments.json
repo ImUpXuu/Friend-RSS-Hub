@@ -1,6 +1,84 @@
 {
   "items": [
     {
+      "id": "31bfcd27134b1c7fbe07",
+      "title": "尝试制作格斗游戏",
+      "link": "https://wang618.cn/chang-shi-zhi-zuo-ge-dou-you-xi.html",
+      "description": "正在尝试用 AI 制作一款 2D 纸片风格 格斗游戏，定名《纸片格斗》。目前属于初版，仅上线 4 名格斗家角色，大量动作帧尚在绘制中，整体还比较简陋，持续打磨中！ 体验地址： https://wan3.wang618.cn/game/纸片格斗/",
+      "content": "<p>正在尝试用 AI 制作一款 2D 纸片风格 格斗游戏，定名《纸片格斗》。目前属于初版，仅上线 4 名格斗家角色，大量动作帧尚在绘制中，整体还比较简陋，持续打磨中！<br />\n体验地址：<a href=\"https://wan3.wang618.cn/game/纸片格斗/\">https://wan3.wang618.cn/game/纸片格斗/</a><br />\n<img src=\"https://wang618.cn/content/uploadfile/202611/a8b41796061393.webp\" alt=\"纸片格斗.webp\" /></p>",
+      "author": "旺东自留地",
+      "authorUrl": "https://wang618.cn/",
+      "avatar": "https://wang618.cn/logo.gif",
+      "publishedAt": "2026-11-30T17:51:55.000Z",
+      "source": "旺东自留地",
+      "sourceUrl": "https://wang618.cn/"
+    },
+    {
+      "id": "fa10e8e7e2a7be7e97bd",
+      "title": "大叔的婚礼",
+      "link": "https://www.imcry.vip/post/2026-11-30-2032/",
+      "description": "我的大叔，是老爸的堂弟，差不多四十岁的年纪，总算要结婚了。 距离上一次大叔邀请我回老家已经快60天了，而这一次在婚礼前的前几天喊了我。",
+      "content": "\n\n<p>我的大叔，是老爸的堂弟，差不多四十岁的年纪，总算要结婚了。</p>\n<p>距离上一次大叔邀请我回老家已经快60天了，而这一次在婚礼前的前几天喊了我。</p>",
+      "author": "初然忆",
+      "authorUrl": "https://www.imcry.vip",
+      "avatar": "https://www.imcry.vip/img/avatar.png",
+      "publishedAt": "2026-11-30T12:47:32.000Z",
+      "source": "初然忆",
+      "sourceUrl": "https://www.imcry.vip"
+    },
+    {
+      "id": "69c09bf2ebd6a37ffc45",
+      "title": "“毒教材”重出江湖?人教版九年级下册道法课本封面出现畸形手",
+      "link": "https://lcrworld.xyz/articles/82",
+      "description": "人教版九年级下册道德与法治课本封面的主要任务的手有六根手指，难道审核教材的时候就没发现么?疑似“毒教材”重出江湖",
+      "content": "人教版九年级下册道德与法治课本封面的主要任务的手有六根手指，难道审核教材的时候就没发现么?疑似“毒教材”重出江湖",
+      "author": "lcrworld",
+      "authorUrl": "https://lcrworld.xyz",
+      "avatar": "https://lcrworld.xyz/default-avatar.jpeg",
+      "publishedAt": "2026-11-30T12:33:02.000Z",
+      "source": "lcrworld",
+      "sourceUrl": "https://lcrworld.xyz"
+    },
+    {
+      "id": "620ad2afbfc6764c89bf",
+      "title": "睡醒一小时，迷迷糊糊上错车",
+      "link": "https://www.imcry.vip/post/2026-11-30-1903/",
+      "description": "我记得我是五六点入睡，在上床前设置了十二点的闹钟。 十一点，我迷迷糊糊睁开了眼，心跳很快，立马从床上找出手机查看时间。",
+      "content": "\n\n<p>我记得我是五六点入睡，在上床前设置了十二点的闹钟。</p>\n<p>十一点，我迷迷糊糊睁开了眼，心跳很快，立马从床上找出手机查看时间。</p>",
+      "author": "初然忆",
+      "authorUrl": "https://www.imcry.vip",
+      "avatar": "https://www.imcry.vip/img/avatar.png",
+      "publishedAt": "2026-11-30T11:22:03.000Z",
+      "source": "初然忆",
+      "sourceUrl": "https://www.imcry.vip"
+    },
+    {
+      "id": "4c128dbf2b0022635745",
+      "title": "LiMhy博客系统，也有自己后台APP了",
+      "link": "https://i.lilog.cn/post/post-99580dde4d69ce3b",
+      "description": "今年年初开始做 LiMhy 博客系统时，我的设计就一直偏向移动端。页面在手机上怎么看，操作起来方不方便，都是我比较在意的事情。现在，这套系统又有了自己的第一款后台 APP，我给它取名叫「LiMhy系统管家」。 写到说起移动端，这还得往前讲一点哈哈。 以前的博客叫「李的日志」，用的是typecho，主...",
+      "content": "今年年初开始做 LiMhy 博客系统时，我的设计就一直偏向移动端。页面在手机上怎么看，操作起来方不方便，都是我比较在意的事情。现在，这套系统又有了自己的第一款后台 APP，我给它取名叫「LiMhy系统管家」。 写到说起移动端，这还得往前讲一点哈哈。 以前的博客叫「李的日志」，用的是typecho，主题选了博客圈彼岸临窗大佬博客开发的OneBlog。他这个主题本身就设计得很用心，当时我在它的基础上魔...",
+      "author": "LiMhy'Blog",
+      "authorUrl": "https://i.lilog.cn",
+      "avatar": "https://www.google.com/s2/favicons?domain=i.lilog.cn&sz=128",
+      "publishedAt": "2026-11-30T10:57:00.000Z",
+      "source": "LiMhy'Blog",
+      "sourceUrl": "https://i.lilog.cn"
+    },
+    {
+      "id": "b4e179e5311b4134ac6f",
+      "title": "推荐图片压缩转换工具",
+      "link": "https://vind.ink/IT-digital/Obabys-PicPress.html",
+      "description": "给诸位博主、需要整理图片的小伙伴们推荐一下博友 Obaby 开发的图片批量压缩转换软件：PicPress 轻压，纯免费，无广告。本地处理 · 图片不上传PicPress 轻压是一款跨平台桌面工具...",
+      "content": "给诸位博主、需要整理图片的小伙伴们推荐一下博友 Obaby 开发的图片批量压缩转换软件：PicPress 轻压，纯免费，无广告。本地处理 · 图片不上传PicPress 轻压是一款跨平台桌面工具...",
+      "author": "风·墨",
+      "authorUrl": "https://Vind.ink",
+      "avatar": "https://Vind.ink/icon.png",
+      "publishedAt": "2026-11-30T09:40:00.000Z",
+      "source": "风·墨",
+      "sourceUrl": "https://Vind.ink"
+    },
+    {
       "id": "15c58e15aec5ea927f55",
       "title": "插件更新 2026-11-30",
       "link": "https://vind.ink/Typecho-plugins-themes/1104.html",
@@ -12,6 +90,19 @@
       "publishedAt": "2026-11-30T02:30:00.000Z",
       "source": "风·墨",
       "sourceUrl": "https://Vind.ink"
+    },
+    {
+      "id": "5fb52cc20eb40fceea7a",
+      "title": "我做了个能先看未来、再改变结果的解谜游戏〈守望〉，现在可以试玩了",
+      "link": "https://blog.sayori.org/posts/osgj-finished/",
+      "description": "对于守望的复盘和总结，游戏已经完成，可以在godothub或者itch.io上面试玩",
+      "content": "对于守望的复盘和总结，游戏已经完成，可以在godothub或者itch.io上面试玩",
+      "author": "Amiya的书桌",
+      "authorUrl": "https://blog.sayori.org/",
+      "avatar": "https://blog.sayori.org/assets/profile/avatar-sayori.jpg",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "source": "Amiya的书桌",
+      "sourceUrl": "https://blog.sayori.org/"
     },
     {
       "id": "60657b4db14a1391cbb0",
@@ -38,19 +129,6 @@
       "publishedAt": "2026-11-29T15:30:00.000Z",
       "source": "QiuMonster's Ocean Book",
       "sourceUrl": "https://blog.somoe.xyz/"
-    },
-    {
-      "id": "75bdb21ca041b969bfd3",
-      "title": "Somoe Chat 开源发布",
-      "link": "https://somoe.xyz/blog/20261129-Somoe-Chat%E5%BC%80%E6%BA%90%E5%8F%91%E5%B8%83/",
-      "description": "Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。",
-      "content": "Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-29T15:30:00.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
     },
     {
       "id": "b98c5c3bfedb8e330e47",
@@ -90,6 +168,19 @@
       "publishedAt": "2026-11-29T09:37:00.000Z",
       "source": "拾音集",
       "sourceUrl": "https://blog.tibtob.cn/"
+    },
+    {
+      "id": "f0e6d987eaefe20a012a",
+      "title": "中国万事达？人民币万事达？万事网联？一文讲懂 Mastercard 与万事网联的关系",
+      "link": "https://blog.imysen.com/037-mastercard/",
+      "description": "万事达（Mastercard）和万事网联（Mastercard NetsUnion）究竟是什么关系？为什么现在国内发行的万事达卡，和以前的万事达卡有所不同？",
+      "content": "万事达（Mastercard）和万事网联（Mastercard NetsUnion）究竟是什么关系？为什么现在国内发行的万事达卡，和以前的万事达卡有所不同？",
+      "author": "Yunsen的小窝",
+      "authorUrl": "https://blog.imysen.com",
+      "avatar": "https://img.alicdn.com/bao/uploaded/i4/O1CN01TWOpM42DSyY5nC0hM_!!0-mtopupload.jpg",
+      "publishedAt": "2026-11-28T19:04:12.000Z",
+      "source": "Yunsen的小窝",
+      "sourceUrl": "https://blog.imysen.com"
     },
     {
       "id": "50775726f00db623b9bd",
@@ -168,6 +259,19 @@
       "publishedAt": "2026-11-28T11:37:00.000Z",
       "source": "新锐博客",
       "sourceUrl": "https://blog.xrbk.cn"
+    },
+    {
+      "id": "3a67af3c257652b841ec",
+      "title": "梦境——从压到小孩儿脚到车被盗",
+      "link": "https://www.leorain.cn/article/i-dreamed-of-pressing-the-foot-of-my-neighbors-child",
+      "description": "快来点击阅读全文吧 ➜",
+      "content": "",
+      "author": "leorain",
+      "authorUrl": "https://www.leorain.cn",
+      "avatar": "https://www.leorain.cn/images/logo.png",
+      "publishedAt": "2026-11-28T07:06:58.000Z",
+      "source": "leorain",
+      "sourceUrl": "https://www.leorain.cn"
     },
     {
       "id": "f9f73855eba8c2b3cdf8",
@@ -339,8 +443,8 @@
       "sourceUrl": "https://blog.amamo.top"
     },
     {
-      "id": "749542f2fbbd4c69a1f4",
-      "title": "一些未完成的想法，记录于此",
+      "id": "c2f7ff6bb16f9982e48a",
+      "title": "我想要怎样的 AI 长期伴侣：一些未完成的想法",
       "link": "https://blog.sayori.org/posts/some-future-expectations/",
       "description": "未完成的思考，期待AI超级伴侣哈哈",
       "content": "未完成的思考，期待AI超级伴侣哈哈",
@@ -612,6 +716,19 @@
       "sourceUrl": "https://zyzu.top"
     },
     {
+      "id": "6b35c6bb2a52a502933b",
+      "title": "GPT Pro 账号被封了",
+      "link": "https://www.leorain.cn/article/the-gpt-pro-account-has-been-blocked",
+      "description": "快来点击阅读全文吧 ➜",
+      "content": "",
+      "author": "leorain",
+      "authorUrl": "https://www.leorain.cn",
+      "avatar": "https://www.leorain.cn/images/logo.png",
+      "publishedAt": "2026-11-23T06:48:14.000Z",
+      "source": "leorain",
+      "sourceUrl": "https://www.leorain.cn"
+    },
+    {
       "id": "29a029a1b46d626b3b54",
       "title": "2026 OSGJ 日志一：〈滚幕〉",
       "link": "https://xingwangzhe.fun/posts/osgj-devlog-1-credits/",
@@ -690,19 +807,6 @@
       "sourceUrl": "https://blog.somoe.xyz/"
     },
     {
-      "id": "0b43ddbd63a66633d288",
-      "title": "星球档案馆：程序化星球生成与探索",
-      "link": "https://somoe.xyz/blog/20261122-%E6%98%9F%E7%90%83%E6%A1%A3%E6%A1%88%E9%A6%86%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88/",
-      "description": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
-      "content": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:56:47.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
-    },
-    {
       "id": "fce3dae33c03f9fc408d",
       "title": "项目分享：最近囤的一批有趣项目与链接",
       "link": "https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB/",
@@ -716,19 +820,6 @@
       "sourceUrl": "https://blog.somoe.xyz/"
     },
     {
-      "id": "1769cfe53fd624582975",
-      "title": "项目分享：最近囤的一批有趣项目与链接",
-      "link": "https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB/",
-      "description": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
-      "content": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:52:08.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
-    },
-    {
       "id": "31c2a82af746840d802a",
       "title": "Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat",
       "link": "https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2/",
@@ -740,19 +831,6 @@
       "publishedAt": "2026-11-22T08:41:23.000Z",
       "source": "QiuMonster's Ocean Book",
       "sourceUrl": "https://blog.somoe.xyz/"
-    },
-    {
-      "id": "c348845e918cd01eadbe",
-      "title": "Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat",
-      "link": "https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2/",
-      "description": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
-      "content": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:41:23.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
     },
     {
       "id": "9a02d796fdfd2d2cad86",
@@ -1169,6 +1247,19 @@
       "publishedAt": "2026-11-21T07:15:47.000Z",
       "source": "目的地-Destination",
       "sourceUrl": "https://chrison.cn"
+    },
+    {
+      "id": "eb9830e4206eeda37b52",
+      "title": "再见了豫FD186xx",
+      "link": "https://www.leorain.cn/article/non-local-residents-can-apply-for-a-new-energy-small-car-license-plate-in-hangzhou",
+      "description": "快来点击阅读全文吧 ➜",
+      "content": "",
+      "author": "leorain",
+      "authorUrl": "https://www.leorain.cn",
+      "avatar": "https://www.leorain.cn/images/logo.png",
+      "publishedAt": "2026-11-21T03:29:03.000Z",
+      "source": "leorain",
+      "sourceUrl": "https://www.leorain.cn"
     },
     {
       "id": "a92e0da76504b62a3049",
@@ -1704,19 +1795,6 @@
       "sourceUrl": "https://reimu0721.xyz/"
     },
     {
-      "id": "1e134f63fd5f00bf83e3",
-      "title": "近期情况",
-      "link": "https://vind.ink/Status/1030.html",
-      "description": "这个最近，指的是大约从11月初开始，大概一直持续到 12 月上旬。关于照片我之前拍的照片，能发的都发过了，不能发的当然也不会发布🤭乐器展照片是10月底拍的，11月初就都处理完了，分批发布的。这半...",
-      "content": "这个最近，指的是大约从11月初开始，大概一直持续到 12 月上旬。关于照片我之前拍的照片，能发的都发过了，不能发的当然也不会发布🤭乐器展照片是10月底拍的，11月初就都处理完了，分批发布的。这半...",
-      "author": "风·墨",
-      "authorUrl": "https://Vind.ink",
-      "avatar": "https://Vind.ink/icon.png",
-      "publishedAt": "2026-11-16T04:05:00.000Z",
-      "source": "风·墨",
-      "sourceUrl": "https://Vind.ink"
-    },
-    {
       "id": "6f057d93169d4cfd8112",
       "title": "不止一次梦到那间屋子",
       "link": "https://www.imcry.vip/post/2026-11-16-724/",
@@ -1754,23 +1832,10 @@
       "publishedAt": "2026-11-15T18:03:00.000Z",
       "source": "新锐博客",
       "sourceUrl": "https://blog.xrbk.cn"
-    },
-    {
-      "id": "2ba878a74577296bf465",
-      "title": "Murmur：用 GitHub Issue 写说说的小站",
-      "link": "https://blog.furryawa.com/posts/54726/",
-      "description": "开个 issue 就是发一条说说，编辑、关闭、删除都跟着变，站点是纯静态的，挂在 GitHub Pages 上。",
-      "content": "开个 issue 就是发一条说说，编辑、关闭、删除都跟着变，站点是纯静态的，挂在 GitHub Pages 上。",
-      "author": "龙星划空",
-      "authorUrl": "https://furrity.pages.dev/",
-      "avatar": "https://furrity.pages.dev/images/atiq.png",
-      "publishedAt": "2026-11-15T13:20:00.000Z",
-      "source": "龙星划空",
-      "sourceUrl": "https://furrity.pages.dev/"
     }
   ],
-  "generatedAt": "2026-11-30T05:36:10.365Z",
-  "rangeStart": "2026-11-15T05:36:10.365Z",
-  "rangeEnd": "2026-11-30T05:36:10.365Z",
-  "total": 136
+  "generatedAt": "2026-11-30T18:00:21.756Z",
+  "rangeStart": "2026-11-15T18:00:21.756Z",
+  "rangeEnd": "2026-11-30T18:00:21.756Z",
+  "total": 141
 }
