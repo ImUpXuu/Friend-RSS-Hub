@@ -1,11 +1,63 @@
 {
   "items": [
     {
+      "id": "8f6055cd73a84351304a",
+      "title": "FlowForge：把重复工作变成一张流程图",
+      "link": "https://n22b64.cn/blog/home/article/104",
+      "description": "FlowForge：把重复工作变成一张流程图",
+      "content": "FlowForge：把重复工作变成一张流程图",
+      "author": "拾光纪",
+      "authorUrl": "https://n22b64.cn",
+      "avatar": "https://n22b64.cn/%E5%85%83%E8%AE%A4%E7%9F%A5%E5%AF%BC%E5%B8%88.png",
+      "publishedAt": "2026-12-01T08:00:47.000Z",
+      "source": "拾光纪",
+      "sourceUrl": "https://n22b64.cn"
+    },
+    {
+      "id": "a8249bb1d763c7ef55ed",
+      "title": "单机版《奇迹 Mu》制作中",
+      "link": "https://vind.ink/Blogervoice/1134.html",
+      "description": "20多年前，有一款网络游戏《奇迹 Mu》，号称是首款3D网游（后来说最多算是2.5D）。在那个时代，这是一款技能特效非常华丽，装备无比精美的游戏了。记得学校订阅的学习报刊上，还曾有一段时间连载这...",
+      "content": "20多年前，有一款网络游戏《奇迹 Mu》，号称是首款3D网游（后来说最多算是2.5D）。在那个时代，这是一款技能特效非常华丽，装备无比精美的游戏了。记得学校订阅的学习报刊上，还曾有一段时间连载这...",
+      "author": "风·墨",
+      "authorUrl": "https://Vind.ink",
+      "avatar": "https://Vind.ink/icon.png",
+      "publishedAt": "2026-12-01T07:45:00.000Z",
+      "source": "风·墨",
+      "sourceUrl": "https://Vind.ink"
+    },
+    {
+      "id": "3f62865f58424f3b4d08",
+      "title": "用 XIAO ESP32-S3 Sense + 3D打印，从零手搓一个智能自行车尾灯（阶段性总结）",
+      "link": "https://wangxinyang.top/archives/zhi-neng-zi-xing-che-wei-deng-xiang-mu-jin-zhan",
+      "description": "这不是前段时间我在博客里发了一篇有关于”在vs code内使用 Platform IO插件来对Seeed Studio XIAO ESP32-S3 Sense进行开发“的博文嘛 https://www.wangxiny",
+      "content": "<img src=\"https://wangxinyang.top/plugins/feed/assets/telemetry.gif?title=%E7%94%A8%20XIAO%20ESP32-S3%20Sense%20%2B%203D%E6%89%93%E5%8D%B0%EF%BC%8C%E4%BB%8E%E9%9B%B6%E6%89%8B%E6%90%93%E4%B8%80%E4%B8%AA%E6%99%BA%E8%83%BD%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B0%BE%E7%81%AF%EF%BC%88%E9%98%B6%E6%AE%B5%E6%80%A7%E6%80%BB%E7%BB%93%EF%BC%89&amp;url=/archives/zhi-neng-zi-xing-che-wei-deng-xiang-mu-jin-zhan\" width=\"1\" height=\"1\" alt=\"\" style=\"opacity:0;\">这不是前段时间我在博客里发了一篇有关于”在vs code内使用 Platform IO插件来对Seeed Studio XIAO ESP32-S3 Sense进行开发“的博文嘛 https://www.wangxiny",
+      "author": "Wangxinyang",
+      "authorUrl": "https://wangxinyang.top",
+      "avatar": "https://wangxinyang.top/avatar.png",
+      "publishedAt": "2026-12-01T05:30:07.000Z",
+      "source": "Wangxinyang",
+      "sourceUrl": "https://wangxinyang.top"
+    },
+    {
+      "id": "58cd769d7e3d3187ff30",
+      "title": "推荐图片压缩转换工具（26.12.01更新）",
+      "link": "https://vind.ink/IT-digital/Obabys-PicPress.html",
+      "description": "给诸位博主、需要整理图片的小伙伴们推荐一下博友 Obaby 开发的图片批量压缩转换软件：PicPress 轻压，纯免费，无广告。本地处理 · 图片不上传PicPress 轻压是一款跨平台桌面工具...",
+      "content": "给诸位博主、需要整理图片的小伙伴们推荐一下博友 Obaby 开发的图片批量压缩转换软件：PicPress 轻压，纯免费，无广告。本地处理 · 图片不上传PicPress 轻压是一款跨平台桌面工具...",
+      "author": "风·墨",
+      "authorUrl": "https://Vind.ink",
+      "avatar": "https://Vind.ink/icon.png",
+      "publishedAt": "2026-12-01T04:12:00.000Z",
+      "source": "风·墨",
+      "sourceUrl": "https://Vind.ink"
+    },
+    {
       "id": "31bfcd27134b1c7fbe07",
       "title": "尝试制作格斗游戏",
       "link": "https://wang618.cn/chang-shi-zhi-zuo-ge-dou-you-xi.html",
-      "description": "正在尝试用 AI 制作一款 2D 纸片风格 格斗游戏，定名《纸片格斗》。目前属于初版，仅上线 4 名格斗家角色，大量动作帧尚在绘制中，整体还比较简陋，持续打磨中！ 体验地址： https://wan3.wang618.cn/game/纸片格斗/",
-      "content": "<p>正在尝试用 AI 制作一款 2D 纸片风格 格斗游戏，定名《纸片格斗》。目前属于初版，仅上线 4 名格斗家角色，大量动作帧尚在绘制中，整体还比较简陋，持续打磨中！<br />\n体验地址：<a href=\"https://wan3.wang618.cn/game/纸片格斗/\">https://wan3.wang618.cn/game/纸片格斗/</a><br />\n<img src=\"https://wang618.cn/content/uploadfile/202611/a8b41796061393.webp\" alt=\"纸片格斗.webp\" /></p>",
+      "description": "正在尝试用 AI 制作一款 2D 纸片风格 格斗游戏，定名《纸片格斗》。目前属于初版，仅上线 4 名格斗家角色，大量动作帧尚在绘制中，整体非常简陋，持续打磨中！ 体验地址： https://wan3.wang618.cn/game/纸片格斗/",
+      "content": "<p>正在尝试用 AI 制作一款 2D 纸片风格 格斗游戏，定名《纸片格斗》。目前属于初版，仅上线 4 名格斗家角色，大量动作帧尚在绘制中，整体非常简陋，持续打磨中！<br />\n体验地址：<a href=\"https://wan3.wang618.cn/game/纸片格斗/\">https://wan3.wang618.cn/game/纸片格斗/</a><br />\n<img src=\"https://wang618.cn/content/uploadfile/202611/a8b41796061393.webp\" alt=\"纸片格斗.webp\" /></p>",
       "author": "旺东自留地",
       "authorUrl": "https://wang618.cn/",
       "avatar": "https://wang618.cn/logo.gif",
@@ -51,32 +103,6 @@
       "publishedAt": "2026-11-30T11:22:03.000Z",
       "source": "初然忆",
       "sourceUrl": "https://www.imcry.vip"
-    },
-    {
-      "id": "4c128dbf2b0022635745",
-      "title": "LiMhy博客系统，也有自己后台APP了",
-      "link": "https://i.lilog.cn/post/post-99580dde4d69ce3b",
-      "description": "今年年初开始做 LiMhy 博客系统时，我的设计就一直偏向移动端。页面在手机上怎么看，操作起来方不方便，都是我比较在意的事情。现在，这套系统又有了自己的第一款后台 APP，我给它取名叫「LiMhy系统管家」。 写到说起移动端，这还得往前讲一点哈哈。 以前的博客叫「李的日志」，用的是typecho，主...",
-      "content": "今年年初开始做 LiMhy 博客系统时，我的设计就一直偏向移动端。页面在手机上怎么看，操作起来方不方便，都是我比较在意的事情。现在，这套系统又有了自己的第一款后台 APP，我给它取名叫「LiMhy系统管家」。 写到说起移动端，这还得往前讲一点哈哈。 以前的博客叫「李的日志」，用的是typecho，主题选了博客圈彼岸临窗大佬博客开发的OneBlog。他这个主题本身就设计得很用心，当时我在它的基础上魔...",
-      "author": "LiMhy'Blog",
-      "authorUrl": "https://i.lilog.cn",
-      "avatar": "https://www.google.com/s2/favicons?domain=i.lilog.cn&sz=128",
-      "publishedAt": "2026-11-30T10:57:00.000Z",
-      "source": "LiMhy'Blog",
-      "sourceUrl": "https://i.lilog.cn"
-    },
-    {
-      "id": "b4e179e5311b4134ac6f",
-      "title": "推荐图片压缩转换工具",
-      "link": "https://vind.ink/IT-digital/Obabys-PicPress.html",
-      "description": "给诸位博主、需要整理图片的小伙伴们推荐一下博友 Obaby 开发的图片批量压缩转换软件：PicPress 轻压，纯免费，无广告。本地处理 · 图片不上传PicPress 轻压是一款跨平台桌面工具...",
-      "content": "给诸位博主、需要整理图片的小伙伴们推荐一下博友 Obaby 开发的图片批量压缩转换软件：PicPress 轻压，纯免费，无广告。本地处理 · 图片不上传PicPress 轻压是一款跨平台桌面工具...",
-      "author": "风·墨",
-      "authorUrl": "https://Vind.ink",
-      "avatar": "https://Vind.ink/icon.png",
-      "publishedAt": "2026-11-30T09:40:00.000Z",
-      "source": "风·墨",
-      "sourceUrl": "https://Vind.ink"
     },
     {
       "id": "15c58e15aec5ea927f55",
@@ -129,6 +155,19 @@
       "publishedAt": "2026-11-29T15:30:00.000Z",
       "source": "QiuMonster's Ocean Book",
       "sourceUrl": "https://blog.somoe.xyz/"
+    },
+    {
+      "id": "75bdb21ca041b969bfd3",
+      "title": "Somoe Chat 开源发布",
+      "link": "https://somoe.xyz/blog/20261129-Somoe-Chat%E5%BC%80%E6%BA%90%E5%8F%91%E5%B8%83/",
+      "description": "Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。",
+      "content": "Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。",
+      "author": "Somoe Home",
+      "authorUrl": "https://somoe.xyz",
+      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
+      "publishedAt": "2026-11-29T15:30:00.000Z",
+      "source": "Somoe Home",
+      "sourceUrl": "https://somoe.xyz"
     },
     {
       "id": "b98c5c3bfedb8e330e47",
@@ -209,19 +248,6 @@
       "sourceUrl": "https://leenet.xyz"
     },
     {
-      "id": "fec42e76bef53b757b12",
-      "title": "我有一个AI他叫阿枢，这家伙想当我叔还会PUA",
-      "link": "https://blog.feng.pub/11202610124.html",
-      "description": "事情是这样的，最近 Workbuddy 的广告铺天盖地，而且还有很多博主利用 Workbuddy 做了很多程序 [&#8230;]",
-      "content": "事情是这样的，最近 Workbuddy 的广告铺天盖地，而且还有很多博主利用 Workbuddy 做了很多程序 [&#8230;]",
-      "author": "阿锋的小宇宙",
-      "authorUrl": "https://blog.feng.pub",
-      "avatar": "https://feng.pub/favicon.ico",
-      "publishedAt": "2026-11-28T15:10:28.000Z",
-      "source": "阿锋的小宇宙",
-      "sourceUrl": "https://blog.feng.pub"
-    },
-    {
       "id": "c56fc70ad5f54ef81266",
       "title": "【公告】评论区已恢复",
       "link": "https://xfchannel.top/announcements/#2",
@@ -261,19 +287,6 @@
       "sourceUrl": "https://blog.xrbk.cn"
     },
     {
-      "id": "3a67af3c257652b841ec",
-      "title": "梦境——从压到小孩儿脚到车被盗",
-      "link": "https://www.leorain.cn/article/i-dreamed-of-pressing-the-foot-of-my-neighbors-child",
-      "description": "快来点击阅读全文吧 ➜",
-      "content": "",
-      "author": "leorain",
-      "authorUrl": "https://www.leorain.cn",
-      "avatar": "https://www.leorain.cn/images/logo.png",
-      "publishedAt": "2026-11-28T07:06:58.000Z",
-      "source": "leorain",
-      "sourceUrl": "https://www.leorain.cn"
-    },
-    {
       "id": "f9f73855eba8c2b3cdf8",
       "title": "晨诗三版",
       "link": "https://wuqishi.com/archives/morning-poem-3-times",
@@ -311,19 +324,6 @@
       "publishedAt": "2026-11-27T19:00:00.000Z",
       "source": "姓王者的博客",
       "sourceUrl": "https://xingwangzhe.fun/"
-    },
-    {
-      "id": "9ca1bd4c46e12f93b627",
-      "title": "日子和谁过都一样吗？",
-      "link": "https://i.lilog.cn/post/209",
-      "description": "快两三个月没更新博文了。 这段时间也没忙什么，哈哈。每天照旧吃喝玩睡，玩困了就睡，睡到自然醒。我和女朋友就这样过着俩人佛系玩家的日子，一年又快过去了。不知不觉，我们在一起也四年了，最开始我们是网上认识的，她进了我的业务群，那时我还在读书，她也算我的消费客户，当时因为工作室业务需要，我做私域，从公众号...",
-      "content": "快两三个月没更新博文了。 这段时间也没忙什么，哈哈。每天照旧吃喝玩睡，玩困了就睡，睡到自然醒。我和女朋友就这样过着俩人佛系玩家的日子，一年又快过去了。不知不觉，我们在一起也四年了，最开始我们是网上认识的，她进了我的业务群，那时我还在读书，她也算我的消费客户，当时因为工作室业务需要，我做私域，从公众号转化，创建了有四十多个满员群，就这样我们认识到奔线，然后...哈哈，时间过得还挺快。她每天起得比我早...",
-      "author": "LiMhy'Blog",
-      "authorUrl": "https://i.lilog.cn",
-      "avatar": "https://www.google.com/s2/favicons?domain=i.lilog.cn&sz=128",
-      "publishedAt": "2026-11-27T08:11:00.000Z",
-      "source": "LiMhy'Blog",
-      "sourceUrl": "https://i.lilog.cn"
     },
     {
       "id": "30453b8a7d259230535f",
@@ -716,19 +716,6 @@
       "sourceUrl": "https://zyzu.top"
     },
     {
-      "id": "6b35c6bb2a52a502933b",
-      "title": "GPT Pro 账号被封了",
-      "link": "https://www.leorain.cn/article/the-gpt-pro-account-has-been-blocked",
-      "description": "快来点击阅读全文吧 ➜",
-      "content": "",
-      "author": "leorain",
-      "authorUrl": "https://www.leorain.cn",
-      "avatar": "https://www.leorain.cn/images/logo.png",
-      "publishedAt": "2026-11-23T06:48:14.000Z",
-      "source": "leorain",
-      "sourceUrl": "https://www.leorain.cn"
-    },
-    {
       "id": "29a029a1b46d626b3b54",
       "title": "2026 OSGJ 日志一：〈滚幕〉",
       "link": "https://xingwangzhe.fun/posts/osgj-devlog-1-credits/",
@@ -807,6 +794,19 @@
       "sourceUrl": "https://blog.somoe.xyz/"
     },
     {
+      "id": "0b43ddbd63a66633d288",
+      "title": "星球档案馆：程序化星球生成与探索",
+      "link": "https://somoe.xyz/blog/20261122-%E6%98%9F%E7%90%83%E6%A1%A3%E6%A1%88%E9%A6%86%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88/",
+      "description": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
+      "content": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
+      "author": "Somoe Home",
+      "authorUrl": "https://somoe.xyz",
+      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
+      "publishedAt": "2026-11-22T08:56:47.000Z",
+      "source": "Somoe Home",
+      "sourceUrl": "https://somoe.xyz"
+    },
+    {
       "id": "fce3dae33c03f9fc408d",
       "title": "项目分享：最近囤的一批有趣项目与链接",
       "link": "https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB/",
@@ -820,6 +820,19 @@
       "sourceUrl": "https://blog.somoe.xyz/"
     },
     {
+      "id": "1769cfe53fd624582975",
+      "title": "项目分享：最近囤的一批有趣项目与链接",
+      "link": "https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB/",
+      "description": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
+      "content": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
+      "author": "Somoe Home",
+      "authorUrl": "https://somoe.xyz",
+      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
+      "publishedAt": "2026-11-22T08:52:08.000Z",
+      "source": "Somoe Home",
+      "sourceUrl": "https://somoe.xyz"
+    },
+    {
       "id": "31c2a82af746840d802a",
       "title": "Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat",
       "link": "https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2/",
@@ -831,6 +844,19 @@
       "publishedAt": "2026-11-22T08:41:23.000Z",
       "source": "QiuMonster's Ocean Book",
       "sourceUrl": "https://blog.somoe.xyz/"
+    },
+    {
+      "id": "c348845e918cd01eadbe",
+      "title": "Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat",
+      "link": "https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2/",
+      "description": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
+      "content": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
+      "author": "Somoe Home",
+      "authorUrl": "https://somoe.xyz",
+      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
+      "publishedAt": "2026-11-22T08:41:23.000Z",
+      "source": "Somoe Home",
+      "sourceUrl": "https://somoe.xyz"
     },
     {
       "id": "9a02d796fdfd2d2cad86",
@@ -1249,19 +1275,6 @@
       "sourceUrl": "https://chrison.cn"
     },
     {
-      "id": "eb9830e4206eeda37b52",
-      "title": "再见了豫FD186xx",
-      "link": "https://www.leorain.cn/article/non-local-residents-can-apply-for-a-new-energy-small-car-license-plate-in-hangzhou",
-      "description": "快来点击阅读全文吧 ➜",
-      "content": "",
-      "author": "leorain",
-      "authorUrl": "https://www.leorain.cn",
-      "avatar": "https://www.leorain.cn/images/logo.png",
-      "publishedAt": "2026-11-21T03:29:03.000Z",
-      "source": "leorain",
-      "sourceUrl": "https://www.leorain.cn"
-    },
-    {
       "id": "a92e0da76504b62a3049",
       "title": "Astro Shiroe 配置、迁移及优化",
       "link": "https://sssr7844.qzz.io/posts/config-astro-shirone/",
@@ -1379,19 +1392,6 @@
       "sourceUrl": "https://mugcx.com"
     },
     {
-      "id": "9e8091e06abcda1fbf34",
-      "title": "站点小改：胶囊导航，强化粉色质感",
-      "link": "https://blog.feng.pub/1120269813.html",
-      "description": "这次小改主要是采用胶囊样式的导航，另外对配色做了一点提升，增强粉色质感。暗黑模式添加回来了，并对粉色暗黑模式做 [&#8230;]",
-      "content": "这次小改主要是采用胶囊样式的导航，另外对配色做了一点提升，增强粉色质感。暗黑模式添加回来了，并对粉色暗黑模式做 [&#8230;]",
-      "author": "阿锋的小宇宙",
-      "authorUrl": "https://blog.feng.pub",
-      "avatar": "https://feng.pub/favicon.ico",
-      "publishedAt": "2026-11-20T13:32:21.000Z",
-      "source": "阿锋的小宇宙",
-      "sourceUrl": "https://blog.feng.pub"
-    },
-    {
       "id": "f367ff8efb10c0f1e88f",
       "title": "Kali NetHunter Pro 当主力机用了一周：能打电话、能扫码付款吗？",
       "link": "https://bk.zhaozhiqiang.pw/1787.html",
@@ -1468,19 +1468,6 @@
       "publishedAt": "2026-11-19T11:57:21.000Z",
       "source": "旺东自留地",
       "sourceUrl": "https://wang618.cn/"
-    },
-    {
-      "id": "82ea28d9a452850c0a27",
-      "title": "5年啦！「阿锋的小宇宙」博客五周年",
-      "link": "https://blog.feng.pub/11202610065.html",
-      "description": "2021年11月19日 17:20，「阿锋的小宇宙 FENG.PUB」ICP备案审核通过，站点随即上线，开始了 [&#8230;]",
-      "content": "2021年11月19日 17:20，「阿锋的小宇宙 FENG.PUB」ICP备案审核通过，站点随即上线，开始了 [&#8230;]",
-      "author": "阿锋的小宇宙",
-      "authorUrl": "https://blog.feng.pub",
-      "avatar": "https://feng.pub/favicon.ico",
-      "publishedAt": "2026-11-19T09:20:00.000Z",
-      "source": "阿锋的小宇宙",
-      "sourceUrl": "https://blog.feng.pub"
     },
     {
       "id": "8ae4c4415ae3432a4563",
@@ -1587,19 +1574,6 @@
       "sourceUrl": "https://bk.zhaozhiqiang.pw/"
     },
     {
-      "id": "82a44a0758341de0a97c",
-      "title": "32个独立博客聚合站，你常去哪个聚合站",
-      "link": "https://blog.feng.pub/11202610032.html",
-      "description": "2021年的时候还没多少个博客聚合站，现在感觉多了不少，若梦博客、念头、万界书简、SitesLink等等。数不 [&#8230;]",
-      "content": "2021年的时候还没多少个博客聚合站，现在感觉多了不少，若梦博客、念头、万界书简、SitesLink等等。数不 [&#8230;]",
-      "author": "阿锋的小宇宙",
-      "authorUrl": "https://blog.feng.pub",
-      "avatar": "https://feng.pub/favicon.ico",
-      "publishedAt": "2026-11-18T06:21:34.000Z",
-      "source": "阿锋的小宇宙",
-      "sourceUrl": "https://blog.feng.pub"
-    },
-    {
       "id": "b5b07e824dcc22aa8537",
       "title": "一加 6T 刷 Kali NetHunter Pro 完整教程：从解锁到启用 OTG",
       "link": "https://bk.zhaozhiqiang.pw/1777.html",
@@ -1704,19 +1678,6 @@
       "sourceUrl": "https://reimu0721.xyz/"
     },
     {
-      "id": "81410b3b5533da38c56e",
-      "title": "三款 AI Agent 实测对比：豆包、Trae、WorkBuddy，谁更适合日常工作？",
-      "link": "https://vind.ink/AI-tools/1040.html",
-      "description": "本次测试由ChatGPT（网页版，免费）出题并评分。标签： 技术文档分析 · IT 运维诊断 · PHP 项目修复最近，我把豆包、Trae 和腾讯 WorkBuddy 放在一起做了一轮实际测试。...",
-      "content": "本次测试由ChatGPT（网页版，免费）出题并评分。标签： 技术文档分析 · IT 运维诊断 · PHP 项目修复最近，我把豆包、Trae 和腾讯 WorkBuddy 放在一起做了一轮实际测试。...",
-      "author": "风·墨",
-      "authorUrl": "https://Vind.ink",
-      "avatar": "https://Vind.ink/icon.png",
-      "publishedAt": "2026-11-17T05:51:00.000Z",
-      "source": "风·墨",
-      "sourceUrl": "https://Vind.ink"
-    },
-    {
       "id": "84a19fb368a7766bf851",
       "title": "关于园子整体版权的说明",
       "link": "https://xiaoxi.ac.cn/post/202608219829",
@@ -1793,49 +1754,10 @@
       "publishedAt": "2026-11-16T10:29:44.000Z",
       "source": "红白Reimu的小窝",
       "sourceUrl": "https://reimu0721.xyz/"
-    },
-    {
-      "id": "6f057d93169d4cfd8112",
-      "title": "不止一次梦到那间屋子",
-      "link": "https://www.imcry.vip/post/2026-11-16-724/",
-      "description": "早上慢慢回味自己一共做了几个梦，有熟悉的同学，也有那间我住了半年的屋子。 梦里大概是这样的，我把房间退租以后就一直空着，工作人员和我介绍，它一直在等着我回去。",
-      "content": "\n\n<p>早上慢慢回味自己一共做了几个梦，有熟悉的同学，也有那间我住了半年的屋子。</p>\n<p>梦里大概是这样的，我把房间退租以后就一直空着，工作人员和我介绍，它一直在等着我回去。</p>",
-      "author": "初然忆",
-      "authorUrl": "https://www.imcry.vip",
-      "avatar": "https://www.imcry.vip/img/avatar.png",
-      "publishedAt": "2026-11-15T23:35:24.000Z",
-      "source": "初然忆",
-      "sourceUrl": "https://www.imcry.vip"
-    },
-    {
-      "id": "1da8dcc2f2dfe96affc4",
-      "title": "瞎折腾",
-      "link": "https://wang618.cn/xia-zhe-teng.html",
-      "description": "托“短发女人”帮忙搓了个 Poki 宝玩风格 静态网页小游戏导航，用 EdgeOne Makers 免费部署，一分不花，访问速度拉满！最近 AI 网页小游戏爆发，很有意思，顺便让她帮忙汉化了几个小游戏。 摸鱼时间： https://moyu.wang618.cn/",
-      "content": "<p>托“短发女人”帮忙搓了个 Poki 宝玩风格 静态网页小游戏导航，用 EdgeOne Makers 免费部署，一分不花，访问速度拉满！最近 AI 网页小游戏爆发，很有意思，顺便让她帮忙汉化了几个小游戏。<br />\n摸鱼时间：<a href=\"https://moyu.wang618.cn/\">https://moyu.wang618.cn/</a><br />\n<img src=\"https://wang618.cn/content/uploadfile/202611/ab601794772013.webp\" alt=\"静态小游戏导航.webp\" /></p>",
-      "author": "旺东自留地",
-      "authorUrl": "https://wang618.cn/",
-      "avatar": "https://wang618.cn/logo.gif",
-      "publishedAt": "2026-11-15T19:45:41.000Z",
-      "source": "旺东自留地",
-      "sourceUrl": "https://wang618.cn/"
-    },
-    {
-      "id": "bf49dfd12be84f74fafa",
-      "title": "blogsclub入选每月拾光后白嫖鼠标垫",
-      "link": "https://blog.xrbk.cn/post/114.html",
-      "description": "快来点击阅读全文吧 ➜",
-      "content": "",
-      "author": "新锐博客",
-      "authorUrl": "https://blog.xrbk.cn",
-      "avatar": "https://www.google.com/s2/favicons?domain=blog.xrbk.cn&sz=128",
-      "publishedAt": "2026-11-15T18:03:00.000Z",
-      "source": "新锐博客",
-      "sourceUrl": "https://blog.xrbk.cn"
     }
   ],
-  "generatedAt": "2026-11-30T18:00:21.756Z",
-  "rangeStart": "2026-11-15T18:00:21.756Z",
-  "rangeEnd": "2026-11-30T18:00:21.756Z",
-  "total": 141
+  "generatedAt": "2026-12-01T08:27:01.615Z",
+  "rangeStart": "2026-11-16T08:27:01.615Z",
+  "rangeEnd": "2026-12-01T08:27:01.615Z",
+  "total": 135
 }
