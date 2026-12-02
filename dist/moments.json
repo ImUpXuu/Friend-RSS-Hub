@@ -1,30 +1,95 @@
 {
   "items": [
     {
+      "id": "af829e329d015709ebce",
+      "title": "飞鼠格式：开源离线全能文件转换器，告别在线转换的隐私风险",
+      "link": "https://blog.fufu520.cn/archives/01a234f4-2664-718e-8e13-43ecf21c40ba",
+      "description": "前言 日常工作学习中，我们总会遇到各式各样的文件格式难题：PDF 需要转 Word、图片要做 OCR 提取文字、音视频需要转码、WPS 文档需要导出 Markdown、多份文件需要批量转换。 很多人第一反应会去找在线转换网站，但在线工具存在很明显的短板：敏感文档上传存在泄露风险、大文件转换限速、部分...",
+      "content": "<img src=\"https://blog.fufu520.cn/plugins/feed/assets/telemetry.gif?title=%E9%A3%9E%E9%BC%A0%E6%A0%BC%E5%BC%8F%EF%BC%9A%E5%BC%80%E6%BA%90%E7%A6%BB%E7%BA%BF%E5%85%A8%E8%83%BD%E6%96%87%E4%BB%B6%E8%BD%AC%E6%8D%A2%E5%99%A8%EF%BC%8C%E5%91%8A%E5%88%AB%E5%9C%A8%E7%BA%BF%E8%BD%AC%E6%8D%A2%E7%9A%84%E9%9A%90%E7%A7%81%E9%A3%8E%E9%99%A9&amp;url=/archives/01a234f4-2664-718e-8e13-43ecf21c40ba\" width=\"1\" height=\"1\" alt=\"\" style=\"opacity:0;\">\n<figure data-content-type=\"image\" style=\"align-items: center; display: flex; flex-direction: column;\">\n <img src=\"https://blog.fufu520.cn/apis/api.storage.halo.run/v1alpha1/thumbnails/-/via-uri?uri=%2Fupload%2F%25E9%25A3%259E%25E9%25BC%25A0%25E6%25A0%25BC%25E5%25BC%258F%25EF%25BC%259A%25E5%25BC%2580%25E6%25BA%2590%25E7%25A6%25BB%25E7%25BA%25BF%25E5%2585%25A8%25E8%2583%25BD%25E6%2596%2587%25E4%25BB%25B6%25E8%25BD%25AC%25E6%258D%25A2%25E5%2599%25A8%25EF%25BC%258C%25E5%2591%258A%25E5%2588%25AB%25E5%259C%25A8%25E7%25BA%25BF%25E8%25BD%25AC%25E6%258D%25A2%25E7%259A%2584%25E9%259A%2590%25E7%25A7%2581%25E9%25A3%258E%25E9%2599%25A9-cover-IfCu.png&amp;size=m\" alt=\"飞鼠格式：开源离线全能文件转换器，告别在线转换的隐私风险-cover-IfCu.png\" width=\"1200px\">\n</figure>\n<h2 id=\"%E5%89%8D%E8%A8%80\" style=\"\">前言</h2>\n<p style=\"\">日常工作学习中，我们总会遇到各式各样的文件格式难题：PDF 需要转 Word、图片要做 OCR 提取文字、音视频需要转码、WPS 文档需要导出 Markdown、多份文件需要批量转换。</p>\n<p style=\"\">很多人第一反应会去找在线转换网站，但在线工具存在很明显的短板：敏感文档上传存在泄露风险、大文件转换限速、部分功能需要付费会员、网络不佳就无法使用。今天要介绍的开源项目 FlyingMouse Format（飞鼠格式），就是为了解决这些痛点而生的本地离线转换器。</p>\n<h3 id=\"%E4%BB%80%E4%B9%88%E6%98%AF%E9%A3%9E%E9%BC%A0%E6%A0%BC%E5%BC%8F\" style=\"\">什么是飞鼠格式</h3>\n<p style=\"\">飞鼠格式是由作者牢蜂（LaoFeng）开发，基于 Electron 构建的桌面转换应用，主打离线本地转换，所有的解析、转码、OCR 识别全部在本机完成，不会将你的文件上传到第三方服务器，从根源规避文档、资料泄露的隐患，软件仅供个人免费使用，禁止商用转卖、套壳分发。</p>\n<p style=\"\">它打包集成 FFmpeg、LibreOffice、Poppler、Tesseract、Pandoc 一众成熟开源引擎，不需要用户手动安装一堆依赖，下载完整包开箱即用，同时界面自带趣味的鼠鼠主题动画，文件识别、转换成功、转换失败都会切换不同状态表情，硬核功能之外多了一丝趣味感，支持浅色 / 深色 / 跟随系统主题，中英文双语界面。</p>\n<p style=\"\">GitHub 仓库：<a href=\"https://github.com/LaoFeng-mouse/flyingmouse-format\">https://github.com/LaoFeng-mouse/flyingmouse-format</a></p>\n<h3 id=\"%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD%E4%B8%80%E8%A7%88\" style=\"\">核心功能一览</h3>\n<h4 id=\"%E5%9B%BE%E7%89%87%E5%A4%84%E7%90%86\" style=\"\">图片处理</h4>\n<p style=\"\">支持 JPG、PNG、WebP、AVIF、TIFF、ICO 等图片格式互相转换；图片、动图可以导出 PDF，也可通过 OCR 识别提取图片内文字；GIF 动图、静态图片还能够直接转为 MP4、WebM 视频文件，也支持相机 RAW 照片格式转换输出常用图片格式。</p>\n<h4 id=\"office-%26-wps-%E6%96%87%E6%A1%A3%E8%BD%AC%E6%8D%A2\" style=\"\">Office &amp; WPS 文档转换</h4>\n<p style=\"\">完美兼容微软 Office 以及 WPS 国产文档格式：doc、docx、wps、rtf、odt 文档，可以转为 PDF、TXT、HTML，还支持 Word 与 Markdown 双向互转，写博客、整理笔记非常方便。 表格文件 xls、xlsx、et、ods、csv，演示文稿 ppt、pptx、dps、odp，均可完成格式导出，尽可能保留原有排版与表格结构，满足办公导出分享需求。</p>\n<h4 id=\"pdf-%E5%85%A8%E5%A5%97%E5%A4%84%E7%90%86%E8%83%BD%E5%8A%9B\" style=\"\">PDF 全套处理能力</h4>\n<p style=\"\">PDF 是很多人的高频处理场景，飞鼠格式内置完整 PDF 工具集：</p>\n<ol>\n <li>\n  <p style=\"\">普通文字 PDF，提取表格导出 Excel，也可以转为 TXT、HTML；</p>\n </li>\n <li>\n  <p style=\"\">扫描版图片 PDF，依靠 Tesseract 引擎 OCR 识别提取文本；</p>\n </li>\n <li>\n  <p style=\"\">PDF 页面批量导出图片压缩包；</p>\n </li>\n <li>\n  <p style=\"\">支持多 PDF 合并、单 PDF 拆分，不用再找额外小工具处理 PDF。</p>\n </li>\n</ol>\n<h4 id=\"%E9%9F%B3%E8%A7%86%E9%A2%91%E8%BD%AC%E7%A0%81\" style=\"\">音视频转码</h4>\n<p style=\"\">音频支持 MP3、WAV、FLAC、M4A、AAC、OPUS 等通用格式互转；视频支持 MP4、MKV、WebM、MOV 等格式，转码时可选 H.264 / H.265 / AV1 编码，也支持从视频中抽取音频轨道。注意：软件不支持各大音乐平台加密专属音频格式解密转换。</p>\n<h4 id=\"%E6%96%87%E6%9C%AC%E4%B8%8E%E6%89%B9%E9%87%8F%E8%83%BD%E5%8A%9B\" style=\"\">文本与批量能力</h4>\n<p style=\"\">TXT、Markdown、HTML、JSON、CSV 各类文本格式互相转换，还可以导出 PDF、Word 文档，对开发者、写作者十分友好。 支持拖拽批量转换，直接把一堆文件拖入窗口，自动识别文件，建立转换队列，实时展示进度，转换失败会直接标注失败原因；软件会记忆每一类源文件上次选择的输出格式、记忆保存路径，减少重复操作，提升效率；额外还支持将文件打包为 ZIP 压缩包，自定义压缩等级，查看压缩前后文件大小对比。</p>\n<h3 id=\"%E9%80%82%E5%90%88%E5%93%AA%E4%BA%9B%E4%BA%BA%E4%BD%BF%E7%94%A8\" style=\"\">适合哪些人使用</h3>\n<ol>\n <li>\n  <p style=\"\">办公上班族：经常处理 PDF、WPS、Office 文档，不想把合同、报表上传在线网站，保护企业资料隐私；</p>\n </li>\n <li>\n  <p style=\"\">学生群体：论文、扫描课件 OCR 识别，批量处理课程资料；</p>\n </li>\n <li>\n  <p style=\"\">博主 / 创作者：Markdown 与 Word 双向转换，图片、音视频本地批量转码；</p>\n </li>\n <li>\n  <p style=\"\">注重隐私的用户：拒绝在线工具，希望全部文件处理在本机完成。</p>\n </li>\n</ol>\n<h3 id=\"%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E5%B0%8F%E6%8F%90%E7%A4%BA\" style=\"\">项目使用小提示</h3>\n<ol>\n <li>\n  <p style=\"\">项目开源仓库在 GitHub，Windows10/11 x64 为主要支持平台，下载完整版内置全部依赖引擎，体积相对较大，无需额外安装 LibreOffice、FFmpeg；</p>\n </li>\n <li>\n  <p style=\"\">授权协议为个人免费使用，不允许拿来二次打包售卖；</p>\n </li>\n <li>\n  <p style=\"\">转换复杂排版文档、加密 PDF 文件时，和所有转换工具一样，个别特殊排版会存在小偏差，需要简单二次微调；</p>\n </li>\n <li>\n  <p style=\"\">断网环境也可以正常执行绝大多数转换任务，只有软件版本更新才需要网络。</p>\n </li>\n</ol>\n<h3 id=\"%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E\" style=\"\">写在最后</h3>\n<p style=\"\">市面上的转换工具，要么在线上传牺牲隐私，要么付费解锁全部功能，飞鼠格式把一堆开源成熟引擎整合封装成开箱即用的 GUI 工具，把离线、免费、多格式兼容结合在一起。如果你经常和各式各样的文件格式打交道，又担心在线转换带来的数据泄露风险，不妨试一试这个开源项目。</p>",
+      "author": "fufuの小窝",
+      "authorUrl": "https://blog.fufu520.cn/",
+      "avatar": "https://blog.fufu520.cn/upload/logo-IjBa.webp",
+      "publishedAt": "2026-12-02T04:27:54.000Z",
+      "source": "fufuの小窝",
+      "sourceUrl": "https://blog.fufu520.cn/"
+    },
+    {
+      "id": "45d545cef77df72f363f",
+      "title": "提前写个 2026 总结，以及 2027 的一点打算",
+      "link": "https://vind.ink/Blogervoice/2026-2027.html",
+      "description": "才 12 月初，按理说年终总结还没到时候。可仔细想想，剩下这一个月也不会有什么天翻地覆的变动，日子该怎么过还是怎么过，现在写和月底写，内容大抵差不了多少。索性提前动笔，省得跨年那几天凑热闹，敷衍...",
+      "content": "才 12 月初，按理说年终总结还没到时候。可仔细想想，剩下这一个月也不会有什么天翻地覆的变动，日子该怎么过还是怎么过，现在写和月底写，内容大抵差不了多少。索性提前动笔，省得跨年那几天凑热闹，敷衍...",
+      "author": "风·墨",
+      "authorUrl": "https://Vind.ink",
+      "avatar": "https://Vind.ink/icon.png",
+      "publishedAt": "2026-12-02T02:45:00.000Z",
+      "source": "风·墨",
+      "sourceUrl": "https://Vind.ink"
+    },
+    {
+      "id": "27accf26c84fd1536ea2",
+      "title": "作业帮会员自动续费恶意扣款四个多月，还未展示取消续费渠道，大家避雷！",
+      "link": "https://lcrworld.xyz/articles/83",
+      "description": "作业帮会员首个月八元购买，有自动续费但是根本找不到管理渠道，导致无法取消，只能在自动续了四个月后在支付宝取消。官方未展示清晰的退订渠道",
+      "content": "作业帮会员首个月八元购买，有自动续费但是根本找不到管理渠道，导致无法取消，只能在自动续了四个月后在支付宝取消。官方未展示清晰的退订渠道",
+      "author": "lcrworld",
+      "authorUrl": "https://lcrworld.xyz",
+      "avatar": "https://lcrworld.xyz/default-avatar.jpeg",
+      "publishedAt": "2026-12-01T13:02:01.000Z",
+      "source": "lcrworld",
+      "sourceUrl": "https://lcrworld.xyz"
+    },
+    {
+      "id": "b747e046eabe8861be45",
+      "title": "评论区开启验证防止人机爆破",
+      "link": "https://blog.xrbk.cn/post/116.html",
+      "description": "快来点击阅读全文吧 ➜",
+      "content": "",
+      "author": "新锐博客",
+      "authorUrl": "https://blog.xrbk.cn",
+      "avatar": "https://www.google.com/s2/favicons?domain=blog.xrbk.cn&sz=128",
+      "publishedAt": "2026-12-01T10:53:00.000Z",
+      "source": "新锐博客",
+      "sourceUrl": "https://blog.xrbk.cn"
+    },
+    {
+      "id": "a902fd4db04d127b0998",
+      "title": "Android Studio汉化教程 | 26.2.2",
+      "link": "https://blog.chario.cn/28.html",
+      "description": "今天突发奇想，打算搞点好玩的东西，结果发现不知从什么时候开始，原本的汉化插件不支持新版本的 Android Studio，插件提示：This plan is available only in ...",
+      "content": "今天突发奇想，打算搞点好玩的东西，结果发现不知从什么时候开始，原本的汉化插件不支持新版本的 Android Studio，插件提示：This plan is available only in ...",
+      "author": "枝语风笺",
+      "authorUrl": "https://blog.chario.cn/",
+      "avatar": "https://blog.chario.cn/favicon.ico",
+      "publishedAt": "2026-12-01T10:43:00.000Z",
+      "source": "枝语风笺",
+      "sourceUrl": "https://blog.chario.cn/"
+    },
+    {
+      "id": "d149e99ab7a4d83ffe2e",
+      "title": "单机版《奇迹 Mu》放弃中",
+      "link": "https://vind.ink/Blogervoice/1134.html",
+      "description": "晚上更新：放弃制作了！碎言提出自己玩就搞个单机版，网上可以下载到，再不行花点钱也能买到。我去拼多多一看才十几块钱。我心向阳也说私服一个人玩就是单机版。这样的话，而我这才刚开始，Workbuddy...",
+      "content": "晚上更新：放弃制作了！碎言提出自己玩就搞个单机版，网上可以下载到，再不行花点钱也能买到。我去拼多多一看才十几块钱。我心向阳也说私服一个人玩就是单机版。这样的话，而我这才刚开始，Workbuddy...",
+      "author": "风·墨",
+      "authorUrl": "https://Vind.ink",
+      "avatar": "https://Vind.ink/icon.png",
+      "publishedAt": "2026-12-01T09:14:00.000Z",
+      "source": "风·墨",
+      "sourceUrl": "https://Vind.ink"
+    },
+    {
       "id": "8f6055cd73a84351304a",
       "title": "FlowForge：把重复工作变成一张流程图",
       "link": "https://n22b64.cn/blog/home/article/104",
-      "description": "FlowForge：把重复工作变成一张流程图",
-      "content": "FlowForge：把重复工作变成一张流程图",
+      "description": "FlowForge：本地运行的可视化流程自动化工具，拖拽节点就能把 SQL 查询、HTTP 请求、条件分支与循环串成一条自动化链路，内置测试数据生成、运行历史回放，还带 MCP 让 AI 帮你搭流程骨架。一个安装包双击即用，不依赖云端、不注册账号，数据全程留在自己电脑上。",
+      "content": "FlowForge：本地运行的可视化流程自动化工具，拖拽节点就能把 SQL 查询、HTTP 请求、条件分支与循环串成一条自动化链路，内置测试数据生成、运行历史回放，还带 MCP 让 AI 帮你搭流程骨架。一个安装包双击即用，不依赖云端、不注册账号，数据全程留在自己电脑上。",
       "author": "拾光纪",
       "authorUrl": "https://n22b64.cn",
       "avatar": "https://n22b64.cn/%E5%85%83%E8%AE%A4%E7%9F%A5%E5%AF%BC%E5%B8%88.png",
       "publishedAt": "2026-12-01T08:00:47.000Z",
       "source": "拾光纪",
       "sourceUrl": "https://n22b64.cn"
-    },
-    {
-      "id": "a8249bb1d763c7ef55ed",
-      "title": "单机版《奇迹 Mu》制作中",
-      "link": "https://vind.ink/Blogervoice/1134.html",
-      "description": "20多年前，有一款网络游戏《奇迹 Mu》，号称是首款3D网游（后来说最多算是2.5D）。在那个时代，这是一款技能特效非常华丽，装备无比精美的游戏了。记得学校订阅的学习报刊上，还曾有一段时间连载这...",
-      "content": "20多年前，有一款网络游戏《奇迹 Mu》，号称是首款3D网游（后来说最多算是2.5D）。在那个时代，这是一款技能特效非常华丽，装备无比精美的游戏了。记得学校订阅的学习报刊上，还曾有一段时间连载这...",
-      "author": "风·墨",
-      "authorUrl": "https://Vind.ink",
-      "avatar": "https://Vind.ink/icon.png",
-      "publishedAt": "2026-12-01T07:45:00.000Z",
-      "source": "风·墨",
-      "sourceUrl": "https://Vind.ink"
     },
     {
       "id": "3f62865f58424f3b4d08",
@@ -53,11 +118,24 @@
       "sourceUrl": "https://Vind.ink"
     },
     {
+      "id": "b9c40c6ad414f28e88e5",
+      "title": "我为什么从Voltip换回了Typeless",
+      "link": "https://xfchannel.top/tech/2026-12-01-%E6%88%91%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BB%8EVoltip%E6%8D%A2%E5%9B%9E%E4%BA%86Typeless/",
+      "description": "我记得之前写过一篇文章，讲为什么把我手机上的语音输入法换成了 Vlotip。最主要是因为我之前一直在用 Typeless，经常遇到闪退，导致我写了很长的文章全没了。 那我现在为什么要把它下回来呢？主要原因是我之前用的那个实在太难用了。它虽然有内置的语音识别模型和润色模型，而且没有像 Typeless...",
+      "content": "<p>我记得之前写过一篇文章，讲为什么把我手机上的语音输入法换成了 Vlotip。最主要是因为我之前一直在用 Typeless，经常遇到闪退，导致我写了很长的文章全没了。</p>\n<p>那我现在为什么要把它下回来呢？主要原因是我之前用的那个实在太难用了。它虽然有内置的语音识别模型和润色模型，而且没有像 Typeless 那样的限制、完全免费，但实际使用体验真的很糟糕：</p>\n<ul>\n<li>专有名词识别不行：写一些专有名词，或者语音识别原本语言库里没有的词，Typeless 都能正确识别，但它就不行。我觉得很可能是因为它内置的语音转文字模型太小，导致识别率很低。</li>\n<li>不会帮长文本自动分段：我写博客起码得写个两三百字，写很长的话它不会帮你自动分段，全部连在一起，看起来十分难受。</li>\n<li>内置的预设场景很不合我意：<ul>\n<li>文学创作场景：识别出来太书面了。用来写个人博客太书面可能对别人是好事，但对我来说很别扭，我不希望文章看起来一板一眼的，自己看了都尴尬。</li>\n<li>即时聊天场景：稍微好一点，能达到我的要求，但它会保留我说的大量语气词（比如“嗯”、“呃”）。在即时聊天里可能没问题，但我拿来写长文，看到一堆语气词会觉得很怪，我不喜欢这样。</li>\n</ul>\n</li>\n</ul>\n<p>这么看来，我觉得最好用的语音输入法可能还得是 Typeless。写长文章它能帮你自动分段，专有名词能正确识别且质量很高，还会自动把语气词去掉，几乎能百分之百表达我原本想表达的观点。</p>\n<p>但我之前把它卸载了，肯定是有原因的，不然我也不会去 Google Play 上写个 200 字的小作文去骂它。它的问题到底在哪？</p>\n<p>首先是悬浮窗权限问题。虽然它推出了悬浮窗功能，但不知道为什么，我的手机可能是出于安全考虑，应用长时间不使用权限之后就会自动关掉。这就导致每次使用我都得先去设置里把无障碍权限和悬浮窗权限重新打开才能用，特别麻烦。当然这是系统的问题，不赖它。</p>\n<p>但它本身的问题，除了语音输入，其他地方真的做得几乎一无是处：</p>\n<ul>\n<li>键盘切换容易误触：它切换键盘的方式是左右滑，有时候打字打着打着手一滑，就切到了另一个键盘或者语音输入界面，非常烦人。</li>\n<li>打字界面布局极差：界面只有 26 个字母、空格、符号和回车，连逗号和句号都没有放在第一层，必须点“更多符号”去第二层才能打出来。而且键盘不能调整大小，对于我这种手比较小的人来说显然太大了，用起来总是很别扭。</li>\n<li>没有暗色模式：虽然它的悬浮窗支持暗色模式，但打开软件主界面依然是一大片刺眼的白色，晚上用简直像吃了颗闪光弹。我不知道它是跟随系统变化、不能手动在设置里调节，还是别的原因。</li>\n</ul>\n<p>我觉得他们的桌面客户端做得就很不错。桌面端没有去替代系统原本的输入法，只做语音输入这一项，打字还是靠原本的输入法，这点确实做得挺好。</p>\n<p>最重要的一点：桌面客户端是有深色模式的，而使用移动客户端的时候很显然是没有的，难崩</p>\n",
+      "author": "xf_blog",
+      "authorUrl": "https://xfchannel.top",
+      "avatar": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "source": "xf_blog",
+      "sourceUrl": "https://xfchannel.top"
+    },
+    {
       "id": "31bfcd27134b1c7fbe07",
       "title": "尝试制作格斗游戏",
       "link": "https://wang618.cn/chang-shi-zhi-zuo-ge-dou-you-xi.html",
-      "description": "正在尝试用 AI 制作一款 2D 纸片风格 格斗游戏，定名《纸片格斗》。目前属于初版，仅上线 4 名格斗家角色，大量动作帧尚在绘制中，整体非常简陋，持续打磨中！ 体验地址： https://wan3.wang618.cn/game/纸片格斗/",
-      "content": "<p>正在尝试用 AI 制作一款 2D 纸片风格 格斗游戏，定名《纸片格斗》。目前属于初版，仅上线 4 名格斗家角色，大量动作帧尚在绘制中，整体非常简陋，持续打磨中！<br />\n体验地址：<a href=\"https://wan3.wang618.cn/game/纸片格斗/\">https://wan3.wang618.cn/game/纸片格斗/</a><br />\n<img src=\"https://wang618.cn/content/uploadfile/202611/a8b41796061393.webp\" alt=\"纸片格斗.webp\" /></p>",
+      "description": "正在尝试用 AI 制作一款 2D 纸片风格 格斗游戏，定名《纸片格斗》。目前属于初版，仅上线 8 名格斗家角色，大量动作帧尚在绘制中，整体非常简陋，持续打磨中！ 体验地址： https://wan3.wang618.cn/game/纸片格斗/ 12月02日更新内容： 优化动作帧表现，补充部分音效，优...",
+      "content": "<p>正在尝试用 AI 制作一款 2D 纸片风格 格斗游戏，定名《纸片格斗》。目前属于初版，仅上线 8 名格斗家角色，大量动作帧尚在绘制中，整体非常简陋，持续打磨中！<br />\n体验地址：<a href=\"https://wan3.wang618.cn/game/纸片格斗/\">https://wan3.wang618.cn/game/纸片格斗/</a><br />\n<img src=\"https://wang618.cn/content/uploadfile/202612/a8b41796156026.webp\" alt=\"纸片格斗.webp\" /></p>\n<blockquote>\n<p>12月02日更新内容：<br />\n优化动作帧表现，补充部分音效，优化出战顺序为随机，皮哥不在优先挨揍！<br />\n新增自定义键位、重新设计选人界面、新增多张场景背景图。<br />\n新增四名格斗家：<br />\n允赫先森（博友）、曹达华（重案组之虎）、如花（星女郎）、燕双鹰（关东山传奇大侠）</p>\n<p>感谢皮哥、允赫先森为 第九艺术 倾情付出！欢迎有意愿的博主留言参与。</p>\n</blockquote>",
       "author": "旺东自留地",
       "authorUrl": "https://wang618.cn/",
       "avatar": "https://wang618.cn/logo.gif",
@@ -144,32 +222,6 @@
       "sourceUrl": "https://www.9ll.uk/"
     },
     {
-      "id": "cb9aaeaa3011ac01fc48",
-      "title": "Somoe Chat 开源发布",
-      "link": "https://somoe.xyz/blog/20261129-Somoe-Chat%E5%BC%80%E6%BA%90%E5%8F%91%E5%B8%83/",
-      "description": "Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。",
-      "content": "Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。",
-      "author": "QiuMonster's Ocean Book",
-      "authorUrl": "https://blog.somoe.xyz/",
-      "avatar": "https://www.google.com/s2/favicons?domain=blog.somoe.xyz&sz=128",
-      "publishedAt": "2026-11-29T15:30:00.000Z",
-      "source": "QiuMonster's Ocean Book",
-      "sourceUrl": "https://blog.somoe.xyz/"
-    },
-    {
-      "id": "75bdb21ca041b969bfd3",
-      "title": "Somoe Chat 开源发布",
-      "link": "https://somoe.xyz/blog/20261129-Somoe-Chat%E5%BC%80%E6%BA%90%E5%8F%91%E5%B8%83/",
-      "description": "Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。",
-      "content": "Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-29T15:30:00.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
-    },
-    {
       "id": "b98c5c3bfedb8e330e47",
       "title": "电动车换电池，周末小记",
       "link": "https://hxy.cc/huandianchi.html",
@@ -248,6 +300,19 @@
       "sourceUrl": "https://leenet.xyz"
     },
     {
+      "id": "fec42e76bef53b757b12",
+      "title": "我有一个AI他叫阿枢，这家伙想当我叔还会PUA",
+      "link": "https://blog.feng.pub/11202610124.html",
+      "description": "事情是这样的，最近 Workbuddy 的广告铺天盖地，而且还有很多博主利用 Workbuddy 做了很多程序 [&#8230;]",
+      "content": "事情是这样的，最近 Workbuddy 的广告铺天盖地，而且还有很多博主利用 Workbuddy 做了很多程序 [&#8230;]",
+      "author": "阿锋的小宇宙",
+      "authorUrl": "https://blog.feng.pub",
+      "avatar": "https://feng.pub/favicon.ico",
+      "publishedAt": "2026-11-28T15:10:28.000Z",
+      "source": "阿锋的小宇宙",
+      "sourceUrl": "https://blog.feng.pub"
+    },
+    {
       "id": "c56fc70ad5f54ef81266",
       "title": "【公告】评论区已恢复",
       "link": "https://xfchannel.top/announcements/#2",
@@ -285,6 +350,19 @@
       "publishedAt": "2026-11-28T11:37:00.000Z",
       "source": "新锐博客",
       "sourceUrl": "https://blog.xrbk.cn"
+    },
+    {
+      "id": "3a67af3c257652b841ec",
+      "title": "梦境——从压到小孩儿脚到车被盗",
+      "link": "https://www.leorain.cn/article/i-dreamed-of-pressing-the-foot-of-my-neighbors-child",
+      "description": "快来点击阅读全文吧 ➜",
+      "content": "",
+      "author": "leorain",
+      "authorUrl": "https://www.leorain.cn",
+      "avatar": "https://www.leorain.cn/images/logo.png",
+      "publishedAt": "2026-11-28T07:06:58.000Z",
+      "source": "leorain",
+      "sourceUrl": "https://www.leorain.cn"
     },
     {
       "id": "f9f73855eba8c2b3cdf8",
@@ -716,6 +794,19 @@
       "sourceUrl": "https://zyzu.top"
     },
     {
+      "id": "6b35c6bb2a52a502933b",
+      "title": "GPT Pro 账号被封了",
+      "link": "https://www.leorain.cn/article/the-gpt-pro-account-has-been-blocked",
+      "description": "快来点击阅读全文吧 ➜",
+      "content": "",
+      "author": "leorain",
+      "authorUrl": "https://www.leorain.cn",
+      "avatar": "https://www.leorain.cn/images/logo.png",
+      "publishedAt": "2026-11-23T06:48:14.000Z",
+      "source": "leorain",
+      "sourceUrl": "https://www.leorain.cn"
+    },
+    {
       "id": "29a029a1b46d626b3b54",
       "title": "2026 OSGJ 日志一：〈滚幕〉",
       "link": "https://xingwangzhe.fun/posts/osgj-devlog-1-credits/",
@@ -781,89 +872,11 @@
       "sourceUrl": "https://blog.fufu520.cn/"
     },
     {
-      "id": "343dd573e272f086059e",
-      "title": "星球档案馆：程序化星球生成与探索",
-      "link": "https://somoe.xyz/blog/20261122-%E6%98%9F%E7%90%83%E6%A1%A3%E6%A1%88%E9%A6%86%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88/",
-      "description": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
-      "content": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
-      "author": "QiuMonster's Ocean Book",
-      "authorUrl": "https://blog.somoe.xyz/",
-      "avatar": "https://www.google.com/s2/favicons?domain=blog.somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:56:47.000Z",
-      "source": "QiuMonster's Ocean Book",
-      "sourceUrl": "https://blog.somoe.xyz/"
-    },
-    {
-      "id": "0b43ddbd63a66633d288",
-      "title": "星球档案馆：程序化星球生成与探索",
-      "link": "https://somoe.xyz/blog/20261122-%E6%98%9F%E7%90%83%E6%A1%A3%E6%A1%88%E9%A6%86%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88/",
-      "description": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
-      "content": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:56:47.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
-    },
-    {
-      "id": "fce3dae33c03f9fc408d",
-      "title": "项目分享：最近囤的一批有趣项目与链接",
-      "link": "https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB/",
-      "description": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
-      "content": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
-      "author": "QiuMonster's Ocean Book",
-      "authorUrl": "https://blog.somoe.xyz/",
-      "avatar": "https://www.google.com/s2/favicons?domain=blog.somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:52:08.000Z",
-      "source": "QiuMonster's Ocean Book",
-      "sourceUrl": "https://blog.somoe.xyz/"
-    },
-    {
-      "id": "1769cfe53fd624582975",
-      "title": "项目分享：最近囤的一批有趣项目与链接",
-      "link": "https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB/",
-      "description": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
-      "content": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:52:08.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
-    },
-    {
-      "id": "31c2a82af746840d802a",
-      "title": "Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat",
-      "link": "https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2/",
-      "description": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
-      "content": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
-      "author": "QiuMonster's Ocean Book",
-      "authorUrl": "https://blog.somoe.xyz/",
-      "avatar": "https://www.google.com/s2/favicons?domain=blog.somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:41:23.000Z",
-      "source": "QiuMonster's Ocean Book",
-      "sourceUrl": "https://blog.somoe.xyz/"
-    },
-    {
-      "id": "c348845e918cd01eadbe",
-      "title": "Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat",
-      "link": "https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2/",
-      "description": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
-      "content": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
-      "author": "Somoe Home",
-      "authorUrl": "https://somoe.xyz",
-      "avatar": "https://www.google.com/s2/favicons?domain=somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:41:23.000Z",
-      "source": "Somoe Home",
-      "sourceUrl": "https://somoe.xyz"
-    },
-    {
       "id": "9a02d796fdfd2d2cad86",
       "title": "Windows托盘无线设备电量监视器",
       "link": "https://blog.fufu520.cn/archives/01a2025c-cedf-771e-8d45-9dc137ad8c3b",
-      "description": "前言 Windows 原生系统一直有一个很让人头疼的短板：对无线外设的电量支持十分有限。蓝牙 TWS 耳机、无线键鼠、游戏手柄就算已经正常连接，右下角托盘也不会直接展示剩余电量；想要看电量，往往得装上罗技 G HUB、雷蛇雷云、各家厂商臃肿的配套软件，后台一堆进程占用资源，开机自启还拖慢系统。 今天...",
-      "content": "<img src=\"https://blog.fufu520.cn/plugins/feed/assets/telemetry.gif?title=Windows%E6%89%98%E7%9B%98%E6%97%A0%E7%BA%BF%E8%AE%BE%E5%A4%87%E7%94%B5%E9%87%8F%E7%9B%91%E8%A7%86%E5%99%A8&amp;url=/archives/01a2025c-cedf-771e-8d45-9dc137ad8c3b\" width=\"1\" height=\"1\" alt=\"\" style=\"opacity:0;\">\n<p style=\"\"></p>\n<figure data-content-type=\"image\" style=\"display: flex; flex-direction: column;\">\n <img src=\"https://blog.fufu520.cn/apis/api.storage.halo.run/v1alpha1/thumbnails/-/via-uri?uri=%2Fupload%2FWindows%25E6%2589%2598%25E7%259B%2598%25E6%2597%25A0%25E7%25BA%25BF%25E8%25AE%25BE%25E5%25A4%2587%25E7%2594%25B5%25E9%2587%258F%25E7%259B%2591%25E8%25A7%2586%25E5%2599%25A8-cover-MnbF.png&amp;size=m\" alt=\"Windows托盘无线设备电量监视器-cover-MnbF.png\" width=\"1200px\">\n</figure>\n<h3 id=\"%E5%89%8D%E8%A8%80\" style=\"\">前言</h3>\n<p style=\"\">Windows 原生系统一直有一个很让人头疼的短板：对无线外设的电量支持十分有限。蓝牙 TWS 耳机、无线键鼠、游戏手柄就算已经正常连接，右下角托盘也不会直接展示剩余电量；想要看电量，往往得装上罗技 G HUB、雷蛇雷云、各家厂商臃肿的配套软件，后台一堆进程占用资源，开机自启还拖慢系统。</p>\n<p style=\"\">今天分享这款 <strong>Wireless-Device-Battery-Monitor</strong> 就是专门解决这个痛点的轻量托盘工具。不需要安装繁杂的厂商套件，驻留在任务栏托盘自动扫描设备，统一查看键鼠、耳机、手柄电量，还自带低电量提醒。如果你桌面无线外设多、讨厌一堆厂商后台常驻，这个工具会非常合适。</p>\n<h2 id=\"%E6%A0%B8%E5%BF%83%E7%89%B9%E7%82%B9\" style=\"\">核心特点</h2>\n<ol>\n <li>\n  <p style=\"\"><strong>极致轻量</strong>：程序本体仅约 350KB，内存占用极低，后台静默运行，几乎不占用系统资源；支持便携版，也提供安装包，<strong>不需要管理员权限即可运行</strong>。</p>\n </li>\n <li>\n  <p style=\"\"><strong>原生托盘显示</strong>：电量图标直接驻留在 Win10/Win11 右下角托盘，点开即可看到所有已连接设备的百分比，解决 Windows 原生无法查看大部分无线外设电量的痛点。</p>\n </li>\n <li>\n  <p style=\"\"><strong>多协议兼容</strong>：同时支持蓝牙设备、2.4G 接收器（优联、Bolt、无线接收器），底层兼容 HeadsetControl 耳机协议。</p>\n </li>\n <li>\n  <p style=\"\"><strong>低电量提醒</strong>：可自定义阈值，电量过低时弹窗通知，避免使用中途断电。</p>\n </li>\n <li>\n  <p style=\"\"><strong>多设备同时识别</strong>：鼠标、键盘、耳机、手柄同时接入时，全部独立展示电量，支持手动隐藏不需要显示的设备。</p>\n </li>\n <li>\n  <p style=\"\"><strong>无强制后台服务</strong>：纯托盘应用，退出即停止，不会常驻系统服务；也可以设置开机自启。</p>\n </li>\n <li>\n  <p style=\"\"><strong>兼容共存</strong>：可以和厂商官方驱动同时运行，不会发生冲突。</p>\n </li>\n</ol>\n<figure data-indent=\"24\" data-content-type=\"image\" style=\"align-items: center; display: flex; flex-direction: column; margin-left: 24px !important; max-width: calc(100% - 24px) !important;\">\n <img src=\"https://blog.fufu520.cn/apis/api.storage.halo.run/v1alpha1/thumbnails/-/via-uri?uri=https%3A%2F%2Fcdn.jsdmirror.com%2Fgh%2Fkrisgfx9%2FWireless-Device-Battery-Monitor%40main%2Fdocs%2Fscreenshot.png&amp;size=m\" width=\"500px\">\n</figure>\n<p data-indent=\"24\" style=\"margin-left: 24px !important; max-width: calc(100% - 24px) !important;\"></p>\n<h2 id=\"%E9%83%A8%E7%BD%B2-%26-%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F\" style=\"\">部署 &amp; 使用方式</h2>\n<ul>\n <li>\n  <p style=\"\"><strong>项目地址</strong>：<a href=\"https://github.com/krisgfx9/Wireless-Device-Battery-Monitor\">https://github.com/krisgfx9/Wireless-Device-Battery-Monitor</a></p>\n </li>\n <li>\n  <p style=\"\"><strong>安装版</strong>：进入 <a href=\"https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases\" target=\"_self\" rel=\"\">Releases</a> 下载 <code>WirelessBattery-Setup.exe</code>，一路下一步安装，自动添加开机自启选项。</p>\n </li>\n <li>\n  <p style=\"\"><strong>便携版</strong>：下载 zip 包解压，直接运行 <code>WirelessBattery.exe</code>，适合放在 U 盘使用，不写入注册表。</p>\n </li>\n <li>\n  <p style=\"\"><strong>命令行参数</strong>：高级用户支持命令行启动参数，用于自定义刷新频率、日志输出等。</p>\n </li>\n <li>\n  <p style=\"\"><strong>使用流程</strong>：打开软件 → 自动扫描已连接无线外设 → 托盘图标点击查看电量 → 右键打开设置，配置提醒、隐藏设备、刷新间隔。</p>\n </li>\n</ul>\n<blockquote>\n <p style=\"\">注意：部分设备需要使用原厂 2.4G 接收器才能读取电量；仅蓝牙连接、没有厂商专属协议的设备，能否读取取决于 Windows 本身是否开放电量接口。</p>\n</blockquote>\n<h2 id=\"%E9%80%82%E5%90%88%E4%BA%BA%E7%BE%A4\" style=\"\">适合人群</h2>\n<p style=\"\">经常使用多品牌无线外设、不想安装各大厂商臃肿驱动套件、希望在任务栏一键查看键鼠耳机手柄电量的 Windows 用户；游戏玩家、桌面折腾党非常适合。</p>\n<h2 id=\"%E6%94%AF%E6%8C%81%E8%AE%BE%E5%A4%87%E6%80%BB%E8%A1%A8\" style=\"\">支持设备总表</h2>\n<blockquote>\n <p style=\"\">说明：部分设备区分【蓝牙模式 / 2.4G 接收器模式】；标注 “接收器” 代表必须使用原厂无线接收器才能读取电量，纯蓝牙连接可能识别失败；通用蓝牙设备只要 Windows 可读取电量，理论上都支持。</p>\n</blockquote>\n<p style=\"\">表格</p>\n<div class=\"halo-table-wrapper\" data-table-layout=\"auto\" style=\"box-sizing: border-box; overflow: auto hidden; width: 100%; max-width: 100%; min-width: 0px;\">\n <table data-table-layout=\"auto\" style=\"display: table; width: 100%; min-width: 100%; table-layout: auto;\">\n  <tbody>\n   <tr>\n    <th colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">品牌</p>\n    </th>\n    <th colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">支持设备型号</p>\n    </th>\n    <th colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">读取方式</p>\n    </th>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Logitech（罗技）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Unifying 优联、Bolt 系列鼠标 / 键盘；G Pro X Superlight、G305、G502 X、G703、G903、MX Master、MX Keys 等</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">优联 / Bolt 接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Razer（雷蛇）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">DeathAdder V3 Pro、Basilisk V3 Pro、Viper V2 Pro、Barracuda X、BlackShark V2 HyperSpeed 等无线键鼠耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">雷蛇 2.4G 接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">SteelSeries（赛睿）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Arctis 系列耳机、Aerox 无线鼠标、无线键盘</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">原厂接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Corsair（海盗船）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Katar Elite、Sabre 无线、K65 无线键盘、HS 系列耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">原厂接收器</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">HyperX</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Cloud Flight、Cloud Stinger 无线耳机、无线鼠标</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Glorious</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Model D 2 Pro、Model O 2 Pro 等无线鼠标</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">2.4G 接收器</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Astro</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">A50 Gen4、A50 Gen3、A20 无线耳机底座版</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">底座 / USB 接收器</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Samsung（三星）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Galaxy Buds、Buds Live、Buds Pro、Buds2、Buds2 Pro、Buds FE</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">蓝牙（左右耳 + 充电仓电量）</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Sony</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">DualSense、DualSense Edge、INZONE H9/H7 耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">手柄蓝牙 / USB 适配器、耳机蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">JBL</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Quantum 系列无线耳机（Quantum 910、800、650 等）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">2.4G 接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Jabra</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Jabra 全系无线耳机、会议耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">USB 接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Xbox</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Xbox 无线手柄（Xbox Series / Xbox One）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Xbox 无线适配器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Gamesir（盖世小鸡）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">无线手柄、无线耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">2.4G 接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">通用蓝牙设备</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Windows 系统原生可以读取电量的蓝牙键鼠、耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">蓝牙</p>\n    </td>\n   </tr>\n  </tbody>\n </table>\n</div>\n<p style=\"\"></p>\n<h2 id=\"%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E\" style=\"\">补充说明</h2>\n<ol>\n <li>\n  <p style=\"\">项目持续更新，新设备支持会不断合并进主分支，遇到识别失败可以去 GitHub Issue 提交设备 VID/PID 反馈。</p>\n </li>\n <li>\n  <p style=\"\">部分 TWS 耳机只能读取总电量，无法分开读取左右耳 + 充电仓，由设备固件协议限制，不是软件问题。</p>\n </li>\n <li>\n  <p style=\"\">和同类工具对比：相比 TrayS、单独的蓝牙电量工具，它优势是<strong>统一兼容 2.4G 游戏外设 + 蓝牙耳机手柄</strong>，不用分开多个工具。</p>\n </li>\n</ol>\n<p style=\"\"></p>",
+      "description": "温馨提示： 原作者目前的Github已经不可访问，导致文章中的 Github仓库链接也不可访问了，但是原作者还在另一个地方更新： https://git.krisgfx.com/krisgfx/Wireless-Device-Battery-Monitor 或者可以进入由国人维护的汉化分支： htt...",
+      "content": "<img src=\"https://blog.fufu520.cn/plugins/feed/assets/telemetry.gif?title=Windows%E6%89%98%E7%9B%98%E6%97%A0%E7%BA%BF%E8%AE%BE%E5%A4%87%E7%94%B5%E9%87%8F%E7%9B%91%E8%A7%86%E5%99%A8&amp;url=/archives/01a2025c-cedf-771e-8d45-9dc137ad8c3b\" width=\"1\" height=\"1\" alt=\"\" style=\"opacity:0;\">\n<p style=\"\"></p>\n<figure data-content-type=\"image\" style=\"display: flex; flex-direction: column;\">\n <img src=\"https://blog.fufu520.cn/apis/api.storage.halo.run/v1alpha1/thumbnails/-/via-uri?uri=%2Fupload%2FWindows%25E6%2589%2598%25E7%259B%2598%25E6%2597%25A0%25E7%25BA%25BF%25E8%25AE%25BE%25E5%25A4%2587%25E7%2594%25B5%25E9%2587%258F%25E7%259B%2591%25E8%25A7%2586%25E5%2599%25A8-cover-MnbF.png&amp;size=m\" alt=\"Windows托盘无线设备电量监视器-cover-MnbF.png\" width=\"1200px\">\n</figure>\n<blockquote>\n <p style=\"\">温馨提示：</p>\n <p style=\"\">原作者目前的Github已经不可访问，导致文章中的</p>\n <p style=\"\">Github仓库链接也不可访问了，但是原作者还在另一个地方更新：<a href=\"https://git.krisgfx.com/krisgfx/Wireless-Device-Battery-Monitor\" target=\"_self\" rel=\"\">https://git.krisgfx.com/krisgfx/Wireless-Device-Battery-Monitor</a></p>\n <p style=\"\">或者可以进入由国人维护的汉化分支：<a href=\"https://github.com/fuyue521/Wireless-Device-Battery-Monitor-CN\" target=\"_self\" rel=\"\">https://github.com/fuyue521/Wireless-Device-Battery-Monitor-CN</a></p>\n</blockquote>\n<h3 id=\"%E5%89%8D%E8%A8%80\" style=\"\">前言</h3>\n<p style=\"\">Windows 原生系统一直有一个很让人头疼的短板：对无线外设的电量支持十分有限。蓝牙 TWS 耳机、无线键鼠、游戏手柄就算已经正常连接，右下角托盘也不会直接展示剩余电量；想要看电量，往往得装上罗技 G HUB、雷蛇雷云、各家厂商臃肿的配套软件，后台一堆进程占用资源，开机自启还拖慢系统。</p>\n<p style=\"\">今天分享这款 <strong>Wireless-Device-Battery-Monitor</strong> 就是专门解决这个痛点的轻量托盘工具。不需要安装繁杂的厂商套件，驻留在任务栏托盘自动扫描设备，统一查看键鼠、耳机、手柄电量，还自带低电量提醒。如果你桌面无线外设多、讨厌一堆厂商后台常驻，这个工具会非常合适。</p>\n<h2 id=\"%E6%A0%B8%E5%BF%83%E7%89%B9%E7%82%B9\" style=\"\">核心特点</h2>\n<ol>\n <li>\n  <p style=\"\"><strong>极致轻量</strong>：程序本体仅约 350KB，内存占用极低，后台静默运行，几乎不占用系统资源；支持便携版，也提供安装包，<strong>不需要管理员权限即可运行</strong>。</p>\n </li>\n <li>\n  <p style=\"\"><strong>原生托盘显示</strong>：电量图标直接驻留在 Win10/Win11 右下角托盘，点开即可看到所有已连接设备的百分比，解决 Windows 原生无法查看大部分无线外设电量的痛点。</p>\n </li>\n <li>\n  <p style=\"\"><strong>多协议兼容</strong>：同时支持蓝牙设备、2.4G 接收器（优联、Bolt、无线接收器），底层兼容 HeadsetControl 耳机协议。</p>\n </li>\n <li>\n  <p style=\"\"><strong>低电量提醒</strong>：可自定义阈值，电量过低时弹窗通知，避免使用中途断电。</p>\n </li>\n <li>\n  <p style=\"\"><strong>多设备同时识别</strong>：鼠标、键盘、耳机、手柄同时接入时，全部独立展示电量，支持手动隐藏不需要显示的设备。</p>\n </li>\n <li>\n  <p style=\"\"><strong>无强制后台服务</strong>：纯托盘应用，退出即停止，不会常驻系统服务；也可以设置开机自启。</p>\n </li>\n <li>\n  <p style=\"\"><strong>兼容共存</strong>：可以和厂商官方驱动同时运行，不会发生冲突。</p>\n </li>\n</ol>\n<figure data-indent=\"24\" data-content-type=\"image\" style=\"align-items: center; display: flex; flex-direction: column; margin-left: 24px !important; max-width: calc(100% - 24px) !important;\">\n <img src=\"https://blog.fufu520.cn/apis/api.storage.halo.run/v1alpha1/thumbnails/-/via-uri?uri=https%3A%2F%2Fcdn.jsdmirror.com%2Fgh%2Fkrisgfx9%2FWireless-Device-Battery-Monitor%40main%2Fdocs%2Fscreenshot.png&amp;size=m\" width=\"500px\">\n</figure>\n<p data-indent=\"24\" style=\"margin-left: 24px !important; max-width: calc(100% - 24px) !important;\"></p>\n<h2 id=\"%E9%83%A8%E7%BD%B2-%26-%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F\" style=\"\">部署 &amp; 使用方式</h2>\n<ul>\n <li>\n  <p style=\"\"><strong>项目地址</strong>：<a href=\"https://github.com/krisgfx9/Wireless-Device-Battery-Monitor\">https://github.com/krisgfx9/Wireless-Device-Battery-Monitor</a></p>\n </li>\n <li>\n  <p style=\"\"><strong>安装版</strong>：进入 <a href=\"https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases\" target=\"_self\" rel=\"\">Releases</a> 下载 <code>WirelessBattery-Setup.exe</code>，一路下一步安装，自动添加开机自启选项。</p>\n </li>\n <li>\n  <p style=\"\"><strong>便携版</strong>：下载 zip 包解压，直接运行 <code>WirelessBattery.exe</code>，适合放在 U 盘使用，不写入注册表。</p>\n </li>\n <li>\n  <p style=\"\"><strong>命令行参数</strong>：高级用户支持命令行启动参数，用于自定义刷新频率、日志输出等。</p>\n </li>\n <li>\n  <p style=\"\"><strong>使用流程</strong>：打开软件 → 自动扫描已连接无线外设 → 托盘图标点击查看电量 → 右键打开设置，配置提醒、隐藏设备、刷新间隔。</p>\n </li>\n</ul>\n<blockquote>\n <p style=\"\">注意：部分设备需要使用原厂 2.4G 接收器才能读取电量；仅蓝牙连接、没有厂商专属协议的设备，能否读取取决于 Windows 本身是否开放电量接口。</p>\n</blockquote>\n<h2 id=\"%E9%80%82%E5%90%88%E4%BA%BA%E7%BE%A4\" style=\"\">适合人群</h2>\n<p style=\"\">经常使用多品牌无线外设、不想安装各大厂商臃肿驱动套件、希望在任务栏一键查看键鼠耳机手柄电量的 Windows 用户；游戏玩家、桌面折腾党非常适合。</p>\n<h2 id=\"%E6%94%AF%E6%8C%81%E8%AE%BE%E5%A4%87%E6%80%BB%E8%A1%A8\" style=\"\">支持设备总表</h2>\n<blockquote>\n <p style=\"\">说明：部分设备区分【蓝牙模式 / 2.4G 接收器模式】；标注 “接收器” 代表必须使用原厂无线接收器才能读取电量，纯蓝牙连接可能识别失败；通用蓝牙设备只要 Windows 可读取电量，理论上都支持。</p>\n</blockquote>\n<p style=\"\">表格</p>\n<div class=\"halo-table-wrapper\" data-table-layout=\"auto\" style=\"box-sizing: border-box; overflow: auto hidden; width: 100%; max-width: 100%; min-width: 0px;\">\n <table data-table-layout=\"auto\" style=\"display: table; width: 100%; min-width: 100%; table-layout: auto;\">\n  <tbody>\n   <tr>\n    <th colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">品牌</p>\n    </th>\n    <th colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">支持设备型号</p>\n    </th>\n    <th colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">读取方式</p>\n    </th>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Logitech（罗技）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Unifying 优联、Bolt 系列鼠标 / 键盘；G Pro X Superlight、G305、G502 X、G703、G903、MX Master、MX Keys 等</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">优联 / Bolt 接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Razer（雷蛇）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">DeathAdder V3 Pro、Basilisk V3 Pro、Viper V2 Pro、Barracuda X、BlackShark V2 HyperSpeed 等无线键鼠耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">雷蛇 2.4G 接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">SteelSeries（赛睿）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Arctis 系列耳机、Aerox 无线鼠标、无线键盘</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">原厂接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Corsair（海盗船）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Katar Elite、Sabre 无线、K65 无线键盘、HS 系列耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">原厂接收器</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">HyperX</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Cloud Flight、Cloud Stinger 无线耳机、无线鼠标</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Glorious</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Model D 2 Pro、Model O 2 Pro 等无线鼠标</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">2.4G 接收器</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Astro</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">A50 Gen4、A50 Gen3、A20 无线耳机底座版</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">底座 / USB 接收器</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Samsung（三星）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Galaxy Buds、Buds Live、Buds Pro、Buds2、Buds2 Pro、Buds FE</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">蓝牙（左右耳 + 充电仓电量）</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Sony</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">DualSense、DualSense Edge、INZONE H9/H7 耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">手柄蓝牙 / USB 适配器、耳机蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">JBL</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Quantum 系列无线耳机（Quantum 910、800、650 等）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">2.4G 接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Jabra</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Jabra 全系无线耳机、会议耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">USB 接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Xbox</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Xbox 无线手柄（Xbox Series / Xbox One）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Xbox 无线适配器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Gamesir（盖世小鸡）</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">无线手柄、无线耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">2.4G 接收器、蓝牙</p>\n    </td>\n   </tr>\n   <tr>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">通用蓝牙设备</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">Windows 系统原生可以读取电量的蓝牙键鼠、耳机</p>\n    </td>\n    <td colspan=\"1\" rowspan=\"1\">\n     <p style=\"\">蓝牙</p>\n    </td>\n   </tr>\n  </tbody>\n </table>\n</div>\n<p style=\"\"></p>\n<h2 id=\"%E8%A1%A5%E5%85%85%E8%AF%B4%E6%98%8E\" style=\"\">补充说明</h2>\n<ol>\n <li>\n  <p style=\"\">项目持续更新，新设备支持会不断合并进主分支，遇到识别失败可以去 GitHub Issue 提交设备 VID/PID 反馈。</p>\n </li>\n <li>\n  <p style=\"\">部分 TWS 耳机只能读取总电量，无法分开读取左右耳 + 充电仓，由设备固件协议限制，不是软件问题。</p>\n </li>\n <li>\n  <p style=\"\">和同类工具对比：相比 TrayS、单独的蓝牙电量工具，它优势是<strong>统一兼容 2.4G 游戏外设 + 蓝牙耳机手柄</strong>，不用分开多个工具。</p>\n </li>\n</ol>\n<p style=\"\"></p>",
       "author": "fufuの小窝",
       "authorUrl": "https://blog.fufu520.cn/",
       "avatar": "https://blog.fufu520.cn/upload/logo-IjBa.webp",
@@ -1275,6 +1288,19 @@
       "sourceUrl": "https://chrison.cn"
     },
     {
+      "id": "eb9830e4206eeda37b52",
+      "title": "再见了豫FD186xx",
+      "link": "https://www.leorain.cn/article/non-local-residents-can-apply-for-a-new-energy-small-car-license-plate-in-hangzhou",
+      "description": "快来点击阅读全文吧 ➜",
+      "content": "",
+      "author": "leorain",
+      "authorUrl": "https://www.leorain.cn",
+      "avatar": "https://www.leorain.cn/images/logo.png",
+      "publishedAt": "2026-11-21T03:29:03.000Z",
+      "source": "leorain",
+      "sourceUrl": "https://www.leorain.cn"
+    },
+    {
       "id": "a92e0da76504b62a3049",
       "title": "Astro Shiroe 配置、迁移及优化",
       "link": "https://sssr7844.qzz.io/posts/config-astro-shirone/",
@@ -1392,6 +1418,19 @@
       "sourceUrl": "https://mugcx.com"
     },
     {
+      "id": "9e8091e06abcda1fbf34",
+      "title": "站点小改：胶囊导航，强化粉色质感",
+      "link": "https://blog.feng.pub/1120269813.html",
+      "description": "这次小改主要是采用胶囊样式的导航，另外对配色做了一点提升，增强粉色质感。暗黑模式添加回来了，并对粉色暗黑模式做 [&#8230;]",
+      "content": "这次小改主要是采用胶囊样式的导航，另外对配色做了一点提升，增强粉色质感。暗黑模式添加回来了，并对粉色暗黑模式做 [&#8230;]",
+      "author": "阿锋的小宇宙",
+      "authorUrl": "https://blog.feng.pub",
+      "avatar": "https://feng.pub/favicon.ico",
+      "publishedAt": "2026-11-20T13:32:21.000Z",
+      "source": "阿锋的小宇宙",
+      "sourceUrl": "https://blog.feng.pub"
+    },
+    {
       "id": "f367ff8efb10c0f1e88f",
       "title": "Kali NetHunter Pro 当主力机用了一周：能打电话、能扫码付款吗？",
       "link": "https://bk.zhaozhiqiang.pw/1787.html",
@@ -1470,6 +1509,19 @@
       "sourceUrl": "https://wang618.cn/"
     },
     {
+      "id": "82ea28d9a452850c0a27",
+      "title": "5年啦！「阿锋的小宇宙」博客五周年",
+      "link": "https://blog.feng.pub/11202610065.html",
+      "description": "2021年11月19日 17:20，「阿锋的小宇宙 FENG.PUB」ICP备案审核通过，站点随即上线，开始了 [&#8230;]",
+      "content": "2021年11月19日 17:20，「阿锋的小宇宙 FENG.PUB」ICP备案审核通过，站点随即上线，开始了 [&#8230;]",
+      "author": "阿锋的小宇宙",
+      "authorUrl": "https://blog.feng.pub",
+      "avatar": "https://feng.pub/favicon.ico",
+      "publishedAt": "2026-11-19T09:20:00.000Z",
+      "source": "阿锋的小宇宙",
+      "sourceUrl": "https://blog.feng.pub"
+    },
+    {
       "id": "8ae4c4415ae3432a4563",
       "title": "本月售出两枚域名",
       "link": "https://www.suo.ma/99/",
@@ -1496,9 +1548,9 @@
       "sourceUrl": "https://www.aifiee.cn"
     },
     {
-      "id": "4710a18a0cdefa72a964",
+      "id": "534f1e50eb670a2e771e",
       "title": "openclaw 折腾记",
-      "link": "https://tinkerlog.dpdns.org/p/openclaw-%E6%8A%98%E8%85%BE%E8%AE%B0/",
+      "link": "https://tinky.eu.cc/p/openclaw-%E6%8A%98%E8%85%BE%E8%AE%B0/",
       "description": "写在前面 ：本文记录了我从零配置 OpenClaw 到最终与智谱免费档「并发 1」达成和解的全过程。如果你也是学生、想用免费 API、不想实名，希望这篇能帮你少走十个小时的弯路。 一、起因：为什么是 OpenClaw 事情要从一个免费虚拟主机(放在评论区啦)说起。我在 cpanel.free-hos...",
       "content": "<img src=\"https://image.tinkerlog.dpdns.org/2026/11/2026-11-19-1742-cover.jpg\" alt=\"Featured image of post openclaw 折腾记\" /><blockquote>\n<p><strong>写在前面</strong>：本文记录了我从零配置 OpenClaw 到最终与智谱免费档「并发 1」达成和解的全过程。如果你也是学生、想用免费 API、不想实名，希望这篇能帮你少走十个小时的弯路。</p>\n</blockquote>\n<h2 id=\"一起因为什么是-openclaw\">一、起因：为什么是 OpenClaw\n</h2><p>事情要从一个免费虚拟主机(放在评论区啦)说起。我在 <code>cpanel.free-hosting.org</code> 上搭了个 phpBB 论坛，域名是 <code>xiaowo.yzz.me</code>（「小窝」的拼音，当时觉得这名字挺温和，不像「折腾空间」那么硬）。论坛搭好后，我想找个 AI 助手帮忙管理——整理帖子、回复常见问题、偶尔写点公告。(好吧,在吃灰)</p>\n<p>市面上能选的东西不少：Ollama 本地跑、各种云 API、还有那种「一键接入」的 SaaS。我选 OpenClaw 的原因就两个：<strong>能读我的文件、能执行命令</strong>。这意味着它能真正帮我干活，而不是只能聊天。</p>\n<p>但我也知道免费的东西都有代价。只是当时没想到，代价会是「并发 1」。</p>\n<h2 id=\"二第一天晚上从-8-点到凌晨的限流之战\">二、第一天晚上：从 8 点到凌晨的限流之战\n</h2><h3 id=\"21-配置过程现在看很简单当时走了两小时\">2.1 配置过程（现在看很简单，当时走了两小时）\n</h3><p>OpenClaw 的向导比我想象的友好。选 <code>Custom Provider</code>，填智谱的 <code>baseUrl</code>、粘 API key、选模型 <code>glm-4.7-flash</code>。key 是去 <code>open.bigmodel.cn</code> 注册的，手机号就行，不用身份证——这一点后来变得很重要。</p>\n<p>配置写完，网关启动，我打开 <code>http://127.0.0.1:18789</code>，发了一句「你好」。</p>\n<p>它回了，中文，流畅。当时我觉得成了。</p>\n<h3 id=\"22-第一个坑它说看不到图\">2.2 第一个坑：它说看不到图\n</h3><p>我想让它看一张论坛后台的截图，问「这个页面上有什么」。它回：「抱歉，我当前无法直接查看图片内容。」</p>\n<p>我以为是图没传上去。查工作目录，发现图确实在 <code>D:\\dev\\openclaw-workspace\\input-xxx.png</code>，238 KB，时间戳对得上。</p>\n<p>后来才发现：<strong>我忘了切模型</strong>。<code>glm-4.7-flash</code> 是纯文本模型，给它图它真的当没看见。智谱的免费视觉模型是 <code>glm-4.6v-flash</code>，并发也是 1，要单独在配置里加一个 provider 条目。</p>\n<p>加完之后，图能看了，中文描述也准。但新问题来了。</p>\n<h3 id=\"23-真正的噩梦rate-limit-recovery-stopped-after-9-automatic-retries\">2.3 真正的噩梦：Rate-limit recovery stopped after 9 automatic retries\n</h3><p>这句话我大概见了二十次。意思是：它自动重试了 9 次，每次都撞在限流上，于是放弃。</p>\n<p>智谱免费档的并发是 <strong>1</strong>。不是每分钟 60 次，不是每天 1000 次，是<strong>同一时刻只能有一个请求正在处理</strong>。而 OpenClaw 的 Agent 任务一轮要往返三四次——问工具、拿结果、再问、再总结。每一轮都得等前一轮彻底结束。</p>\n<p>我当时在晚八点，正是高峰期。平台上还有 <code>1305</code> 过载保护，跟你无关，纯粹是人多。</p>\n<p>我试过重启网关、关掉所有标签页、清会话历史，甚至把 <code>BOOTSTRAP.md</code> 都挪走了。预算从 45% 降到 40%，但并发还是 1。</p>\n<h2 id=\"三换平台一条条路被堵死\">三、换平台：一条条路被堵死\n</h2><h3 id=\"31-硅基流动要实名由于某些原因我无法实名\">3.1 硅基流动：要实名，由于某些原因我无法实名\n</h3><p>硅基流动注册送 2000 万 token，<code>Qwen/Qwen3-8B</code> 永久免费，并发是千级 RPM。看起来完美。</p>\n<p>但它从 2026 年 5 月 15 日起强制实名认证。我用不了，支付宝扫脸和身份证核验都走不通。这不是技术问题，是硬性规定。</p>\n<h3 id=\"32-groq地区封锁连注册页都进不去\">3.2 Groq：地区封锁，连注册页都进不去\n</h3><p>Groq 的免费档更夸张：30 RPM、日 14400 次请求，LPU 芯片跑出来每秒几百 token。注册只要邮箱，不要手机，不要卡。</p>\n<p>但我连 <code>console.groq.com</code> 都打不开。<code>api.groq.com</code> 和官网 <code>groq.com</code> 是两套 CDN 规则，官网能开，API 和控制台一律 403。测试命令跑出来：</p>\n<div class=\"highlight\"><div class=\"chroma\">\n<table class=\"lntable\"><tr><td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code><span class=\"lnt\">1\n</span><span class=\"lnt\">2\n</span></code></pre></td>\n<td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code class=\"language-powershell\" data-lang=\"powershell\"><span class=\"line\"><span class=\"cl\"><span class=\"nb\">Test-NetConnection</span> <span class=\"n\">api</span><span class=\"p\">.</span><span class=\"py\">groq</span><span class=\"p\">.</span><span class=\"py\">com</span> <span class=\"n\">-Port</span> <span class=\"mf\">443</span>\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"c\"># TcpTestSucceeded : True</span>\n</span></span></code></pre></td></tr></table>\n</div>\n</div><p>能连上，但返回 <code>{&quot;error&quot;:{&quot;message&quot;:&quot;Forbidden&quot;}}</code>。Cloudflare 在 API 之前就拦了，请求根本没到 Groq 的业务层。</p>\n<h3 id=\"33-cloudflare-workers-ai额度太小同样有地区问题\">3.3 Cloudflare Workers AI：额度太小，同样有地区问题\n</h3><p>每天 1 万 Neurons，约 4.9 万输出 token。看起来够用，但 <code>api.cloudflare.com</code> 在国内访问不稳定，而且额度对于 Agent 任务来说还是太紧。</p>\n<h2 id=\"四本地模型兜了一圈又回来\">四、本地模型：兜了一圈又回来\n</h2><p>既然云端都走不通，我想起机器上那套 llama.cpp。之前装过 Holo 3.1 4B 用来识图，跑出来 5.6 t/s，纯 CPU。</p>\n<p>我试了 Ollama 的 <code>qwen3:4b</code>，中文原生，速度能到 8-15 t/s。它不需要实名、不需要联网、没有并发限制、不花钱。</p>\n<p>但它做不了 Agent 任务。工具调用对模型的要求比聊天高得多，4B 模型在这种场景下会自信地做错——它不会说「我不确定」，而是生成一个看起来合理的命令，然后执行。在 Windows 上，一条写错的 <code>Remove-Item</code> 也能把东西删掉。</p>\n<p>更麻烦的是上下文。4B 模型的上下文窗口通常是 32K，而 OpenClaw 的 <code>coding</code> 档光工具定义就占几万 token——模型还没看到你的问题，预算就用完了。</p>\n<p>所以我把它定位成<strong>纯聊天通道</strong>，不给文件读写和命令执行权限。需要动手时，还是用云端的 4.7。</p>\n<h2 id=\"五最终和解与并发-1-共处的三条习惯\">五、最终和解：与并发 1 共处的三条习惯\n</h2><p>折腾到最后，我发现真正能用的还是智谱那条路。免费、不实名、200K 上下文、中文流利。并发 1 绕不开，但可以和它共处。</p>\n<h3 id=\"51-自己跑命令只让它判断\">5.1 自己跑命令，只让它判断\n</h3><p>列目录、看文件前几十行这类事，我自己 PowerShell 跑完贴给它，一轮请求就能拿到答案。让它自己去 <code>tool_search</code> → <code>exec</code> → 总结，三轮都得排队。</p>\n<div class=\"highlight\"><div class=\"chroma\">\n<table class=\"lntable\"><tr><td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code><span class=\"lnt\">1\n</span></code></pre></td>\n<td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code class=\"language-powershell\" data-lang=\"powershell\"><span class=\"line\"><span class=\"cl\"><span class=\"nb\">Get-ChildItem</span> <span class=\"s2\">&#34;D:\\dev\\openclaw-workspace&#34;</span> <span class=\"p\">|</span> <span class=\"nb\">Select-Object</span> <span class=\"n\">Name</span><span class=\"p\">,</span> <span class=\"n\">Length</span>\n</span></span></code></pre></td></tr></table>\n</div>\n</div><p>把输出粘进对话框，问「这些文件分别是干什么的」。它不用调工具、只做一轮文本生成，几乎不会撞限流。</p>\n<h3 id=\"52-一件事一个会话\">5.2 一件事一个会话\n</h3><p>上下文越大，每次请求越慢。<code>BOOTSTRAP.md</code> 跑完后我就把它挪走了，清掉旧会话，开新的。<code>tools.profile</code> 平时设成 <code>messaging</code>，要读文件时再临时调回 <code>coding</code>。</p>\n<h3 id=\"53-避开高峰时段\">5.3 避开高峰时段\n</h3><p>中午和晚八点是真的挤。同样的操作，早上九点或者晚上十点半之后会顺很多。这不是安慰话，<code>1305</code> 的出现频率确实随负载波动。</p>\n<h2 id=\"六配置清单直接抄\">六、配置清单（直接抄）\n</h2><h3 id=\"61-openclawjson-核心段落\">6.1 openclaw.json 核心段落\n</h3><div class=\"highlight\"><div class=\"chroma\">\n<table class=\"lntable\"><tr><td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code><span class=\"lnt\"> 1\n</span><span class=\"lnt\"> 2\n</span><span class=\"lnt\"> 3\n</span><span class=\"lnt\"> 4\n</span><span class=\"lnt\"> 5\n</span><span class=\"lnt\"> 6\n</span><span class=\"lnt\"> 7\n</span><span class=\"lnt\"> 8\n</span><span class=\"lnt\"> 9\n</span><span class=\"lnt\">10\n</span><span class=\"lnt\">11\n</span><span class=\"lnt\">12\n</span><span class=\"lnt\">13\n</span><span class=\"lnt\">14\n</span><span class=\"lnt\">15\n</span><span class=\"lnt\">16\n</span><span class=\"lnt\">17\n</span><span class=\"lnt\">18\n</span><span class=\"lnt\">19\n</span><span class=\"lnt\">20\n</span><span class=\"lnt\">21\n</span><span class=\"lnt\">22\n</span><span class=\"lnt\">23\n</span><span class=\"lnt\">24\n</span><span class=\"lnt\">25\n</span><span class=\"lnt\">26\n</span><span class=\"lnt\">27\n</span><span class=\"lnt\">28\n</span><span class=\"lnt\">29\n</span><span class=\"lnt\">30\n</span><span class=\"lnt\">31\n</span><span class=\"lnt\">32\n</span><span class=\"lnt\">33\n</span><span class=\"lnt\">34\n</span><span class=\"lnt\">35\n</span><span class=\"lnt\">36\n</span><span class=\"lnt\">37\n</span><span class=\"lnt\">38\n</span><span class=\"lnt\">39\n</span><span class=\"lnt\">40\n</span></code></pre></td>\n<td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code class=\"language-json\" data-lang=\"json\"><span class=\"line\"><span class=\"cl\"><span class=\"p\">{</span>\n</span></span><span class=\"line\"><span class=\"cl\">  <span class=\"nt\">&#34;models&#34;</span><span class=\"p\">:</span> <span class=\"p\">{</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"nt\">&#34;providers&#34;</span><span class=\"p\">:</span> <span class=\"p\">{</span>\n</span></span><span class=\"line\"><span class=\"cl\">      <span class=\"nt\">&#34;custom-open-bigmodel-cn&#34;</span><span class=\"p\">:</span> <span class=\"p\">{</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"nt\">&#34;baseUrl&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;https://open.bigmodel.cn/api/paas/v4&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"nt\">&#34;api&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;openai-completions&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"nt\">&#34;timeoutSeconds&#34;</span><span class=\"p\">:</span> <span class=\"mi\">180</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"nt\">&#34;models&#34;</span><span class=\"p\">:</span> <span class=\"p\">[</span>\n</span></span><span class=\"line\"><span class=\"cl\">          <span class=\"p\">{</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;id&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;glm-4.7-flash&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;name&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;glm-4.7-flash (Custom Provider)&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;contextWindow&#34;</span><span class=\"p\">:</span> <span class=\"mi\">128000</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;maxTokens&#34;</span><span class=\"p\">:</span> <span class=\"mi\">32768</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;input&#34;</span><span class=\"p\">:</span> <span class=\"p\">[</span><span class=\"s2\">&#34;text&#34;</span><span class=\"p\">],</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;cost&#34;</span><span class=\"p\">:</span> <span class=\"p\">{</span> <span class=\"nt\">&#34;input&#34;</span><span class=\"p\">:</span> <span class=\"mi\">0</span><span class=\"p\">,</span> <span class=\"nt\">&#34;output&#34;</span><span class=\"p\">:</span> <span class=\"mi\">0</span><span class=\"p\">,</span> <span class=\"nt\">&#34;cacheRead&#34;</span><span class=\"p\">:</span> <span class=\"mi\">0</span><span class=\"p\">,</span> <span class=\"nt\">&#34;cacheWrite&#34;</span><span class=\"p\">:</span> <span class=\"mi\">0</span> <span class=\"p\">},</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;reasoning&#34;</span><span class=\"p\">:</span> <span class=\"kc\">false</span>\n</span></span><span class=\"line\"><span class=\"cl\">          <span class=\"p\">},</span>\n</span></span><span class=\"line\"><span class=\"cl\">          <span class=\"p\">{</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;id&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;glm-4.6v-flash&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;name&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;GLM-4.6V-Flash (vision)&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;contextWindow&#34;</span><span class=\"p\">:</span> <span class=\"mi\">128000</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;maxTokens&#34;</span><span class=\"p\">:</span> <span class=\"mi\">32768</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;input&#34;</span><span class=\"p\">:</span> <span class=\"p\">[</span><span class=\"s2\">&#34;text&#34;</span><span class=\"p\">,</span> <span class=\"s2\">&#34;image&#34;</span><span class=\"p\">],</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;cost&#34;</span><span class=\"p\">:</span> <span class=\"p\">{</span> <span class=\"nt\">&#34;input&#34;</span><span class=\"p\">:</span> <span class=\"mi\">0</span><span class=\"p\">,</span> <span class=\"nt\">&#34;output&#34;</span><span class=\"p\">:</span> <span class=\"mi\">0</span><span class=\"p\">,</span> <span class=\"nt\">&#34;cacheRead&#34;</span><span class=\"p\">:</span> <span class=\"mi\">0</span><span class=\"p\">,</span> <span class=\"nt\">&#34;cacheWrite&#34;</span><span class=\"p\">:</span> <span class=\"mi\">0</span> <span class=\"p\">},</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nt\">&#34;reasoning&#34;</span><span class=\"p\">:</span> <span class=\"kc\">false</span>\n</span></span><span class=\"line\"><span class=\"cl\">          <span class=\"p\">}</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"p\">]</span>\n</span></span><span class=\"line\"><span class=\"cl\">      <span class=\"p\">}</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"p\">}</span>\n</span></span><span class=\"line\"><span class=\"cl\">  <span class=\"p\">},</span>\n</span></span><span class=\"line\"><span class=\"cl\">  <span class=\"nt\">&#34;tools&#34;</span><span class=\"p\">:</span> <span class=\"p\">{</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"nt\">&#34;profile&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;coding&#34;</span>\n</span></span><span class=\"line\"><span class=\"cl\">  <span class=\"p\">},</span>\n</span></span><span class=\"line\"><span class=\"cl\">  <span class=\"nt\">&#34;agents&#34;</span><span class=\"p\">:</span> <span class=\"p\">{</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"nt\">&#34;defaults&#34;</span><span class=\"p\">:</span> <span class=\"p\">{</span>\n</span></span><span class=\"line\"><span class=\"cl\">      <span class=\"nt\">&#34;workspace&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;D:\\\\dev\\\\openclaw-workspace&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">      <span class=\"nt\">&#34;model&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;custom-open-bigmodel-cn/glm-4.7-flash@custom-open-bigmodel-cn:setup-xxxxx&#34;</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"p\">}</span>\n</span></span><span class=\"line\"><span class=\"cl\">  <span class=\"p\">}</span>\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"p\">}</span>\n</span></span></code></pre></td></tr></table>\n</div>\n</div><h3 id=\"62-usermd我的偏好\">6.2 USER.md（我的偏好）\n</h3><div class=\"highlight\"><div class=\"chroma\">\n<table class=\"lntable\"><tr><td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code><span class=\"lnt\"> 1\n</span><span class=\"lnt\"> 2\n</span><span class=\"lnt\"> 3\n</span><span class=\"lnt\"> 4\n</span><span class=\"lnt\"> 5\n</span><span class=\"lnt\"> 6\n</span><span class=\"lnt\"> 7\n</span><span class=\"lnt\"> 8\n</span><span class=\"lnt\"> 9\n</span><span class=\"lnt\">10\n</span><span class=\"lnt\">11\n</span><span class=\"lnt\">12\n</span><span class=\"lnt\">13\n</span><span class=\"lnt\">14\n</span></code></pre></td>\n<td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code class=\"language-md\" data-lang=\"md\"><span class=\"line\"><span class=\"cl\"><span class=\"gh\"># USER.md - User Model\n</span></span></span><span class=\"line\"><span class=\"cl\"><span class=\"gh\"></span>\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"c\">&lt;!-- observed: 2026-11-18 | status: active --&gt;</span>\n</span></span><span class=\"line\"><span class=\"cl\">\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"k\">-</span> Always respond in Simplified Chinese unless asked otherwise.\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"k\">-</span> Prefer short, direct answers over lengthy explanations.\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"k\">-</span> Always ask a clarifying question when the request is ambiguous rather than guessing.\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"k\">-</span> Never delete files outside <span class=\"sb\">`D:\\dev\\openclaw-workspace`</span> without explicit confirmation.\n</span></span><span class=\"line\"><span class=\"cl\">\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"c\">&lt;!-- observed: 2026-11-18 | status: active --&gt;</span>\n</span></span><span class=\"line\"><span class=\"cl\">\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"k\">-</span> The user is a student learning AI tooling on a Windows machine.\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"k\">-</span> Prefer PowerShell 5.1 compatible commands.\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"k\">-</span> Prefer commands that work without administrator privileges.\n</span></span></code></pre></td></tr></table>\n</div>\n</div><h2 id=\"七一些数字\">七、一些数字\n</h2><table>\n<thead>\n<tr>\n<th>项目</th>\n<th>数值</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>智谱 glm-4.7-flash 并发</td>\n<td>1</td>\n</tr>\n<tr>\n<td>智谱 glm-4.6v-flash 并发</td>\n<td>1</td>\n</tr>\n<tr>\n<td>硅基流动 Qwen3-8B 并发</td>\n<td>1000+ RPM（要实名）</td>\n</tr>\n<tr>\n<td>Groq 免费档 TPM</td>\n<td>6000（地区封锁）</td>\n</tr>\n<tr>\n<td>本地 qwen3:4b 速度</td>\n<td>8-15 t/s（纯聊天）</td>\n</tr>\n<tr>\n<td>我的会话上下文预算</td>\n<td>48.6k / 108k（清理后）</td>\n</tr>\n<tr>\n<td>折腾总时长</td>\n<td>约 16 小时</td>\n</tr>\n</tbody>\n</table>\n<h2 id=\"八结论\">八、结论\n</h2><p>如果你也是不想实名、在国内，<strong>智谱是目前(可能)唯一能走通的路</strong>。并发 1 是硬约束，但可以通过用法优化来规避。</p>\n<p>真正有价值的不是一套完美的配置，而是<strong>拿一件具体的小事让它做</strong>。我让它整理过论坛后台的 DLL 文件列表，它准确说出了每个文件的用途；让它读课件 PDF，它能提取要点。做成之后，你就知道这套工具值不值得继续投入。</p>\n<p>至于那些「更好的平台」——要么实名、要么封锁、要么额度太小。<strong>免费资源的供给就这样，承认这一点，才能开始真正用它干活。</strong></p>\n<blockquote>\n<p><strong>最后</strong>：感谢读到这里的你。如果这篇帮你少走了弯路，或者你找到了我没发现的免费通道，欢迎在评论区告诉我。</p>\n</blockquote>\n",
       "author": "爱玩win11的me · blog",
@@ -1548,19 +1600,6 @@
       "sourceUrl": "https://xingwangzhe.fun/"
     },
     {
-      "id": "3100c0936975159259cf",
-      "title": "豆包工作 VS Workbuddy 照片处理对比",
-      "link": "https://vind.ink/AI-tools/1051.html",
-      "description": "接上次《三款 AI Agent 实测对比：豆包、Trae、WorkBuddy，谁更适合日常工作？ 》，因为我的使用中还有大量照片处理。因为Workbuddy最近也大幅度提升了图像处理能力，所以本...",
-      "content": "接上次《三款 AI Agent 实测对比：豆包、Trae、WorkBuddy，谁更适合日常工作？ 》，因为我的使用中还有大量照片处理。因为Workbuddy最近也大幅度提升了图像处理能力，所以本...",
-      "author": "风·墨",
-      "authorUrl": "https://Vind.ink",
-      "avatar": "https://Vind.ink/icon.png",
-      "publishedAt": "2026-11-18T09:37:00.000Z",
-      "source": "风·墨",
-      "sourceUrl": "https://Vind.ink"
-    },
-    {
       "id": "0b1f7a8affb8e8674f05",
       "title": "Kali NetHunter 是什么？普通版、Pro 版、KaliDroid 到底怎么选",
       "link": "https://bk.zhaozhiqiang.pw/1778.html",
@@ -1572,6 +1611,19 @@
       "publishedAt": "2026-11-18T09:29:56.000Z",
       "source": "星宇安全实验室",
       "sourceUrl": "https://bk.zhaozhiqiang.pw/"
+    },
+    {
+      "id": "82a44a0758341de0a97c",
+      "title": "32个独立博客聚合站，你常去哪个聚合站",
+      "link": "https://blog.feng.pub/11202610032.html",
+      "description": "2021年的时候还没多少个博客聚合站，现在感觉多了不少，若梦博客、念头、万界书简、SitesLink等等。数不 [&#8230;]",
+      "content": "2021年的时候还没多少个博客聚合站，现在感觉多了不少，若梦博客、念头、万界书简、SitesLink等等。数不 [&#8230;]",
+      "author": "阿锋的小宇宙",
+      "authorUrl": "https://blog.feng.pub",
+      "avatar": "https://feng.pub/favicon.ico",
+      "publishedAt": "2026-11-18T06:21:34.000Z",
+      "source": "阿锋的小宇宙",
+      "sourceUrl": "https://blog.feng.pub"
     },
     {
       "id": "b5b07e824dcc22aa8537",
@@ -1676,88 +1728,10 @@
       "publishedAt": "2026-11-17T10:17:18.000Z",
       "source": "红白Reimu的小窝",
       "sourceUrl": "https://reimu0721.xyz/"
-    },
-    {
-      "id": "84a19fb368a7766bf851",
-      "title": "关于园子整体版权的说明",
-      "link": "https://xiaoxi.ac.cn/post/202608219829",
-      "description": "这是一篇关于园子整体版权的说明文章。",
-      "content": "这是一篇关于园子整体版权的说明文章。",
-      "author": "小曦的园子",
-      "authorUrl": "https://xiaoxi.ac.cn",
-      "avatar": "https://img.xiaoxi.ac.cn/logo.png",
-      "publishedAt": "2026-11-17T05:45:00.000Z",
-      "source": "小曦的园子",
-      "sourceUrl": "https://xiaoxi.ac.cn"
-    },
-    {
-      "id": "3bcd3ffb379e6309a34d",
-      "title": "我把 CDN 规则返工了三次，最后一次才发现问题在 nginx",
-      "link": "https://wuqishi.com/archives/edgeone-cdn-rule-rework-nginx-gzip",
-      "description": "CDN 规则返工三次：导入格式上限、默认跟随重定向吞 301、nginx 少配 gzip_types 致 chunked 不缓存。附 Halo 可抄规则与验证命令。",
-      "content": "<img src=\"https://wuqishi.com/plugins/feed/assets/telemetry.gif?title=%E6%88%91%E6%8A%8A%20CDN%20%E8%A7%84%E5%88%99%E8%BF%94%E5%B7%A5%E4%BA%86%E4%B8%89%E6%AC%A1%EF%BC%8C%E6%9C%80%E5%90%8E%E4%B8%80%E6%AC%A1%E6%89%8D%E5%8F%91%E7%8E%B0%E9%97%AE%E9%A2%98%E5%9C%A8%20nginx&amp;url=/archives/edgeone-cdn-rule-rework-nginx-gzip\" width=\"1\" height=\"1\" alt=\"\" style=\"opacity:0;\">CDN 规则返工三次：导入格式上限、默认跟随重定向吞 301、nginx 少配 gzip_types 致 chunked 不缓存。附 Halo 可抄规则与验证命令。",
-      "author": "蛋蛋之家",
-      "authorUrl": "https://wuqishi.com",
-      "avatar": "https://wuqishi.com/dan.svg",
-      "publishedAt": "2026-11-17T02:47:39.000Z",
-      "source": "蛋蛋之家",
-      "sourceUrl": "https://wuqishi.com"
-    },
-    {
-      "id": "cdc1f4064ca337df9bd1",
-      "title": "关于deepseek限制移动客户端和网页版用量的看法",
-      "link": "https://xfchannel.top/life/2026-11-17-%E5%85%B3%E4%BA%8Edeepseek%E9%99%90%E5%88%B6%E7%A7%BB%E5%8A%A8%E5%AE%A2%E6%88%B7%E7%AB%AF%E5%92%8C%E7%BD%91%E9%A1%B5%E7%89%88%E7%94%A8%E9%87%8F%E7%9A%84%E7%9C%8B%E6%B3%95/",
-      "description": "今天写博客啊，最近deepseek客户端还有网页端它的限制，因为最近闹得特别火嘛，我也写一篇。 来简单解释说一下，给不知道的人说一下怎么回事啊。因为最近deepseek官方说最近把网页端以及客户端啊做了那么些限制，最大限制是1M。具体情况也不了解，因为我的账号没有被限制啊，可能是因为我账号并不是通过...",
-      "content": "<p>今天写博客啊，最近deepseek客户端还有网页端它的限制，因为最近闹得特别火嘛，我也写一篇。</p>\n<p>来简单解释说一下，给不知道的人说一下怎么回事啊。因为最近deepseek官方说最近把网页端以及客户端啊做了那么些限制，最大限制是1M。具体情况也不了解，因为我的账号没有被限制啊，可能是因为我账号并不是通过国内渠道去注册的。因为我们当时因为我是开梯子去注册国际版账号的，所以说可能没有这个影响，网页版和客户端都没有提示，但这不重要。</p>\n<p>我的好朋友，梁栋烨，他已经把他的对话从deepseek网页版全部迁移到Harness上，那说明他的账号可能是已经受了影响，或者他的账号可能他觉得自己账号可能受影响，去做准备什么什么。</p>\n<p>先说一下，我自己个人看见的反应吧。我在B站和其他的平台大部分我看见都持反对意见的，都是说deepseek要赶这个用户走啊，他不想要用户什么的，大部分都是这样</p>\n<p>说说deepseek为什么要这么做，那就光从模型角度来说，一个用户要用的话，基本上DeepSeek服务器的显卡基本上只能给一个用户服务，一群和DeepSeek聊什么那些奇奇怪怪的东西，他们连API都没有付过的，纯对话用户有，其实说实话真没什么用，还不如赶走呢。</p>\n<p>因为DeepSeek毕竟是一家商业公司，它所创造出来产品是用来赚钱的，它不是搞慈善的，这个你要清楚，DeepSeek背后公司是不是搞慈善的，它是来赚钱的！所以说，做这个举动就是把资源留给那些去买API的、有付费能力的用户。</p>\n<p>至于为什么这么多人在薅呢？因为他们去买API的，没钱买，没钱买，你自己就去找啊，你跟我一样，你去自己发动你那强大的互联网搜索能力啊，去找呗。而且，DeepSeek，他说被封，他出限制了，别家没有限制了，腾讯元宝也有DeepSeek，你去用腾讯元宝嘛。而且元宝它自己的模型，聊那些奇奇怪怪的东西也不是不可以。</p>\n<p>总的来说，你说就是一群白嫖党啊，没地方白嫖了，然后呢，然后他不是想着说换一个地方白嫖，而是想办法让原来还能白嫖东西继续去白嫖罢了。</p>\n<p>所以说，如果你遇到这样的人的话，点一下不感兴趣就好了，不要说什么较真什么的，较真的话只是除了拉低你的智商和消耗你的时间，没什么用啊。</p>\n",
-      "author": "xf_blog",
-      "authorUrl": "https://xfchannel.top",
-      "avatar": "",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "source": "xf_blog",
-      "sourceUrl": "https://xfchannel.top"
-    },
-    {
-      "id": "1da58d540add18b873ed",
-      "title": "CSS Sprite 雪碧图技术解析",
-      "link": "https://blog.bleaz.net/archives/276",
-      "description": "在日常浏览网站、服务器运维面板、网络安全后台、流量统计系统的过程中，用户经常能看到各式各样的小型图标与国旗标识 [&#8230;]",
-      "content": "在日常浏览网站、服务器运维面板、网络安全后台、流量统计系统的过程中，用户经常能看到各式各样的小型图标与国旗标识 [&#8230;]",
-      "author": "Bleaz's Blog",
-      "authorUrl": "https://blog.bleaz.net",
-      "avatar": "https://api.bleaz.top/img/links/logo.jpg",
-      "publishedAt": "2026-11-16T15:44:52.000Z",
-      "source": "Bleaz's Blog",
-      "sourceUrl": "https://blog.bleaz.net"
-    },
-    {
-      "id": "25bbcb51cffa7c333aa0",
-      "title": "新功能：网易云音乐卡片，贴个链接就能分享歌",
-      "link": "https://reimu0721.xyz/netease-music-card/",
-      "description": "在文章或说说里单独贴一行网易云的歌曲链接，就会变成带封面、歌名、歌手的小卡片，点一下跳到网易云。这篇写怎么用，以及今天的两次更新。",
-      "content": "<div><picture><source type=\"image/webp\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1.jpg.webp 1200w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\"><picture><source type=\"image/webp\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1.jpg.webp 1200w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\"><img width=\"300\" height=\"158\" src=\"https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1-300x158.jpg\" class=\"attachment-medium size-medium wp-post-image\" alt=\"\" style=\"margin-bottom: 15px;\" decoding=\"async\" loading=\"lazy\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1-300x158.jpg 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1-1024x538.jpg 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1-768x403.jpg 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-513-v1.jpg 1200w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></picture></picture></div>在文章或说说里单独贴一行网易云的歌曲链接，就会变成带封面、歌名、歌手的小卡片，点一下跳到网易云。这篇写怎么用，以及今天的两次更新。",
-      "author": "红白Reimu的小窝",
-      "authorUrl": "https://reimu0721.xyz/",
-      "avatar": "https://www.google.com/s2/favicons?domain=reimu0721.xyz&sz=128",
-      "publishedAt": "2026-11-16T14:11:16.000Z",
-      "source": "红白Reimu的小窝",
-      "sourceUrl": "https://reimu0721.xyz/"
-    },
-    {
-      "id": "ef7b4f535619f8093ad7",
-      "title": "故障修复：一个百分号，让 28 个页面打不开了九天",
-      "link": "https://reimu0721.xyz/comment-form-500-fix-20261116/",
-      "description": "11 月 7 日的一轮主题安全补丁，让中文网址的旧文章和说说全部变成 500，持续了将近九天。罪魁祸首是一个被 PHP 当成格式符的百分号，改一行就好了。",
-      "content": "<div><picture><source type=\"image/webp\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1.jpg.webp 1200w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\"><picture><source type=\"image/webp\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1.jpg.webp 1200w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\"><img width=\"300\" height=\"158\" src=\"https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1-300x158.jpg\" class=\"attachment-medium size-medium wp-post-image\" alt=\"\" style=\"margin-bottom: 15px;\" decoding=\"async\" loading=\"lazy\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1-300x158.jpg 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1-1024x538.jpg 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1-768x403.jpg 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-502-v1.jpg 1200w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></picture></picture></div>11 月 7 日的一轮主题安全补丁，让中文网址的旧文章和说说全部变成 500，持续了将近九天。罪魁祸首是一个被 PHP 当成格式符的百分号，改一行就好了。",
-      "author": "红白Reimu的小窝",
-      "authorUrl": "https://reimu0721.xyz/",
-      "avatar": "https://www.google.com/s2/favicons?domain=reimu0721.xyz&sz=128",
-      "publishedAt": "2026-11-16T10:29:44.000Z",
-      "source": "红白Reimu的小窝",
-      "sourceUrl": "https://reimu0721.xyz/"
     }
   ],
-  "generatedAt": "2026-12-01T08:27:01.615Z",
-  "rangeStart": "2026-11-16T08:27:01.615Z",
-  "rangeEnd": "2026-12-01T08:27:01.615Z",
-  "total": 135
+  "generatedAt": "2026-12-02T09:57:44.647Z",
+  "rangeStart": "2026-11-17T09:57:44.647Z",
+  "rangeEnd": "2026-12-02T09:57:44.647Z",
+  "total": 133
 }
