@@ -4,7 +4,27 @@
     <title>Friend RSS Hub</title>
     <link>https://friend.upxuu.com/</link>
     <description>Friends' recent blog updates</description>
-    <lastBuildDate>Fri, 04 Dec 2026 20:13:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:35:00 GMT</lastBuildDate>
+    <item>
+      <guid isPermaLink="false">9839a6c4766cd2aae8a5</guid>
+      <title>服务器大扫除：磁盘、爬虫和一个没上成的 CDN</title>
+      <link>https://reimu0721.xyz/server-cleanup-2026-12/</link>
+      <description>两天的服务器维护：MySQL binlog 加上宝塔的面板备份把磁盘撑到 74%，网站搬出宝塔目录、清掉多余备份后降到 42%；还抓到一个从 10 月下旬就开始刷流量的爬虫，顺便试了一回没上成的 CDN。</description>
+      <content:encoded><![CDATA[<div><picture><source type="image/webp" srcset="https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1.jpg.webp 1200w" sizes="(max-width: 300px) 100vw, 300px"><picture><source type="image/webp" srcset="https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1.jpg.webp 1200w" sizes="(max-width: 300px) 100vw, 300px"><img width="300" height="158" src="https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1-300x158.jpg" class="attachment-medium size-medium wp-post-image" alt="" style="margin-bottom: 15px;" decoding="async" srcset="https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1-300x158.jpg 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1-1024x538.jpg 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1-768x403.jpg 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-555-v1.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" /></picture></picture></div>两天的服务器维护：MySQL binlog 加上宝塔的面板备份把磁盘撑到 74%，网站搬出宝塔目录、清掉多余备份后降到 42%；还抓到一个从 10 月下旬就开始刷流量的爬虫，顺便试了一回没上成的 CDN。]]></content:encoded>
+      <author>红白Reimu的小窝</author>
+      <pubDate>Sat, 05 Dec 2026 03:21:15 GMT</pubDate>
+      <source url="https://reimu0721.xyz/">红白Reimu的小窝</source>
+    </item>
+    <item>
+      <guid isPermaLink="false">216aca0610dae0b8e9f0</guid>
+      <title>《寒冰烈焰刀》第二章 烈焰踏雪闯山门</title>
+      <link>https://vind.ink/AI-Novels/Frostflame02.html</link>
+      <description>翌日天刚蒙蒙亮，沈砚坐在油灯旁，指尖仍按着那半块玄黑刀鞘。一夜未眠，他眼底带着浅淡的青黑，经脉里残留的灼热感早已褪去，只余下心头翻涌的疑云。他试过用寒劲反复试探，也回想昨夜那股窜入体内的火气，可...</description>
+      <content:encoded><![CDATA[翌日天刚蒙蒙亮，沈砚坐在油灯旁，指尖仍按着那半块玄黑刀鞘。一夜未眠，他眼底带着浅淡的青黑，经脉里残留的灼热感早已褪去，只余下心头翻涌的疑云。他试过用寒劲反复试探，也回想昨夜那股窜入体内的火气，可...]]></content:encoded>
+      <author>风·墨</author>
+      <pubDate>Sat, 05 Dec 2026 01:50:00 GMT</pubDate>
+      <source url="https://Vind.ink">风·墨</source>
+    </item>
     <item>
       <guid isPermaLink="false">f3e176a35057dcc1c13b</guid>
       <title>校园里下了一场没留住的雪</title>
@@ -97,6 +117,16 @@
       <author>lcrworld</author>
       <pubDate>Wed, 02 Dec 2026 21:28:57 GMT</pubDate>
       <source url="https://lcrworld.xyz">lcrworld</source>
+    </item>
+    <item>
+      <guid isPermaLink="false">0c66f1960ae27ff6779f</guid>
+      <title>微语（2026-12-3 00:10）- 荒野孤灯</title>
+      <link>https://www.80srz.com/guests.html/comment-page-1#comment-2669</link>
+      <description>服务器崩了一个来礼拜，终于折腾好了，再也不瞎搞了……睡觉</description>
+      <content:encoded><![CDATA[服务器崩了一个来礼拜，终于折腾好了，再也不瞎搞了……睡觉]]></content:encoded>
+      <author>荒野孤灯</author>
+      <pubDate>Wed, 02 Dec 2026 16:10:06 GMT</pubDate>
+      <source url="https://www.80srz.com">荒野孤灯</source>
     </item>
     <item>
       <guid isPermaLink="false">f54f3010626c7f123890</guid>
@@ -826,16 +856,6 @@
       <author>Wangxinyang</author>
       <pubDate>Tue, 24 Nov 2026 16:25:00 GMT</pubDate>
       <source url="https://wangxinyang.top">Wangxinyang</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">4d69ecfbd6765c0c90ee</guid>
-      <title>最近主题和插件的更新</title>
-      <link>https://vind.ink/AI-tools/1093.html</link>
-      <description>最近又对主题和插件进行了一些更新，今天下午又更新了一次。先前主要是下面几点，是截止到昨天晚上的：看群友所说，还有看见 Hary 也给博客添加了“评论提交60秒内可修改” ，我就让 Workbud...</description>
-      <content:encoded><![CDATA[最近又对主题和插件进行了一些更新，今天下午又更新了一次。先前主要是下面几点，是截止到昨天晚上的：看群友所说，还有看见 Hary 也给博客添加了“评论提交60秒内可修改” ，我就让 Workbud...]]></content:encoded>
-      <author>风·墨</author>
-      <pubDate>Tue, 24 Nov 2026 08:12:00 GMT</pubDate>
-      <source url="https://Vind.ink">风·墨</source>
     </item>
     <item>
       <guid isPermaLink="false">8dd15eee47a812102bc1</guid>
@@ -1658,7 +1678,7 @@
       <title>我和AI</title>
       <link>https://reimu0721.xyz/me-and-ai/</link>
       <description>ai真的太好用了你们知道吗</description>
-      <content:encoded><![CDATA[<div><picture><source type="image/webp" srcset="https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1.jpg.webp 1200w" sizes="(max-width: 300px) 100vw, 300px"><picture><source type="image/webp" srcset="https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1.jpg.webp 1200w" sizes="(max-width: 300px) 100vw, 300px"><img width="300" height="158" src="https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-300x158.jpg" class="attachment-medium size-medium wp-post-image" alt="我和AI 封面" style="margin-bottom: 15px;" decoding="async" srcset="https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-300x158.jpg 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-1024x538.jpg 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-768x403.jpg 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" /></picture></picture></div>ai真的太好用了你们知道吗]]></content:encoded>
+      <content:encoded><![CDATA[<div><picture><source type="image/webp" srcset="https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1.jpg.webp 1200w" sizes="auto, (max-width: 300px) 100vw, 300px"><picture><source type="image/webp" srcset="https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1.jpg.webp 1200w" sizes="auto, (max-width: 300px) 100vw, 300px"><img width="300" height="158" src="https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-300x158.jpg" class="attachment-medium size-medium wp-post-image" alt="我和AI 封面" style="margin-bottom: 15px;" decoding="async" loading="lazy" srcset="https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-300x158.jpg 300w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-1024x538.jpg 1024w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1-768x403.jpg 768w, https://reimu0721.xyz/wp-content/uploads/2026/11/cover-542-v1.jpg 1200w" sizes="auto, (max-width: 300px) 100vw, 300px" /></picture></picture></div>ai真的太好用了你们知道吗]]></content:encoded>
       <author>红白Reimu的小窝</author>
       <pubDate>Sun, 22 Nov 2026 05:11:51 GMT</pubDate>
       <source url="https://reimu0721.xyz/">红白Reimu的小窝</source>
@@ -1792,16 +1812,6 @@
       <author>沐光橙香</author>
       <pubDate>Sun, 22 Nov 2026 04:27:03 GMT</pubDate>
       <source url="https://mugcx.com">沐光橙香</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">e30871b2d8c3c9cad790</guid>
-      <title>『随笔』从“你百度搜的哪一篇”到“你用的哪个AI”：我们只是换了个方式不想写作文</title>
-      <link>https://blog.byside.top/archives/20261122_1</link>
-      <description>从小学抄百度作文（连错别字都抄）到高中用AI生成作文，学生“借鉴”方式随时代变迁。小学时因抄袭雷同被老师批评，高中时用AI后需手动改词，担心“不像自己”而故意写生硬。作弊痕迹从“一模一样”变为“刻意修改”，师生担忧从“被发现”到“不被发现”，反映工具与作弊形式的演变。</description>
-      <content:encoded><![CDATA[<img src="https://blog.byside.top/plugins/feed/assets/telemetry.gif?title=%E3%80%8E%E9%9A%8F%E7%AC%94%E3%80%8F%E4%BB%8E%E2%80%9C%E4%BD%A0%E7%99%BE%E5%BA%A6%E6%90%9C%E7%9A%84%E5%93%AA%E4%B8%80%E7%AF%87%E2%80%9D%E5%88%B0%E2%80%9C%E4%BD%A0%E7%94%A8%E7%9A%84%E5%93%AA%E4%B8%AAAI%E2%80%9D%EF%BC%9A%E6%88%91%E4%BB%AC%E5%8F%AA%E6%98%AF%E6%8D%A2%E4%BA%86%E4%B8%AA%E6%96%B9%E5%BC%8F%E4%B8%8D%E6%83%B3%E5%86%99%E4%BD%9C%E6%96%87&amp;url=/archives/20261122_1" width="1" height="1" alt="" style="opacity:0;">从小学抄百度作文（连错别字都抄）到高中用AI生成作文，学生“借鉴”方式随时代变迁。小学时因抄袭雷同被老师批评，高中时用AI后需手动改词，担心“不像自己”而故意写生硬。作弊痕迹从“一模一样”变为“刻意修改”，师生担忧从“被发现”到“不被发现”，反映工具与作弊形式的演变。]]></content:encoded>
-      <author>拥抱日出的小屋</author>
-      <pubDate>Sun, 22 Nov 2026 04:14:24 GMT</pubDate>
-      <source url="https://blog.byside.top">拥抱日出的小屋</source>
     </item>
     <item>
       <guid isPermaLink="false">5c1e701fec07237e171f</guid>
@@ -2084,26 +2094,6 @@
       <author>星宇安全实验室</author>
       <pubDate>Fri, 20 Nov 2026 11:02:37 GMT</pubDate>
       <source url="https://bk.zhaozhiqiang.pw/">星宇安全实验室</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">946ae30fbb0c32fac7ff</guid>
-      <title>Orama的再应用，替换Pagefind</title>
-      <link>https://xingwangzhe.fun/posts/orama-again-replace-pagefind/</link>
-      <description>Stalux 再次把静态搜索从 Pagefind 换到 Orama。本文用两轮各 1,000 组查询对照中文命中率、召回和索引体积，解释为什么选择 PT15，以及如何让 Astro dev 和生产构建共用内容集合索引。</description>
-      <content:encoded><![CDATA[Stalux 再次把静态搜索从 Pagefind 换到 Orama。本文用两轮各 1,000 组查询对照中文命中率、召回和索引体积，解释为什么选择 PT15，以及如何让 Astro dev 和生产构建共用内容集合索引。]]></content:encoded>
-      <author>姓王者的博客</author>
-      <pubDate>Fri, 20 Nov 2026 04:29:46 GMT</pubDate>
-      <source url="https://xingwangzhe.fun/">姓王者的博客</source>
-    </item>
-    <item>
-      <guid isPermaLink="false">222182f10e4f80fd7fe9</guid>
-      <title>如果我不创作，大学生活也许就没那么痛苦了</title>
-      <link>https://blog.sayori.org/posts/if-i-stopped-creating/</link>
-      <description>在六级、期末考试和游戏开发之间，我开始怀疑：为什么曾经让我快乐的创作，也逐渐变成了一场必须证明自己的考试？这是一次关于大学生活、创作焦虑与自由的真实思考</description>
-      <content:encoded><![CDATA[在六级、期末考试和游戏开发之间，我开始怀疑：为什么曾经让我快乐的创作，也逐渐变成了一场必须证明自己的考试？这是一次关于大学生活、创作焦虑与自由的真实思考]]></content:encoded>
-      <author>Amiya的书桌</author>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <source url="https://blog.sayori.org/">Amiya的书桌</source>
     </item>
   </channel>
 </rss>
