@@ -1,6 +1,110 @@
 {
   "items": [
     {
+      "id": "5061c308c0fa923d862c",
+      "title": "先这样吧",
+      "link": "https://blog.moesam.com/articles/14",
+      "description": "近期的一些零零碎碎的念头，幼稚的只言片语。",
+      "content": "近期的一些零零碎碎的念头，幼稚的只言片语。",
+      "author": "SamsBlog",
+      "authorUrl": "https://blog.moesam.com",
+      "avatar": "https://blog.moesam.com/media/brand/logo.jpg",
+      "publishedAt": "2026-12-05T13:52:41.000Z",
+      "source": "SamsBlog",
+      "sourceUrl": "https://blog.moesam.com"
+    },
+    {
+      "id": "97dee77ae791dec3c4d8",
+      "title": "Proxmark3 Easy 从 2016 国产固件刷到 Iceman：四个必踩的坑",
+      "link": "https://bk.zhaozhiqiang.pw/1812.html",
+      "description": "512K 国产改版 PM3 Easy，固件停在 2016 年。升到 Iceman 主线要过四道坎：缺 DLL、误刷 RDV4 镜像丢端口、固件来源、客户端版本不匹配。附踩坑清单与 HF/LF 读卡位置。 Proxmark3 Easy 从 2016 国产固件刷到 Iceman：四个必踩的坑 最先出现在...",
+      "content": "<p>512K 国产改版 PM3 Easy，固件停在 2016 年。升到 Iceman 主线要过四道坎：缺 DLL、误刷 RDV4 镜像丢端口、固件来源、客户端版本不匹配。附踩坑清单与 HF/LF 读卡位置。</p>\n<p><a href=\"https://bk.zhaozhiqiang.pw/1812.html\">Proxmark3 Easy 从 2016 国产固件刷到 Iceman：四个必踩的坑</a>最先出现在<a href=\"https://bk.zhaozhiqiang.pw\">星宇安全实验室</a>。</p>\n",
+      "author": "星宇安全实验室",
+      "authorUrl": "https://bk.zhaozhiqiang.pw/",
+      "avatar": "https://www.google.com/s2/favicons?domain=bk.zhaozhiqiang.pw&sz=128",
+      "publishedAt": "2026-12-05T12:16:11.000Z",
+      "source": "星宇安全实验室",
+      "sourceUrl": "https://bk.zhaozhiqiang.pw/"
+    },
+    {
+      "id": "a18c4db0c7b1e9fadba3",
+      "title": "一加 7 Pro 上跑 Proxmark3：真的不需要自己编内核",
+      "link": "https://bk.zhaozhiqiang.pw/1811.html",
+      "description": "网上教程都让你重编内核打开 CONFIG_USB_ACM。我连编五版、五次开机重启，最后发现官方 NetHunter 内核插上就出 /dev/ttyACM0。这篇是完整的反面教材，含五关踩坑记录与自查清单。 一加 7 Pro 上跑 Proxmark3：真的不需要自己编内核 最先出现在 星宇安全实验室...",
+      "content": "<p>网上教程都让你重编内核打开 CONFIG_USB_ACM。我连编五版、五次开机重启，最后发现官方 NetHunter 内核插上就出 /dev/ttyACM0。这篇是完整的反面教材，含五关踩坑记录与自查清单。</p>\n<p><a href=\"https://bk.zhaozhiqiang.pw/1811.html\">一加 7 Pro 上跑 Proxmark3：真的不需要自己编内核</a>最先出现在<a href=\"https://bk.zhaozhiqiang.pw\">星宇安全实验室</a>。</p>\n",
+      "author": "星宇安全实验室",
+      "authorUrl": "https://bk.zhaozhiqiang.pw/",
+      "avatar": "https://www.google.com/s2/favicons?domain=bk.zhaozhiqiang.pw&sz=128",
+      "publishedAt": "2026-12-05T12:12:00.000Z",
+      "source": "星宇安全实验室",
+      "sourceUrl": "https://bk.zhaozhiqiang.pw/"
+    },
+    {
+      "id": "857a598b750f9f9b26aa",
+      "title": "ai生图（anima）杂谈",
+      "link": "https://reimu0721.xyz/anima-ai-painting/",
+      "description": "从 Stable Diffusion 一路看到 Anima：聊聊 Anima 的两种用法、怎么让 agent 替你操作 ComfyUI，以及去哪找模型和 LoRA。",
+      "content": "<div><picture><source type=\"image/webp\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1.jpg.webp 1200w\" sizes=\"(max-width: 300px) 100vw, 300px\"><picture><source type=\"image/webp\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1.jpg.webp 1200w\" sizes=\"(max-width: 300px) 100vw, 300px\"><img width=\"300\" height=\"158\" src=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1-300x158.jpg\" class=\"attachment-medium size-medium wp-post-image\" alt=\"\" style=\"margin-bottom: 15px;\" decoding=\"async\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1-300x158.jpg 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1-1024x538.jpg 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1-768x403.jpg 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-561-v1.jpg 1200w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></picture></picture></div>从 Stable Diffusion 一路看到 Anima：聊聊 Anima 的两种用法、怎么让 agent 替你操作 ComfyUI，以及去哪找模型和 LoRA。",
+      "author": "红白Reimu的小窝",
+      "authorUrl": "https://reimu0721.xyz/",
+      "avatar": "https://www.google.com/s2/favicons?domain=reimu0721.xyz&sz=128",
+      "publishedAt": "2026-12-05T11:27:28.000Z",
+      "source": "红白Reimu的小窝",
+      "sourceUrl": "https://reimu0721.xyz/"
+    },
+    {
+      "id": "e8dae226ddb8bd994d96",
+      "title": "Muse 注册遇到年龄验证？试试 Shifter 免费住宅 IP 代理！",
+      "link": "https://jiaoblog.dpdns.org/feed/19",
+      "description": "注册 Muse 时遇到年龄验证，迟迟无法继续？不妨试试 Shifter 提供的免费网页代理。由于其出口 IP 为住宅 IP，且部分 IP 暂时没有较高的滥用记录，因此可能获得不同的注册验证体验。本文将介绍 Shifter 免费网页代理的使用方法，已经如何使用 Shifter 代理注册 Muse 账号...",
+      "content": "注册 Muse 时遇到年龄验证，迟迟无法继续？不妨试试 Shifter 提供的免费网页代理。由于其出口 IP 为住宅 IP，且部分 IP 暂时没有较高的滥用记录，因此可能获得不同的注册验证体验。本文将介绍 Shifter 免费网页代理的使用方法，已经如何使用 Shifter 代理注册 Muse 账号。",
+      "author": "羊角快车Blog",
+      "authorUrl": "https://jiaoblog.dpdns.org",
+      "avatar": "https://yangjiao.dpdns.org/images/avatar2.png",
+      "publishedAt": "2026-12-05T11:06:00.000Z",
+      "source": "羊角快车Blog",
+      "sourceUrl": "https://jiaoblog.dpdns.org"
+    },
+    {
+      "id": "3929de94f1331cb7eb2b",
+      "title": "rss不是偷SEO的借口",
+      "link": "https://upxuu.com/posts/fkrss-nooj-cn/",
+      "description": "一个加 nofollow 又不给源站任何 SEO 加成的聚合站，还把 RSS 正文照搬进可被索引的中间页——博客雷达，恭喜你成为第一个被我写文章爆锤的站点。",
+      "content": "一个加 nofollow 又不给源站任何 SEO 加成的聚合站，还把 RSS 正文照搬进可被索引的中间页——博客雷达，恭喜你成为第一个被我写文章爆锤的站点。",
+      "author": "UpXuu's blog",
+      "authorUrl": "https://upxuu.com",
+      "avatar": "https://upxuu.com/images/me.jpg",
+      "publishedAt": "2026-12-05T10:40:45.000Z",
+      "source": "UpXuu's blog",
+      "sourceUrl": "https://upxuu.com"
+    },
+    {
+      "id": "23fd79b38bcd04c956cd",
+      "title": "个人博客后台进化记：从性能优化、写作体验升级到温暖编辑出版风全站改版",
+      "link": "https://www.aifiee.cn/article/39",
+      "description": "记录近期对 Vue 3 + Element Plus 博客管理后台的一次系统性打磨：涵盖首屏分包瘦身、WebWorker 异步 MD5 秒传与 OSS 素材复用、多标签页缓存、文章防丢失与回收站、待办聚合提醒，以及全站「温暖编辑出版风」亮暗双主题重塑。",
+      "content": "记录近期对 Vue 3 + Element Plus 博客管理后台的一次系统性打磨：涵盖首屏分包瘦身、WebWorker 异步 MD5 秒传与 OSS 素材复用、多标签页缓存、文章防丢失与回收站、待办聚合提醒，以及全站「温暖编辑出版风」亮暗双主题重塑。",
+      "author": "Fiee's Blog",
+      "authorUrl": "https://www.aifiee.cn",
+      "avatar": "https://aifiee-blog.oss-cn-beijing.aliyuncs.com/blog/images/1782719333889_1414.jpg",
+      "publishedAt": "2026-12-05T09:10:57.000Z",
+      "source": "Fiee's Blog",
+      "sourceUrl": "https://www.aifiee.cn"
+    },
+    {
+      "id": "9a589cb7fc36ab6282b0",
+      "title": "十一月记",
+      "link": "https://www.luming.cool/posts/2026/12/november/",
+      "description": "序 十月和十一月的生活是忙碌且焦虑的。 也没有什么特别的事件能用关键词来概括了，就从以下几个方面总述一下吧。 学业、恋爱、项目 学业 十月国庆合唱比赛后，学校的教学节奏踏上了正轨。各科都在疯狂赶进度，而我一直擦着 ⌈能听懂⌋ 的边。 十一月共进行了两次考试，一次 ⌈期中模拟考⌋，一次期中考，是在连续...",
+      "content": "序 十月和十一月的生活是忙碌且焦虑的。 也没有什么特别的事件能用关键词来概括了，就从以下几个方面总述一下吧。 学业、恋爱、项目 学业 十月国庆合唱比赛后，学校的教学节奏踏上了正轨。各科都在疯狂赶进度，而我一直擦着 ⌈能听懂⌋ 的边。 十一月共进行了两次考试，一次 ⌈期中模拟考⌋，一次期中考，是在连续的两个星期内考完的，因此那两周我的复习压力巨大。而且越是到考...",
+      "author": "路明笔记",
+      "authorUrl": "https://www.luming.cool",
+      "avatar": "https://www.google.com/s2/favicons?domain=www.luming.cool&sz=128",
+      "publishedAt": "2026-12-05T06:45:00.000Z",
+      "source": "路明笔记",
+      "sourceUrl": "https://www.luming.cool"
+    },
+    {
       "id": "9839a6c4766cd2aae8a5",
       "title": "服务器大扫除：磁盘、爬虫和一个没上成的 CDN",
       "link": "https://reimu0721.xyz/server-cleanup-2026-12/",
@@ -25,6 +129,32 @@
       "publishedAt": "2026-12-05T01:50:00.000Z",
       "source": "风·墨",
       "sourceUrl": "https://Vind.ink"
+    },
+    {
+      "id": "e66a5c19282cb23a1587",
+      "title": "戒严声明",
+      "link": "https://iluc.cn/posts/2026-12-05-00/",
+      "description": "戒严声明 由于个人原因，从2026年12月4日（丙午年十月廿六）开始，对本人（涵哲子，Ĉulis）的大部分社交账户实施戒严。 一、戒严详情 范围：微信、QQ、Bilibili 等具有聊天功能且较知名的中心化社交媒体；所有电子邮箱；全部去中心化即时通讯系统；博客将会进入停止积极更新的状态，但仍然会有更...",
+      "content": "<section>\n<h1>戒严声明</h1>\n<p>由于个人原因，从2026年12月4日（丙午年十月廿六）开始，对本人（涵哲子，Ĉulis）的大部分社交账户实施戒严。</p>\n<section>\n<h2>一、戒严详情</h2>\n<ol>\n<li>\n<p>范围：微信、QQ、Bilibili 等具有聊天功能且较知名的中心化社交媒体；所有电子邮箱；全部去中心化即时通讯系统；博客将会进入停止积极更新的状态，但仍然会有更新。</p>\n</li>\n<li>\n<p>时间：2026年12月5日 ~ ?（解除时间不定，暂定2027年7月之前）。</p>\n</li>\n<li>\n<p>特殊地方：对于<a href=\"mailto:cxulis@disroot.org\">cxulis@disroot.org</a>（同邮件与XMPP）与「Solar Network」，保持活动。对于视频平台，保持使用但聊天受禁。仍会使用中心化非自由的聊天软件，但减少活动。</p>\n</li>\n</ol>\n</section>\n<section>\n<h2>二、通讯要求</h2>\n<p>对于在戒严期间的通讯活动，遵循「多线统一」原则。不论以任何途径的讯息传说，以时间顺序为链条，都共享同一对话会话，保持在特别时刻即时通讯丢失的情况下能转换至传统通讯方式（如电子邮件、书信等）。</p>\n<p>涵哲子于2026年12月5日（丙午年十月廿七）</p>\n</section>\n</section>\n",
+      "author": "涵哲子居",
+      "authorUrl": "https://iluc.cn/",
+      "avatar": "https://iluc.cn/logo.webp",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "source": "涵哲子居",
+      "sourceUrl": "https://iluc.cn/"
+    },
+    {
+      "id": "bdeff8ee46ba779ab053",
+      "title": "白嫖 Agnes 免费模型:不实名,不绑卡,文本图片全都要",
+      "link": "https://tinky.eu.cc/p/%E7%99%BD%E5%AB%96-agnes-%E5%85%8D%E8%B4%B9%E6%A8%A1%E5%9E%8B%E4%B8%8D%E5%AE%9E%E5%90%8D%E4%B8%8D%E7%BB%91%E5%8D%A1%E6%96%87%E6%9C%AC%E5%9B%BE%E7%89%87%E5%85%A8%E9%83%BD%E8%A6%81/",
+      "description": "写在前面(人话:叠甲) 上一篇 openclaw 折腾记的结尾，我写的是\"跟智谱的并发 1 和解\"。那会儿试了一圈：硅基流动要实名、Groq 地区封锁、本地 4B 做不了 Agent，最后老老实实回到免费档排队列。 后来冲浪看到 Agnes，说是文本、图片、视频的 API 全免费。第一反应是又来一个...",
+      "content": "<img src=\"https://image.tinkerlog.dpdns.org/2026/12/2026-12-05-1740-cover.jpg\" alt=\"Featured image of post 白嫖 Agnes 免费模型:不实名,不绑卡,文本图片全都要\" /><h2 id=\"写在前面人话叠甲\">写在前面(人话:叠甲)\n</h2><p>上一篇 openclaw 折腾记的结尾，我写的是&quot;跟智谱的并发 1 和解&quot;。那会儿试了一圈：硅基流动要实名、Groq 地区封锁、本地 4B 做不了 Agent，最后老老实实回到免费档排队列。</p>\n<p>后来冲浪看到 Agnes，说是文本、图片、视频的 API 全免费。第一反应是又来一个——但这次不太一样：不要实名，不要信用卡，几个模型真的能免费用。用了两周，144M token，账单 0 元。</p>\n<p>不过&quot;全免费&quot;这句话只说对了一半。三种模型的免费程度并不一样，这篇把坑先说清楚，再讲怎么接。</p>\n<h2 id=\"一先拿到-key\">一、先拿到 Key\n</h2><p>打开 <a class=\"link\" href=\"https://platform.agnes-ai.com\"  target=\"_blank\" rel=\"noopener\"\n    >platform.agnes-ai.com</a>，支持 Google、GitHub 或邮箱注册，不要手机号，不要卡。登录后左侧「设置 → API 密钥」，创建一个，复制保存——Key 只完整显示一次。</p>\n<p>这里有个坑：Agnes 有国际站和国内站两套。</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>国际站</th>\n<th>国内站</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>注册</td>\n<td>platform.agnes-ai.com</td>\n<td>platform.agnes-ai.cn</td>\n</tr>\n<tr>\n<td>Base URL</td>\n<td><code>https://apihub.agnes-ai.com/v1</code></td>\n<td><code>https://apihub.agnes-ai.cn/v1</code></td>\n</tr>\n</tbody>\n</table>\n<p>两边的账号和 Key <strong>不互通</strong>。别拿国际站的 Key 去 <code>.cn</code> 的地址上试，报 401 的时候都不知道哪儿错了。我在国际站注册，就一直用国际站的地址；国内慢的话再单独注册一个 <code>.cn</code> 的号，重新创建 Key。</p>\n<h2 id=\"二文本模型真正省心的那个\">二、文本模型：真正省心的那个\n</h2><p>接口完全兼容 OpenAI 的 Chat Completions，改两行就能跑：</p>\n<div class=\"highlight\"><div class=\"chroma\">\n<table class=\"lntable\"><tr><td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code><span class=\"lnt\"> 1\n</span><span class=\"lnt\"> 2\n</span><span class=\"lnt\"> 3\n</span><span class=\"lnt\"> 4\n</span><span class=\"lnt\"> 5\n</span><span class=\"lnt\"> 6\n</span><span class=\"lnt\"> 7\n</span><span class=\"lnt\"> 8\n</span><span class=\"lnt\"> 9\n</span><span class=\"lnt\">10\n</span><span class=\"lnt\">11\n</span><span class=\"lnt\">12\n</span></code></pre></td>\n<td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code class=\"language-python\" data-lang=\"python\"><span class=\"line\"><span class=\"cl\"><span class=\"kn\">from</span> <span class=\"nn\">openai</span> <span class=\"kn\">import</span> <span class=\"n\">OpenAI</span>\n</span></span><span class=\"line\"><span class=\"cl\">\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"n\">client</span> <span class=\"o\">=</span> <span class=\"n\">OpenAI</span><span class=\"p\">(</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"n\">base_url</span><span class=\"o\">=</span><span class=\"s2\">&#34;https://apihub.agnes-ai.com/v1&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"n\">api_key</span><span class=\"o\">=</span><span class=\"s2\">&#34;你的APIKey&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"p\">)</span>\n</span></span><span class=\"line\"><span class=\"cl\">\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"n\">resp</span> <span class=\"o\">=</span> <span class=\"n\">client</span><span class=\"o\">.</span><span class=\"n\">chat</span><span class=\"o\">.</span><span class=\"n\">completions</span><span class=\"o\">.</span><span class=\"n\">create</span><span class=\"p\">(</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"n\">model</span><span class=\"o\">=</span><span class=\"s2\">&#34;agnes-3.0-flash&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"n\">messages</span><span class=\"o\">=</span><span class=\"p\">[{</span><span class=\"s2\">&#34;role&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;user&#34;</span><span class=\"p\">,</span> <span class=\"s2\">&#34;content&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;用三句话解释什么是 API&#34;</span><span class=\"p\">}],</span>\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"p\">)</span>\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">resp</span><span class=\"o\">.</span><span class=\"n\">choices</span><span class=\"p\">[</span><span class=\"mi\">0</span><span class=\"p\">]</span><span class=\"o\">.</span><span class=\"n\">message</span><span class=\"o\">.</span><span class=\"n\">content</span><span class=\"p\">)</span>\n</span></span></code></pre></td></tr></table>\n</div>\n</div><p>几个细节：</p>\n<ul>\n<li><code>base_url</code> 结尾<strong>不要带斜杠</strong>。我之前的 Waline <code>serverURL</code> 就栽在结尾斜杠上，请求路径拼出双斜杠，某些 CDN 会把路径吃掉。这里同理。</li>\n<li>模型名全小写。<code>agnes-3.0-flash</code> 是最新那个轻量快速的，也有 <code>agnes-2.5-flash</code>、<code>agnes-2.5-pro-alpha</code>，以控制台的模型列表为准。</li>\n<li>上下文 1M，做长文档和 Agent 任务够用。流式输出照旧加 <code>stream=True</code>。</li>\n</ul>\n<p>除了 OpenAI 格式，它还原生支持 Anthropic 那套：<code>/v1/messages</code> 端点，认证头是 <code>x-api-key</code>。也就是说 Claude Code 这类客户端也能直接改 base_url 接进来。</p>\n<h2 id=\"三图片顺手就能白嫖\">三、图片：顺手就能白嫖\n</h2><p>同一个 Key，模型换成 <code>agnes-image-2.5-flash</code> 就能生成图片，文生图、图生图、局部编辑都支持。图片模型这批也是免费档，不用另外申请。</p>\n<p>我后台的用量页里，&ldquo;总图片张数&quot;一直是 0——不是不能画，是我还没找到非画不可的场景。博客封面现在用脚本本地生成，比 AI 画的更可控。</p>\n<h2 id=\"四视频免费但要看清是哪两个字\">四、视频：免费，但要看清是哪两个字\n</h2><p>视频这块最容易被标题党带偏。官方文档里有两个模型：</p>\n<table>\n<thead>\n<tr>\n<th>模型</th>\n<th>价格</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>agnes-video-2.5</code></td>\n<td>720P $0.025/秒，收费</td>\n</tr>\n<tr>\n<td><code>agnes-video-2.5-flash</code></td>\n<td>刊例价 $0.025/秒，<strong>天使用户体验价 $0/秒</strong></td>\n</tr>\n</tbody>\n</table>\n<p>免费的是 Flash 版。但官方措辞是&quot;体验价&rdquo;，不是永久免费——有第三方直接点破，Agnes 并没有发布永久免费保证，现在是把刊例价打折到 0 的促销，随时可能恢复。所以别拿它当长期依赖，趁免费多玩玩是真的。</p>\n<p>视频接口也不是 Chat Completions，是 OpenAI Videos 兼容的异步接口：</p>\n<div class=\"highlight\"><div class=\"chroma\">\n<table class=\"lntable\"><tr><td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code><span class=\"lnt\"> 1\n</span><span class=\"lnt\"> 2\n</span><span class=\"lnt\"> 3\n</span><span class=\"lnt\"> 4\n</span><span class=\"lnt\"> 5\n</span><span class=\"lnt\"> 6\n</span><span class=\"lnt\"> 7\n</span><span class=\"lnt\"> 8\n</span><span class=\"lnt\"> 9\n</span><span class=\"lnt\">10\n</span><span class=\"lnt\">11\n</span><span class=\"lnt\">12\n</span><span class=\"lnt\">13\n</span><span class=\"lnt\">14\n</span><span class=\"lnt\">15\n</span><span class=\"lnt\">16\n</span><span class=\"lnt\">17\n</span><span class=\"lnt\">18\n</span><span class=\"lnt\">19\n</span><span class=\"lnt\">20\n</span><span class=\"lnt\">21\n</span><span class=\"lnt\">22\n</span><span class=\"lnt\">23\n</span><span class=\"lnt\">24\n</span><span class=\"lnt\">25\n</span><span class=\"lnt\">26\n</span><span class=\"lnt\">27\n</span><span class=\"lnt\">28\n</span><span class=\"lnt\">29\n</span><span class=\"lnt\">30\n</span><span class=\"lnt\">31\n</span></code></pre></td>\n<td class=\"lntd\">\n<pre tabindex=\"0\" class=\"chroma\"><code class=\"language-python\" data-lang=\"python\"><span class=\"line\"><span class=\"cl\"><span class=\"kn\">import</span> <span class=\"nn\">time</span>\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"kn\">import</span> <span class=\"nn\">httpx</span>\n</span></span><span class=\"line\"><span class=\"cl\">\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"n\">BASE</span> <span class=\"o\">=</span> <span class=\"s2\">&#34;https://apihub.agnes-ai.com/v1&#34;</span>\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"n\">HEADERS</span> <span class=\"o\">=</span> <span class=\"p\">{</span><span class=\"s2\">&#34;Authorization&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;Bearer 你的APIKey&#34;</span><span class=\"p\">}</span>\n</span></span><span class=\"line\"><span class=\"cl\">\n</span></span><span class=\"line\"><span class=\"cl\"><span class=\"k\">with</span> <span class=\"n\">httpx</span><span class=\"o\">.</span><span class=\"n\">Client</span><span class=\"p\">(</span><span class=\"n\">timeout</span><span class=\"o\">=</span><span class=\"mi\">60</span><span class=\"p\">)</span> <span class=\"k\">as</span> <span class=\"n\">c</span><span class=\"p\">:</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"n\">task</span> <span class=\"o\">=</span> <span class=\"n\">c</span><span class=\"o\">.</span><span class=\"n\">post</span><span class=\"p\">(</span><span class=\"n\">BASE</span> <span class=\"o\">+</span> <span class=\"s2\">&#34;/videos&#34;</span><span class=\"p\">,</span> <span class=\"n\">headers</span><span class=\"o\">=</span><span class=\"n\">HEADERS</span><span class=\"p\">,</span> <span class=\"n\">json</span><span class=\"o\">=</span><span class=\"p\">{</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"s2\">&#34;model&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;agnes-video-2.5-flash&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"s2\">&#34;prompt&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;雨后的城市街道，霓虹灯倒映在地面，一辆银色跑车缓慢驶过，电影级运镜&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"s2\">&#34;mode&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;text&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"s2\">&#34;seconds&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;5&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"s2\">&#34;size&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;720P&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"s2\">&#34;aspect_ratio&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;16:9&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"p\">})</span><span class=\"o\">.</span><span class=\"n\">json</span><span class=\"p\">()</span>\n</span></span><span class=\"line\"><span class=\"cl\">\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"n\">video_id</span> <span class=\"o\">=</span> <span class=\"n\">task</span><span class=\"p\">[</span><span class=\"s2\">&#34;video_id&#34;</span><span class=\"p\">]</span>\n</span></span><span class=\"line\"><span class=\"cl\">\n</span></span><span class=\"line\"><span class=\"cl\">    <span class=\"k\">while</span> <span class=\"kc\">True</span><span class=\"p\">:</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"n\">r</span> <span class=\"o\">=</span> <span class=\"n\">c</span><span class=\"o\">.</span><span class=\"n\">get</span><span class=\"p\">(</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"s2\">&#34;https://apihub.agnes-ai.com/agnesapi&#34;</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"n\">params</span><span class=\"o\">=</span><span class=\"p\">{</span><span class=\"s2\">&#34;video_id&#34;</span><span class=\"p\">:</span> <span class=\"n\">video_id</span><span class=\"p\">,</span> <span class=\"s2\">&#34;model_name&#34;</span><span class=\"p\">:</span> <span class=\"s2\">&#34;agnes-video-2.5-flash&#34;</span><span class=\"p\">},</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"n\">headers</span><span class=\"o\">=</span><span class=\"n\">HEADERS</span><span class=\"p\">,</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"p\">)</span><span class=\"o\">.</span><span class=\"n\">json</span><span class=\"p\">()</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"k\">if</span> <span class=\"n\">r</span><span class=\"p\">[</span><span class=\"s2\">&#34;status&#34;</span><span class=\"p\">]</span> <span class=\"o\">==</span> <span class=\"s2\">&#34;completed&#34;</span><span class=\"p\">:</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">r</span><span class=\"p\">[</span><span class=\"s2\">&#34;url&#34;</span><span class=\"p\">])</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"k\">break</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"k\">if</span> <span class=\"n\">r</span><span class=\"p\">[</span><span class=\"s2\">&#34;status&#34;</span><span class=\"p\">]</span> <span class=\"o\">==</span> <span class=\"s2\">&#34;failed&#34;</span><span class=\"p\">:</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n\">r</span><span class=\"p\">[</span><span class=\"s2\">&#34;error&#34;</span><span class=\"p\">])</span>\n</span></span><span class=\"line\"><span class=\"cl\">            <span class=\"k\">break</span>\n</span></span><span class=\"line\"><span class=\"cl\">        <span class=\"n\">time</span><span class=\"o\">.</span><span class=\"n\">sleep</span><span class=\"p\">(</span><span class=\"mi\">2</span><span class=\"p\">)</span>\n</span></span></code></pre></td></tr></table>\n</div>\n</div><p>Flash 版固定 720P、4~12 秒，<code>size</code> 只能写字符串 <code>&quot;720P&quot;</code>，写成别的直接 400。返回里有 <code>internal_status</code> 和 <code>internal_progress</code> 两个字段，看名字像那么回事，其实是内部字段，永远可能是 pending 和 0——认准 <code>status</code> 和 <code>progress</code> 就行，这个坑不写清楚能让人白等半天。</p>\n<p>排队时间看运气，免费档人多的时候慢，别以为卡死了，继续轮询。</p>\n<h2 id=\"五几种免费不一样\">五、几种&quot;免费&quot;不一样\n</h2><p>用下来最大的感受是，别看到一个&quot;免费&quot;就当成同一回事：</p>\n<ul>\n<li><strong>文本、图片</strong>：自研模型，宣称无限期免费，拿来做长期项目心里有底；</li>\n<li><strong>视频 Flash</strong>：限时体验价，现在 $0/秒，哪天恢复刊例价完全合理；</li>\n<li><strong>免费档都有速率限制</strong>：比如视频 Flash 免费档只有 2 RPM，批量跑要自己控速。</li>\n</ul>\n<p>这跟我之前换域名、搬图床的感受是一样的——免费的东西不欠你什么，看清规则再用，就不容易被背刺。</p>\n<h2 id=\"最后\">最后\n</h2><p>如果你是学生，或者只是想验证一个想法、又不想 monthly 账单吓自己一跳，Agnes 这套挺合适：一个 Key 打通文本、图片、视频，OpenAI 兼容等于零迁移成本。</p>\n<p>但也别把&quot;免费&quot;当永久承诺。把文本当主力，图片当顺手，视频当福利——这个心态用起来最舒服。(太棒了,又水了一篇🥳</p>\n<h2 id=\"参考\">参考\n</h2><ul>\n<li><a class=\"link\" href=\"https://www.agnes-ai.com/doc/overview\"  target=\"_blank\" rel=\"noopener\"\n    >Agnes AI 官方文档</a></li>\n<li><a class=\"link\" href=\"https://www.agnes-ai.com/doc/agnes-video-25-flash\"  target=\"_blank\" rel=\"noopener\"\n    >Agnes Video 2.5 Flash 文档</a></li>\n</ul>\n",
+      "author": "爱玩win11的me · blog",
+      "authorUrl": "https://yrqspace.github.io",
+      "avatar": "https://yrqspace.github.io/favicon.ico",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "source": "爱玩win11的me · blog",
+      "sourceUrl": "https://yrqspace.github.io"
     },
     {
       "id": "f3e176a35057dcc1c13b",
@@ -57,7 +187,7 @@
       "title": "这学期的社团我加入了游戏策划社（又名米游社，电竞社，网吧社）",
       "link": "https://reimu0721.xyz/game-design-club-miyoushe/",
       "description": "所谓游戏策划社，就是策划游戏的社团（这不是废话吗）",
-      "content": "<div><picture><source type=\"image/webp\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1.jpg.webp 1200w\" sizes=\"(max-width: 300px) 100vw, 300px\"><picture><source type=\"image/webp\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1.jpg.webp 1200w\" sizes=\"(max-width: 300px) 100vw, 300px\"><img width=\"300\" height=\"158\" src=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-300x158.jpg\" class=\"attachment-medium size-medium wp-post-image\" alt=\"游戏策划社 封面\" style=\"margin-bottom: 15px;\" decoding=\"async\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-300x158.jpg 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-1024x538.jpg 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-768x403.jpg 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1.jpg 1200w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></picture></picture></div>所谓游戏策划社，就是策划游戏的社团（这不是废话吗）",
+      "content": "<div><picture><source type=\"image/webp\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1.jpg.webp 1200w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\"><picture><source type=\"image/webp\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-300x158.jpg.webp 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-1024x538.jpg.webp 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-768x403.jpg.webp 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1.jpg.webp 1200w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\"><img width=\"300\" height=\"158\" src=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-300x158.jpg\" class=\"attachment-medium size-medium wp-post-image\" alt=\"游戏策划社 封面\" style=\"margin-bottom: 15px;\" decoding=\"async\" loading=\"lazy\" srcset=\"https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-300x158.jpg 300w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-1024x538.jpg 1024w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1-768x403.jpg 768w, https://reimu0721.xyz/wp-content/uploads/2026/12/cover-553-v1.jpg 1200w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></picture></picture></div>所谓游戏策划社，就是策划游戏的社团（这不是废话吗）",
       "author": "红白Reimu的小窝",
       "authorUrl": "https://reimu0721.xyz/",
       "avatar": "https://www.google.com/s2/favicons?domain=reimu0721.xyz&sz=128",
@@ -469,19 +599,6 @@
       "sourceUrl": "https://www.9ll.uk/"
     },
     {
-      "id": "cb9aaeaa3011ac01fc48",
-      "title": "Somoe Chat 开源发布",
-      "link": "https://somoe.xyz/blog/20261129-Somoe-Chat%E5%BC%80%E6%BA%90%E5%8F%91%E5%B8%83/",
-      "description": "Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。",
-      "content": "Somoe Chat v0.1.9 开源发布：零 SDK、纯 fetch 实现 Matrix Client-Server API v3 的聊天客户端，MIT 协议，四步即可部署。",
-      "author": "QiuMonster's Ocean Book",
-      "authorUrl": "https://blog.somoe.xyz/",
-      "avatar": "https://www.google.com/s2/favicons?domain=blog.somoe.xyz&sz=128",
-      "publishedAt": "2026-11-29T15:30:00.000Z",
-      "source": "QiuMonster's Ocean Book",
-      "sourceUrl": "https://blog.somoe.xyz/"
-    },
-    {
       "id": "75bdb21ca041b969bfd3",
       "title": "Somoe Chat 开源发布",
       "link": "https://somoe.xyz/blog/20261129-Somoe-Chat%E5%BC%80%E6%BA%90%E5%8F%91%E5%B8%83/",
@@ -547,6 +664,19 @@
       "sourceUrl": "https://blog.imysen.com"
     },
     {
+      "id": "dea0eb24964ce62168fd",
+      "title": "【公告】评论区已恢复",
+      "link": "https://xfchannel.top/announcements/#2",
+      "description": "目前评论区已恢复且切换为 og:title 关联 有问题可以在 Issues 反馈",
+      "content": "<p>目前评论区已恢复且切换为 <code>og:title</code> 关联</p>\n<p>有问题可以在<a href=\"https://github.com/xfcnl/xfcnl.github.io/issues/new?template=bug_report.yml\">Issues</a> 反馈</p>\n",
+      "author": "xf_blog",
+      "authorUrl": "https://xfchannel.top",
+      "avatar": "",
+      "publishedAt": "2026-11-28T16:29:00.000Z",
+      "source": "xf_blog",
+      "sourceUrl": "https://xfchannel.top"
+    },
+    {
       "id": "50775726f00db623b9bd",
       "title": "我的新博客主题",
       "link": "https://hehuang.site/p/hugo-wilderness-theme/",
@@ -584,19 +714,6 @@
       "publishedAt": "2026-11-28T15:10:28.000Z",
       "source": "阿锋的小宇宙",
       "sourceUrl": "https://blog.feng.pub"
-    },
-    {
-      "id": "c56fc70ad5f54ef81266",
-      "title": "【公告】评论区已恢复",
-      "link": "https://xfchannel.top/announcements/#2",
-      "description": "目前评论区已恢复且切换为 og:title 关联 有问题可以在 Issues 反馈",
-      "content": "<p>目前评论区已恢复且切换为 <code>og:title</code> 关联</p>\n<p>有问题可以在<a href=\"https://github.com/xfcnl/xfcnl.github.io/issues/new?template=bug_report.yml\">Issues</a> 反馈</p>\n",
-      "author": "xf_blog",
-      "authorUrl": "https://xfchannel.top",
-      "avatar": "",
-      "publishedAt": "2026-11-28T14:29:00.000Z",
-      "source": "xf_blog",
-      "sourceUrl": "https://xfchannel.top"
     },
     {
       "id": "eaa488fff03e47ac842e",
@@ -1119,19 +1236,6 @@
       "sourceUrl": "https://blog.fufu520.cn/"
     },
     {
-      "id": "343dd573e272f086059e",
-      "title": "星球档案馆：程序化星球生成与探索",
-      "link": "https://somoe.xyz/blog/20261122-%E6%98%9F%E7%90%83%E6%A1%A3%E6%A1%88%E9%A6%86%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88/",
-      "description": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
-      "content": "独立项目「星球档案馆」预览：每个世界由参数与种子完全决定，可编辑、可分享、可复现。14 颗系统预设星球、世界编辑器、随机种子构造，three.js 程序化生成，轨道俯瞰与着陆行走双视角。",
-      "author": "QiuMonster's Ocean Book",
-      "authorUrl": "https://blog.somoe.xyz/",
-      "avatar": "https://www.google.com/s2/favicons?domain=blog.somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:56:47.000Z",
-      "source": "QiuMonster's Ocean Book",
-      "sourceUrl": "https://blog.somoe.xyz/"
-    },
-    {
       "id": "0b43ddbd63a66633d288",
       "title": "星球档案馆：程序化星球生成与探索",
       "link": "https://somoe.xyz/blog/20261122-%E6%98%9F%E7%90%83%E6%A1%A3%E6%A1%88%E9%A6%86%E9%A1%B9%E7%9B%AE%E9%A2%84%E8%A7%88/",
@@ -1145,19 +1249,6 @@
       "sourceUrl": "https://somoe.xyz"
     },
     {
-      "id": "fce3dae33c03f9fc408d",
-      "title": "项目分享：最近囤的一批有趣项目与链接",
-      "link": "https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB/",
-      "description": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
-      "content": "逛网时顺手收集的项目合集：PokéBonk 浏览器 3D 宝可梦幸存器领衔，还有镭射全息抽卡、HOPE 会思考的 AI、AI 小镇、MusicFree 落雪音乐插件、GitHub 开源软件商店、Mol Mail 邮箱与 WebGL Seascape。",
-      "author": "QiuMonster's Ocean Book",
-      "authorUrl": "https://blog.somoe.xyz/",
-      "avatar": "https://www.google.com/s2/favicons?domain=blog.somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:52:08.000Z",
-      "source": "QiuMonster's Ocean Book",
-      "sourceUrl": "https://blog.somoe.xyz/"
-    },
-    {
       "id": "1769cfe53fd624582975",
       "title": "项目分享：最近囤的一批有趣项目与链接",
       "link": "https://somoe.xyz/blog/20261122-%E9%A1%B9%E7%9B%AE%E5%88%86%E4%BA%AB/",
@@ -1169,19 +1260,6 @@
       "publishedAt": "2026-11-22T08:52:08.000Z",
       "source": "Somoe Home",
       "sourceUrl": "https://somoe.xyz"
-    },
-    {
-      "id": "31c2a82af746840d802a",
-      "title": "Matrix 协议的聊天项目探索：博客聊天室与 SomoeChat",
-      "link": "https://somoe.xyz/blog/20261122-Matrix%E5%8D%8F%E8%AE%AE%E7%9A%84%E8%81%8A%E5%A4%A9%E9%A1%B9%E7%9B%AE%E6%8E%A2%E7%B4%A2/",
-      "description": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
-      "content": "基于 Matrix 协议的多端产出分享：嵌进手账博客的聊天室（聊天大厅、音乐电台、视效影院三视图），以及 SomoeChat 客户端的桌面版与鸿蒙版。",
-      "author": "QiuMonster's Ocean Book",
-      "authorUrl": "https://blog.somoe.xyz/",
-      "avatar": "https://www.google.com/s2/favicons?domain=blog.somoe.xyz&sz=128",
-      "publishedAt": "2026-11-22T08:41:23.000Z",
-      "source": "QiuMonster's Ocean Book",
-      "sourceUrl": "https://blog.somoe.xyz/"
     },
     {
       "id": "c348845e918cd01eadbe",
@@ -1431,6 +1509,19 @@
       "sourceUrl": "https://mugcx.com"
     },
     {
+      "id": "e30871b2d8c3c9cad790",
+      "title": "『随笔』从“你百度搜的哪一篇”到“你用的哪个AI”：我们只是换了个方式不想写作文",
+      "link": "https://blog.byside.top/archives/20261122_1",
+      "description": "从小学抄百度作文（连错别字都抄）到高中用AI生成作文，学生“借鉴”方式随时代变迁。小学时因抄袭雷同被老师批评，高中时用AI后需手动改词，担心“不像自己”而故意写生硬。作弊痕迹从“一模一样”变为“刻意修改”，师生担忧从“被发现”到“不被发现”，反映工具与作弊形式的演变。",
+      "content": "<img src=\"https://blog.byside.top/plugins/feed/assets/telemetry.gif?title=%E3%80%8E%E9%9A%8F%E7%AC%94%E3%80%8F%E4%BB%8E%E2%80%9C%E4%BD%A0%E7%99%BE%E5%BA%A6%E6%90%9C%E7%9A%84%E5%93%AA%E4%B8%80%E7%AF%87%E2%80%9D%E5%88%B0%E2%80%9C%E4%BD%A0%E7%94%A8%E7%9A%84%E5%93%AA%E4%B8%AAAI%E2%80%9D%EF%BC%9A%E6%88%91%E4%BB%AC%E5%8F%AA%E6%98%AF%E6%8D%A2%E4%BA%86%E4%B8%AA%E6%96%B9%E5%BC%8F%E4%B8%8D%E6%83%B3%E5%86%99%E4%BD%9C%E6%96%87&amp;url=/archives/20261122_1\" width=\"1\" height=\"1\" alt=\"\" style=\"opacity:0;\">从小学抄百度作文（连错别字都抄）到高中用AI生成作文，学生“借鉴”方式随时代变迁。小学时因抄袭雷同被老师批评，高中时用AI后需手动改词，担心“不像自己”而故意写生硬。作弊痕迹从“一模一样”变为“刻意修改”，师生担忧从“被发现”到“不被发现”，反映工具与作弊形式的演变。",
+      "author": "拥抱日出的小屋",
+      "authorUrl": "https://blog.byside.top",
+      "avatar": "https://www.google.com/s2/favicons?domain=blog.byside.top&sz=128",
+      "publishedAt": "2026-11-22T04:14:24.000Z",
+      "source": "拥抱日出的小屋",
+      "sourceUrl": "https://blog.byside.top"
+    },
+    {
       "id": "5c1e701fec07237e171f",
       "title": "这三个月来我的Linux使用史",
       "link": "https://xfchannel.top/tech/2026-11-22/",
@@ -1637,62 +1728,10 @@
       "publishedAt": "2026-11-21T00:00:00.000Z",
       "source": "睿朗的小窝",
       "sourceUrl": "https://iamcrl.cn"
-    },
-    {
-      "id": "7cdf3f47a71f3b0e7ae5",
-      "title": "每天走同一条路，却错过了这么多浪漫🥹",
-      "link": "https://mugcx.com/forum-post/8681.html",
-      "description": "🌻 你有没有发现，我们好像越来越不会观察生活了？ 每天走着同一条路， 经过熟悉的街道、店铺和路口。 总是低头赶路，却很少认真看看周围。 直到有一天，我试着放慢脚步， 才发现…… 原来平平无奇的街道，藏着这么多可爱的小细节！ ✨ 于是，我决定…",
-      "content": "🌻 你有没有发现，我们好像越来越不会观察生活了？ 每天走着同一条路， 经过熟悉的街道、店铺和路口。 总是低头赶路，却很少认真看看周围。 直到有一天，我试着放慢脚步， 才发现…… 原来平平无奇的街道，藏着这么多可爱的小细节！ ✨ 于是，我决定…",
-      "author": "沐光橙香",
-      "authorUrl": "https://mugcx.com",
-      "avatar": "https://mugcx.com/logo.png",
-      "publishedAt": "2026-11-20T14:24:47.000Z",
-      "source": "沐光橙香",
-      "sourceUrl": "https://mugcx.com"
-    },
-    {
-      "id": "1e081599ddea83a16cc8",
-      "title": "打工人健康小零食指南（收藏版）",
-      "link": "https://mugcx.com/forum-post/8674.html",
-      "description": "下午三四点，是不是总忍不住想吃点东西？ 工作忙了一上午，肚子开始饿，奶茶、薯片、蛋糕轮番诱惑，吃完又觉得太甜、太腻。 其实，办公室也可以准备一些方便、营养相对均衡的小零食。 今天整理了8种适合放在办公室的选择，姐妹们可以收藏起来！🌷 🌸 0…",
-      "content": "下午三四点，是不是总忍不住想吃点东西？ 工作忙了一上午，肚子开始饿，奶茶、薯片、蛋糕轮番诱惑，吃完又觉得太甜、太腻。 其实，办公室也可以准备一些方便、营养相对均衡的小零食。 今天整理了8种适合放在办公室的选择，姐妹们可以收藏起来！🌷 🌸 0…",
-      "author": "沐光橙香",
-      "authorUrl": "https://mugcx.com",
-      "avatar": "https://mugcx.com/logo.png",
-      "publishedAt": "2026-11-20T14:24:16.000Z",
-      "source": "沐光橙香",
-      "sourceUrl": "https://mugcx.com"
-    },
-    {
-      "id": "9e8091e06abcda1fbf34",
-      "title": "站点小改：胶囊导航，强化粉色质感",
-      "link": "https://blog.feng.pub/1120269813.html",
-      "description": "这次小改主要是采用胶囊样式的导航，另外对配色做了一点提升，增强粉色质感。暗黑模式添加回来了，并对粉色暗黑模式做 [&#8230;]",
-      "content": "这次小改主要是采用胶囊样式的导航，另外对配色做了一点提升，增强粉色质感。暗黑模式添加回来了，并对粉色暗黑模式做 [&#8230;]",
-      "author": "阿锋的小宇宙",
-      "authorUrl": "https://blog.feng.pub",
-      "avatar": "https://feng.pub/favicon.ico",
-      "publishedAt": "2026-11-20T13:32:21.000Z",
-      "source": "阿锋的小宇宙",
-      "sourceUrl": "https://blog.feng.pub"
-    },
-    {
-      "id": "f367ff8efb10c0f1e88f",
-      "title": "Kali NetHunter Pro 当主力机用了一周：能打电话、能扫码付款吗？",
-      "link": "https://bk.zhaozhiqiang.pw/1787.html",
-      "description": "NetHunter Pro 刷完之后能不能当主力机用？本文用七天实测给出答案，通话、支付、常用 App、续航逐项打分。 Kali NetHunter Pro 当主力机用了一周：能打电话、能扫码付款吗？ 最先出现在 星宇安全实验室 。",
-      "content": "<p>NetHunter Pro 刷完之后能不能当主力机用？本文用七天实测给出答案，通话、支付、常用 App、续航逐项打分。</p>\n<p><a href=\"https://bk.zhaozhiqiang.pw/1787.html\">Kali NetHunter Pro 当主力机用了一周：能打电话、能扫码付款吗？</a>最先出现在<a href=\"https://bk.zhaozhiqiang.pw\">星宇安全实验室</a>。</p>\n",
-      "author": "星宇安全实验室",
-      "authorUrl": "https://bk.zhaozhiqiang.pw/",
-      "avatar": "https://www.google.com/s2/favicons?domain=bk.zhaozhiqiang.pw&sz=128",
-      "publishedAt": "2026-11-20T11:02:37.000Z",
-      "source": "星宇安全实验室",
-      "sourceUrl": "https://bk.zhaozhiqiang.pw/"
     }
   ],
-  "generatedAt": "2026-12-05T05:35:00.856Z",
-  "rangeStart": "2026-11-20T05:35:00.856Z",
-  "rangeEnd": "2026-12-05T05:35:00.856Z",
-  "total": 130
+  "generatedAt": "2026-12-05T15:01:39.241Z",
+  "rangeStart": "2026-11-20T15:01:39.241Z",
+  "rangeEnd": "2026-12-05T15:01:39.241Z",
+  "total": 133
 }
